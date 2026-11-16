@@ -1,0 +1,3939 @@
+{
+  "metadata": {
+    "kg_version": "4.4.1",
+    "repository": "/home/krithika/workspace/Vault-Study-Session",
+    "generated_at": "2026-11-16T03:02:34.523649+00:00",
+    "total_files_indexed": 10,
+    "total_nodes": 128,
+    "total_edges": 262,
+    "node_type_counts": {
+      "chat_session": 6,
+      "chat_turn": 38,
+      "config_file": 2,
+      "document": 4,
+      "shell_script": 2,
+      "topic_entity": 76
+    }
+  },
+  "last_change_check": {
+    "changed": true,
+    "added": [
+      "QWEN.md",
+      "chats/SHARED_SESSION_STATE.md"
+    ],
+    "modified": [
+      "DAILY_WALKTHROUGH_BOOKMARK.md"
+    ],
+    "removed": [],
+    "files_parsed": 2,
+    "files_cached_reused": 6,
+    "sqlite_delta": {
+      "mode": "delta_update",
+      "db_path": "/home/krithika/workspace/Vault-Study-Session/knowledge_graph/knowledge_graph.db",
+      "nodes_upserted": 54,
+      "nodes_deleted": 101,
+      "edges_upserted": 95,
+      "edges_deleted": 191,
+      "wiki_pages_upserted": 2,
+      "wiki_pages_deleted": 0,
+      "files_upserted": 4,
+      "files_deleted": 0,
+      "total_nodes_in_db": 128,
+      "total_edges_in_db": 262,
+      "total_files_tracked": 11
+    }
+  },
+  "nodes": [
+    {
+      "id": "doc:DAILY_WALKTHROUGH_BOOKMARK.md",
+      "type": "document",
+      "name": "Cathy's Ardent Mills Vault Study Bookmark (`Vault-Study-Session`)",
+      "file_path": "DAILY_WALKTHROUGH_BOOKMARK.md",
+      "description": "Documentation: Cathy's Ardent Mills Vault Study Bookmark (`Vault-Study-Session`) (DAILY_WALKTHROUGH_BOOKMARK.md)",
+      "metadata": {
+        "sections": [
+          "Cathy's Ardent Mills Vault Study Bookmark (`Vault-Study-Session`)",
+          "1. MANDATORY TEACHING RULES FOR CATHY (DO NOT VIOLATE!)",
+          "2. COMPLETED: Lines 1 \u2013 59 of `app.ts`",
+          "3. CURRENT ACTIVE BOOKMARK: **LINES 60 \u2013 61 PRESENTED (Waiting for `\"next\"` -> Next Up: Lines 62 \u2013 63)**"
+        ],
+        "keywords": [
+          "GO SUPER SLOW (Strictly 1\u20132 Lines at a Time!):",
+          "the exact spot on the live `http://localhost:4200` screen",
+          "WAIT",
+          "Respect Cathy's Six Sigma Eye:",
+          "Health & Peace of Mind First:",
+          "Lines 1\u20136 (`import`):",
+          "Lines 8\u201310 (`@Component`):",
+          "Lines 11\u201336 (`styles: [...]`):",
+          "Lines 37\u201349 (`<mat-toolbar class=\"top-bar\">`):",
+          "Lines 51\u201358 (`<mat-sidenav-container>` + `<mat-sidenav #sidenav>`):",
+          "LINES 60 \u2013 61 PRESENTED (Waiting for `\"next\"` -> Next Up: Lines 62 \u2013 63)",
+          "Lines 60\u201361 (Currently on screen for Cathy's review):",
+          "Next Step when Cathy says `\"next\"`:",
+          "Lines 62\u201363 ONLY",
+          "Vault-Study-Session",
+          "http://localhost:4200",
+          "$...$",
+          "signal(5)",
+          "signal(this.freightList.length)",
+          "&#9670;",
+          "app.ts",
+          "import",
+          "Component",
+          "signal",
+          "FormsModule",
+          "MatToolbarModule",
+          "MatSidenavModule",
+          "MatButtonModule",
+          "MatCardModule",
+          "@Component",
+          "imports: [...]",
+          "styles: [...]",
+          ".dot-name",
+          "table",
+          "th",
+          "td",
+          "<mat-toolbar class=\"top-bar\">",
+          "&#9665;|",
+          "<span>",
+          "{{ freightCount() }}",
+          "<mat-sidenav-container>",
+          "<mat-sidenav #sidenav>",
+          ".drawer",
+          "200px",
+          "@for (item of menuItems; track item.name)",
+          "\"next\"",
+          "Line 60",
+          "<mat-sidenav-content>",
+          "Line 61",
+          "@if (activeMenu != 'Reports' && activeMenu != 'Settings') {",
+          "<div class=\"sub-bar\">",
+          "location",
+          "Ship To:"
+        ],
+        "format": "md"
+      }
+    },
+    {
+      "id": "doc:QWEN.md",
+      "type": "document",
+      "name": "QWEN.md \u2014 Mandatory Shared Instructions & Live State Sync (`Vault-Study-Session`)",
+      "file_path": "QWEN.md",
+      "description": "Documentation: QWEN.md \u2014 Mandatory Shared Instructions & Live State Sync (`Vault-Study-Session`) (QWEN.md)",
+      "metadata": {
+        "sections": [
+          "QWEN.md \u2014 Mandatory Shared Instructions & Live State Sync (`Vault-Study-Session`)",
+          "1. Mandatory Teaching Rules for Cathy (DO NOT VIOLATE!)",
+          "2. Mandatory Knowledge Graph & Dual-Agent Sync"
+        ],
+        "keywords": [
+          "CRITICAL FOR QWEN & ANTIGRAVITY",
+          "exact same Angular 21 Ardent Mills Vault study session",
+          "Cathy",
+          "before responding so you know our exact line bookmark in `app.ts`, and",
+          "Always Address the User as `Cathy`",
+          "GO SUPER SLOW \u2014 Strictly 1\u20132 Lines of `app.ts` at a Time!",
+          "only 1\u20132 lines",
+          "the exact spot on the live `http://localhost:4200` screen",
+          "STOP & WAIT",
+          "100% Plain English \u2014 ZERO LaTeX (`$...$`) in Zed Chat",
+          "Respect Cathy's Six Sigma Black Belt Eye",
+          "Health & Peace of Mind First",
+          "Vault-Study-Session",
+          "use qwen",
+          "stop qwen",
+          "/home/krithika/workspace/Vault-Study-Session/chats/SHARED_SESSION_STATE.md",
+          "/home/krithika/workspace/Vault-Study-Session/VAULT_STUDY_HANDOFF.md",
+          "app.ts",
+          "chats/SHARED_SESSION_STATE.md",
+          "DAILY_WALKTHROUGH_BOOKMARK.md",
+          "query_kg.py --commit-push",
+          "http://localhost:4200",
+          "\"next\"",
+          "$...$",
+          "\\rightarrow",
+          "\\le",
+          "->",
+          "!=",
+          "&&",
+          "signal(5)",
+          "signal(this.freightList.length)",
+          "&#9670;",
+          "/home/krithika/workspace/Vault-Study-Session/DAILY_WALKTHROUGH_BOOKMARK.md",
+          "(NEVER",
+          ") so",
+          "AND PostgreSQL",
+          "("
+        ],
+        "format": "md"
+      }
+    },
+    {
+      "id": "doc:README_HOW_TO_START_IN_ZED.md",
+      "type": "document",
+      "name": "How to Resume Your Vault Study Session in Remote Zed / Antigravity",
+      "file_path": "README_HOW_TO_START_IN_ZED.md",
+      "description": "Documentation: How to Resume Your Vault Study Session in Remote Zed / Antigravity (README_HOW_TO_START_IN_ZED.md)",
+      "metadata": {
+        "sections": [
+          "How to Resume Your Vault Study Session in Remote Zed / Antigravity",
+          "Step 1: Copy This Folder (`Vault Study Session`) to Your Remote Machine",
+          "Step 2: What to Do Once Zed Is Connected to the Remote Session"
+        ],
+        "keywords": [
+          "Remote Folder",
+          "Antigravity / Agent Chat Panel",
+          "`+ New Conversation`",
+          "1 single line",
+          "Line 60 (`<mat-sidenav-content>`)",
+          "Vault Study Session",
+          "C:\\Users\\krithika\\Documents\\Vault Study Session",
+          "VAULT_STUDY_HANDOFF.md",
+          "app.ts",
+          "+ New Conversation",
+          "<mat-sidenav-content>"
+        ],
+        "format": "md"
+      }
+    },
+    {
+      "id": "doc:VAULT_STUDY_HANDOFF.md",
+      "type": "document",
+      "name": "Cathy's Ardent Mills Vault Study Handoff (For Remote Zed / Antigravity Session)",
+      "file_path": "VAULT_STUDY_HANDOFF.md",
+      "description": "Documentation: Cathy's Ardent Mills Vault Study Handoff (For Remote Zed / Antigravity Session) (VAULT_STUDY_HANDOFF.md)",
+      "metadata": {
+        "sections": [
+          "Cathy's Ardent Mills Vault Study Handoff (For Remote Zed / Antigravity Session)",
+          "1. MANDATORY TEACHING RULES FOR CATHY (DO NOT VIOLATE!)",
+          "2. WHAT WE ALREADY COMPLETED (Lines 1 \u2013 59 of `app.ts`)",
+          "3. EXACT BOOKMARK TO RESUME RIGHT NOW: **LINE 60 OF `app.ts` (`<mat-sidenav-content>`)**"
+        ],
+        "keywords": [
+          "GO SUPER SLOW (Strictly 1\u20132 Lines at a Time!):",
+          "the exact spot on the live `http://localhost:4200` screen",
+          "WAIT",
+          "Respect Cathy's Six Sigma Eye:",
+          "Health & Peace of Mind First:",
+          "Lines 1\u20136 (`import`):",
+          "Lines 8\u201310 (`@Component`):",
+          "Lines 11\u201336 (`styles: [...]`):",
+          "Lines 37\u201349 (`<mat-toolbar class=\"top-bar\">`):",
+          "Lines 51\u201358 (`<mat-sidenav-container>` + `<mat-sidenav #sidenav>`):",
+          "LINE 60 OF `app.ts` (`<mat-sidenav-content>`)",
+          "Line 60 of `app.ts`",
+          "1\u20132 lines at a time",
+          "http://localhost:4200",
+          "signal(5)",
+          "signal(this.freightList.length)",
+          "&#9670;",
+          "app.ts",
+          "import",
+          "Component",
+          "signal",
+          "FormsModule",
+          "MatToolbarModule",
+          "MatSidenavModule",
+          "MatButtonModule",
+          "MatCardModule",
+          "@Component",
+          "imports: [...]",
+          "imports",
+          "export class App",
+          "styles: [...]",
+          ".dot-name",
+          ".top-bar",
+          ".sub-bar",
+          ".tab-bar",
+          ".tab-act",
+          ".drawer",
+          ".nav-item",
+          ".active",
+          ".main",
+          ".act-bar",
+          ".icon-cir",
+          ".btn-out",
+          ".btn-new",
+          ".backdrop",
+          ".modal-box",
+          ".fld-box",
+          ".tgl-on",
+          ".tgl-off",
+          ".rpt-grid",
+          ".rpt-card",
+          ".cache-row",
+          "class=\"...\"",
+          "table",
+          "th",
+          "td",
+          "<mat-toolbar class=\"top-bar\">",
+          "&#9665;|",
+          "&#9665;",
+          "+ keyboard pipe",
+          ", calling",
+          "<span>",
+          "Enter",
+          "<p>",
+          "<div>",
+          ") next to",
+          "{{ freightCount() }}",
+          "freightCount = signal(this.freightList.length)",
+          "<button class=\"icon-cir\">?</button>",
+          "<mat-sidenav-container>",
+          "<mat-sidenav #sidenav>",
+          "class=\"drawer\"",
+          "200px",
+          "@for (item of menuItems; track item.name)",
+          "menuItems = [...]",
+          "Templates",
+          "Flat Pricing",
+          "Contracts",
+          "Agreements",
+          "Reports",
+          "Freight",
+          "Settings",
+          "<mat-sidenav-content>",
+          "@if (activeMenu != 'Reports' && activeMenu != 'Settings')"
+        ],
+        "format": "md"
+      }
+    },
+    {
+      "id": "file:app.ts",
+      "type": "config_file",
+      "name": "app.ts",
+      "file_path": "app.ts",
+      "description": "Repository file app.ts",
+      "metadata": {}
+    },
+    {
+      "id": "file:transcript.jsonl",
+      "type": "config_file",
+      "name": "transcript.jsonl",
+      "file_path": "transcript.jsonl",
+      "description": "Repository file transcript.jsonl",
+      "metadata": {}
+    },
+    {
+      "id": "script:server/utils/install-watch-agent-cli.sh",
+      "type": "shell_script",
+      "name": "install-watch-agent-cli.sh",
+      "file_path": "server/utils/install-watch-agent-cli.sh",
+      "description": "INSTALLER FOR watch-agent, watch-subagents & zedCheck",
+      "metadata": {
+        "lines": 218,
+        "functions": []
+      }
+    },
+    {
+      "id": "script:server/utils/watch-subagents.sh",
+      "type": "shell_script",
+      "name": "watch-subagents.sh",
+      "file_path": "server/utils/watch-subagents.sh",
+      "description": "ANTIGRAVITY DELEGATED SUBAGENTS LIVE MONITOR (watch-subagents)",
+      "metadata": {
+        "lines": 8,
+        "functions": []
+      }
+    },
+    {
+      "id": "topic:cathy",
+      "type": "topic_entity",
+      "name": "cathy",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'cathy' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "cathy"
+      }
+    },
+    {
+      "id": "topic:class",
+      "type": "topic_entity",
+      "name": "class",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'class' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "class"
+      }
+    },
+    {
+      "id": "topic:qwen",
+      "type": "topic_entity",
+      "name": "qwen",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'qwen' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "qwen"
+      }
+    },
+    {
+      "id": "topic:next",
+      "type": "topic_entity",
+      "name": "next",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'next' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "next"
+      }
+    },
+    {
+      "id": "topic:signal",
+      "type": "topic_entity",
+      "name": "signal",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'signal' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "signal"
+      }
+    },
+    {
+      "id": "topic:strong",
+      "type": "topic_entity",
+      "name": "strong",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'strong' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "strong"
+      }
+    },
+    {
+      "id": "topic:button",
+      "type": "topic_entity",
+      "name": "button",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'button' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "button"
+      }
+    },
+    {
+      "id": "topic:reports",
+      "type": "topic_entity",
+      "name": "reports",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'reports' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "reports"
+      }
+    },
+    {
+      "id": "chat_session:SHAREDSE",
+      "type": "chat_session",
+      "name": "Chat Session SHAREDSE",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Chat Session SHAREDSE (7 turns): # Shared Antigravity <-> Qwen Live Session State (`Vault-Study-Session`)",
+      "metadata": {
+        "conversation_id": "SHAREDSE",
+        "short_id": "SHAREDSE",
+        "turn_count": 7,
+        "first_question": "# Shared Antigravity <-> Qwen Live Session State (`Vault-Study-Session`)",
+        "source": "chats_folder",
+        "topics": [
+          "cathy",
+          "class",
+          "qwen",
+          "next",
+          "signal",
+          "strong",
+          "button",
+          "reports"
+        ]
+      }
+    },
+    {
+      "id": "topic:antigravity",
+      "type": "topic_entity",
+      "name": "antigravity",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'antigravity' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "antigravity"
+      }
+    },
+    {
+      "id": "topic:live",
+      "type": "topic_entity",
+      "name": "live",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'live' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "live"
+      }
+    },
+    {
+      "id": "topic:shared",
+      "type": "topic_entity",
+      "name": "shared",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'shared' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "shared"
+      }
+    },
+    {
+      "id": "chat_turn:SHAREDSE:S1",
+      "type": "chat_turn",
+      "name": "Chat SHAREDSE Turn S1 (user)",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "[USER S1] # Shared Antigravity <-> Qwen Live Session State (`Vault-Study-Session`)",
+      "metadata": {
+        "conversation_id": "SHAREDSE",
+        "step_index": 1,
+        "role": "user",
+        "created_at": "",
+        "content_excerpt": "# Shared Antigravity <-> Qwen Live Session State (`Vault-Study-Session`)",
+        "topics": [
+          "antigravity",
+          "live",
+          "qwen",
+          "shared"
+        ]
+      }
+    },
+    {
+      "id": "topic:agents",
+      "type": "topic_entity",
+      "name": "agents",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'agents' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "agents"
+      }
+    },
+    {
+      "id": "topic:bookmark",
+      "type": "topic_entity",
+      "name": "bookmark",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'bookmark' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "bookmark"
+      }
+    },
+    {
+      "id": "chat_turn:SHAREDSE:S2",
+      "type": "chat_turn",
+      "name": "Chat SHAREDSE Turn S2 (assistant)",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "[ASSISTANT S2] > **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_vault_study_session`). Both agents MUST read this file first and update it whenever committing progr",
+      "metadata": {
+        "conversation_id": "SHAREDSE",
+        "step_index": 2,
+        "role": "assistant",
+        "created_at": "",
+        "content_excerpt": "> **Purpose**: Single source of truth shared between **Antigravity** and **Qwen** (`QWEN.md` + `rules.md` + `kg_vectors_vault_study_session`). Both agents MUST read this file first and update it whenever committing progress so mode switches (`use qwen` / `stop qwen`) never lose our exact `app.ts` line bookmark!",
+        "topics": [
+          "qwen",
+          "agents",
+          "antigravity",
+          "bookmark"
+        ]
+      }
+    },
+    {
+      "id": "topic:developer",
+      "type": "topic_entity",
+      "name": "developer",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'developer' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "developer"
+      }
+    },
+    {
+      "id": "topic:english",
+      "type": "topic_entity",
+      "name": "english",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'english' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "english"
+      }
+    },
+    {
+      "id": "topic:exact",
+      "type": "topic_entity",
+      "name": "exact",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'exact' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "exact"
+      }
+    },
+    {
+      "id": "chat_turn:SHAREDSE:S3",
+      "type": "chat_turn",
+      "name": "Chat SHAREDSE Turn S3 (assistant)",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "[ASSISTANT S3] - **Student / Developer Preferred Name**: **Cathy** - **Last Synced**: `2026-11-16` - **Target File**: `/home/krithika/workspace/Vault-Study-Session/app.ts` (292 lines total) - **Strict Pacing Rule**: **1\u20132 lines at a ti",
+      "metadata": {
+        "conversation_id": "SHAREDSE",
+        "step_index": 3,
+        "role": "assistant",
+        "created_at": "",
+        "content_excerpt": "- **Student / Developer Preferred Name**: **Cathy**\n- **Last Synced**: `2026-11-16`\n- **Target File**: `/home/krithika/workspace/Vault-Study-Session/app.ts` (292 lines total)\n- **Strict Pacing Rule**: **1\u20132 lines at a time ONLY**, point to the exact spot on `http://localhost:4200`, use plain English (ZERO LaTeX `$...$`), and **WAIT** for Cathy to ask questions or say `\"next\"`.",
+        "topics": [
+          "cathy",
+          "developer",
+          "english",
+          "exact"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:SHAREDSE:S4",
+      "type": "chat_turn",
+      "name": "Chat SHAREDSE Turn S4 (assistant)",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "[ASSISTANT S4] ---",
+      "metadata": {
+        "conversation_id": "SHAREDSE",
+        "step_index": 4,
+        "role": "assistant",
+        "created_at": "",
+        "content_excerpt": "---",
+        "topics": []
+      }
+    },
+    {
+      "id": "topic:component",
+      "type": "topic_entity",
+      "name": "component",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "Shared domain topic 'component' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "component"
+      }
+    },
+    {
+      "id": "chat_turn:SHAREDSE:S5",
+      "type": "chat_turn",
+      "name": "Chat SHAREDSE Turn S5 (assistant)",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "[ASSISTANT S5] ## 1. Completed Lines (`Lines 1 \u2013 59` of `app.ts`) - **Lines 1\u20136 (`import`)**: `Component`, `signal`, `FormsModule`, `MatToolbarModule`, `MatSidenavModule`, `MatButtonModule`, `MatCardModule`. - **Lines 8\u201310 (`@Component",
+      "metadata": {
+        "conversation_id": "SHAREDSE",
+        "step_index": 5,
+        "role": "assistant",
+        "created_at": "",
+        "content_excerpt": "## 1. Completed Lines (`Lines 1 \u2013 59` of `app.ts`)\n- **Lines 1\u20136 (`import`)**: `Component`, `signal`, `FormsModule`, `MatToolbarModule`, `MatSidenavModule`, `MatButtonModule`, `MatCardModule`.\n- **Lines 8\u201310 (`@Component`)**: `selector: 'app-root'` and the 5 HTML/Material modules in `imports: [...]` (`signal` stays out of `imports` because it is a TypeScript function used in `export class App`).\n- **Lines 11\u201336 (`styles: [...]`)**: All custom `.dot-name` CSS classes (`.top-bar`, `.sub-bar`, `.tab-bar`, `.tab-act`, `.drawer`, `.nav-item`, `.active`, `.main`, `.act-bar`, `.icon-cir`, `.btn-out`, `.btn-new`, `.backdrop`, `.modal-box`, `.fld-box`, `.tgl-on`, `.tgl-off`, `.rpt-grid`, `.rpt-card`, `.cache-row`) plus built-in HTML tags `table`, `th`, `td` (no dot).\n- **Lines 37\u201349 (`<mat-toolbar ",
+        "topics": [
+          "class",
+          "signal",
+          "button",
+          "component"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:SHAREDSE:S6",
+      "type": "chat_turn",
+      "name": "Chat SHAREDSE Turn S6 (assistant)",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "[ASSISTANT S6] ---",
+      "metadata": {
+        "conversation_id": "SHAREDSE",
+        "step_index": 6,
+        "role": "assistant",
+        "created_at": "",
+        "content_excerpt": "---",
+        "topics": []
+      }
+    },
+    {
+      "id": "topic:activemenu",
+      "type": "topic_entity",
+      "name": "activemenu",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'activemenu' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "activemenu"
+      }
+    },
+    {
+      "id": "chat_turn:SHAREDSE:S7",
+      "type": "chat_turn",
+      "name": "Chat SHAREDSE Turn S7 (assistant)",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
+      "description": "[ASSISTANT S7] ## 2. Current Active Lesson (`Lines 60 \u2013 61` Presented \u2014 Waiting for Cathy's Questions or `\"next\"`) - **Lines 60\u201361** have just been presented to Cathy: - `Line 60`: `<mat-sidenav-content>` (the right-hand main stage bes",
+      "metadata": {
+        "conversation_id": "SHAREDSE",
+        "step_index": 7,
+        "role": "assistant",
+        "created_at": "",
+        "content_excerpt": "## 2. Current Active Lesson (`Lines 60 \u2013 61` Presented \u2014 Waiting for Cathy's Questions or `\"next\"`)\n- **Lines 60\u201361** have just been presented to Cathy:\n  - `Line 60`: `<mat-sidenav-content>` (the right-hand main stage beside `<mat-sidenav>`).\n  - `Line 61`: `@if (activeMenu != 'Reports' && activeMenu != 'Settings') {` (shows the Customer Sub-Bar only on the 5 customer-specific screens, hiding it on system-wide `Reports` and `Settings`).\n- **NEXT STEP WHEN CATHY SAYS `\"next\"`**:\n  - Teach **STRICTLY Lines 62\u201363 ONLY** (`<div class=\"sub-bar\">` and `<span><strong>&#127760; {{ location }}</strong> &nbsp;&nbsp; <strong>&#128506; Ship To:</strong> {{ selectedCustomer || shipToHeader }}</span>`), then pause and wait for Cathy!",
+        "topics": [
+          "cathy",
+          "strong",
+          "next",
+          "activemenu"
+        ]
+      }
+    },
+    {
+      "id": "topic:remote",
+      "type": "topic_entity",
+      "name": "remote",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'remote' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "remote"
+      }
+    },
+    {
+      "id": "topic:folder",
+      "type": "topic_entity",
+      "name": "folder",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'folder' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "folder"
+      }
+    },
+    {
+      "id": "topic:vault",
+      "type": "topic_entity",
+      "name": "vault",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'vault' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "vault"
+      }
+    },
+    {
+      "id": "topic:documents",
+      "type": "topic_entity",
+      "name": "documents",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'documents' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "documents"
+      }
+    },
+    {
+      "id": "topic:krithika",
+      "type": "topic_entity",
+      "name": "krithika",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'krithika' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "krithika"
+      }
+    },
+    {
+      "id": "topic:users",
+      "type": "topic_entity",
+      "name": "users",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'users' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "users"
+      }
+    },
+    {
+      "id": "topic:vault_study_handoff",
+      "type": "topic_entity",
+      "name": "vault_study_handoff",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'vault_study_handoff' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "vault_study_handoff"
+      }
+    },
+    {
+      "id": "topic:study",
+      "type": "topic_entity",
+      "name": "study",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'study' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "study"
+      }
+    },
+    {
+      "id": "chat_session:transcri",
+      "type": "chat_session",
+      "name": "Chat Session transcri",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Chat Session transcri (146 turns): can we do vault study together slow please dont rush me <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Argon (Medium). ",
+      "metadata": {
+        "conversation_id": "transcri",
+        "short_id": "transcri",
+        "turn_count": 146,
+        "first_question": "can we do vault study together slow please dont rush me <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Argon (Medium). ",
+        "source": "chats_folder",
+        "topics": [
+          "remote",
+          "folder",
+          "vault",
+          "documents",
+          "krithika",
+          "users",
+          "vault_study_handoff",
+          "study"
+        ]
+      }
+    },
+    {
+      "id": "topic:project",
+      "type": "topic_entity",
+      "name": "project",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'project' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "project"
+      }
+    },
+    {
+      "id": "topic:related",
+      "type": "topic_entity",
+      "name": "related",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'related' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "related"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S180",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S180 (user)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[USER S180] so each of these folder is related to the project ?",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 180,
+        "role": "user",
+        "created_at": "2026-11-16T01:08:45Z",
+        "content_excerpt": "so each of these folder is related to the project ?",
+        "topics": [
+          "folder",
+          "project",
+          "related"
+        ]
+      }
+    },
+    {
+      "id": "topic:afternoon",
+      "type": "topic_entity",
+      "name": "afternoon",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'afternoon' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "afternoon"
+      }
+    },
+    {
+      "id": "topic:angular",
+      "type": "topic_entity",
+      "name": "angular",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'angular' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "angular"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S181",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S181 (assistant)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[ASSISTANT S181] **YES!** Each of those numbered folders is **one of the chat conversations** in your Left Sidebar list: * **`822d64f8-e2b6-4833-b3b1-e048de1cf64a`** = This current chat (**`Vault Study Session`**) * **`80cdddc6-8c35-487d",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 181,
+        "role": "assistant",
+        "created_at": "2026-11-16T01:08:46Z",
+        "content_excerpt": "**YES!** Each of those numbered folders is **one of the chat conversations** in your Left Sidebar list:\n\n* **`822d64f8-e2b6-4833-b3b1-e048de1cf64a`** = This current chat (**`Vault Study Session`**)\n* **`80cdddc6-8c35-487d-a73b-65eabc352014`** = Your Saturday afternoon chat (**`Simple Greeting`**)\n* **`eea5fd56-b11c-4914-b8b1-083eae370287`** = Your Friday chat where we built the 7 Vault screens (**`Water Intake Before Yoga Bloating`**)\n* **`37fcb6b5-365c-4add-851f-16edf44da442`** = Your Thursday Angular walkthrough (**`Catching Up After Trip`**)\n\nEvery time you click **`+ New Conversation`**, Antigravity creates one new folder in that `brain` directory to store that chat's transcript and uploaded screenshots! \ud83c\udf38",
+        "topics": [
+          "vault",
+          "afternoon",
+          "angular",
+          "antigravity"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S182",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S182 (user)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[USER S182] for vault study session which is the folder ?",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 182,
+        "role": "user",
+        "created_at": "2026-11-16T01:09:41Z",
+        "content_excerpt": "for vault study session which is the folder ?",
+        "topics": [
+          "folder",
+          "study",
+          "vault"
+        ]
+      }
+    },
+    {
+      "id": "topic:d64f8-e2b6-4833-b3b1-e048de1cf64a",
+      "type": "topic_entity",
+      "name": "d64f8-e2b6-4833-b3b1-e048de1cf64a",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'd64f8-e2b6-4833-b3b1-e048de1cf64a' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "d64f8-e2b6-4833-b3b1-e048de1cf64a"
+      }
+    },
+    {
+      "id": "topic:screenshot",
+      "type": "topic_entity",
+      "name": "screenshot",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'screenshot' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "screenshot"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S183",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S183 (assistant)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[ASSISTANT S183] For **`Vault Study Session`**, it is the **7th folder from the top** in your screenshot: **`822d64f8-e2b6-4833-b3b1-e048de1cf64a`** \ud83c\udf38",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 183,
+        "role": "assistant",
+        "created_at": "2026-11-16T01:09:42Z",
+        "content_excerpt": "For **`Vault Study Session`**, it is the **7th folder from the top** in your screenshot:\n\n**`822d64f8-e2b6-4833-b3b1-e048de1cf64a`** \ud83c\udf38",
+        "topics": [
+          "d64f8-e2b6-4833-b3b1-e048de1cf64a",
+          "folder",
+          "screenshot",
+          "study"
+        ]
+      }
+    },
+    {
+      "id": "topic:creating",
+      "type": "topic_entity",
+      "name": "creating",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'creating' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "creating"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S184",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S184 (user)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[USER S184] in zed i will creating a project : remote open so the valult folder will be creating in remote machine, how do i migrate valut study session to remote zed antigravity session",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 184,
+        "role": "user",
+        "created_at": "2026-11-16T01:11:18Z",
+        "content_excerpt": "in zed i will creating a project : remote open so the valult folder will be creating in remote machine, how do i migrate valut study session to remote zed antigravity session",
+        "topics": [
+          "remote",
+          "creating",
+          "antigravity",
+          "folder"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S187",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S187 (assistant)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[ASSISTANT S187] Because a **Remote Project** in Zed creates a new workspace on the remote machine, simply copying the raw `822d64f8-...` folder into `.gemini\\antigravity\\brain` sometimes won't show up under the new remote workspace's si",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 187,
+        "role": "assistant",
+        "created_at": "2026-11-16T01:12:43Z",
+        "content_excerpt": "Because a **Remote Project** in Zed creates a new workspace on the remote machine, simply copying the raw `822d64f8-...` folder into `.gemini\\antigravity\\brain` sometimes won't show up under the new remote workspace's sidebar (because each chat folder is tied to the folder path `c:\\Users\\krithika\\Documents\\Testing`).\n\nSo I just created a **1-File Complete Handoff** for you at:\n[VAULT_STUDY_HANDOFF.md](file:///c:/Users/krithika/Documents/Testing/Cathy_Angular_Portfolio/VAULT_STUDY_HANDOFF.md) (`c:\\Users\\krithika\\Documents\\Testing\\Cathy_Angular_Portfolio\\VAULT_STUDY_HANDOFF.md`)\n\nIt contains:\n1. Your mandatory **1\u20132 lines at a time (never rush)** teaching rule.\n2. Every single point we already completed (`import`, `@Component`, `styles:`, `<mat-toolbar>`, `<span>`, dynamic `freightCount = si",
+        "topics": [
+          "remote",
+          "vault_study_handoff",
+          "krithika",
+          "users"
+        ]
+      }
+    },
+    {
+      "id": "topic:connect",
+      "type": "topic_entity",
+      "name": "connect",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'connect' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "connect"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S188",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S188 (user)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[USER S188] place all files which need move to remote zed folder to at C:\\Users\\krithika\\Documents\\Vault Study Session and provide instruction on what to do once zed is connect to remote session",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 188,
+        "role": "user",
+        "created_at": "2026-11-16T01:15:30Z",
+        "content_excerpt": "place all files which need move to remote zed folder to at C:\\Users\\krithika\\Documents\\Vault Study Session and provide instruction on what to do once zed is connect to remote session",
+        "topics": [
+          "remote",
+          "connect",
+          "documents",
+          "folder"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S193",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S193 (assistant)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[ASSISTANT S193] All files are now ready and saved inside **`C:\\Users\\krithika\\Documents\\Vault Study Session`**: 1. **[VAULT_STUDY_HANDOFF.md](file:///C:/Users/krithika/Documents/Vault%20Study%20Session/VAULT_STUDY_HANDOFF.md)** \u2014 Contai",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 193,
+        "role": "assistant",
+        "created_at": "2026-11-16T01:17:17Z",
+        "content_excerpt": "All files are now ready and saved inside **`C:\\Users\\krithika\\Documents\\Vault Study Session`**:\n\n1. **[VAULT_STUDY_HANDOFF.md](file:///C:/Users/krithika/Documents/Vault%20Study%20Session/VAULT_STUDY_HANDOFF.md)** \u2014 Contains your mandatory **\"1\u20132 lines at a time, never rush\"** rule, our full summary of Lines 1\u201359, and our exact bookmark at **Line 60 (`<mat-sidenav-content>`)**.\n2. **[app.ts](file:///C:/Users/krithika/Documents/Vault%20Study%20Session/app.ts)** \u2014 The complete, clean Ardent Mills Vault code (with your dynamic `freightCount = signal(this.freightList.length)` fix and orange diamond `\u25c6`).\n3. **[README_HOW_TO_START_IN_ZED.md](file:///C:/Users/krithika/Documents/Vault%20Study%20Session/README_HOW_TO_START_IN_ZED.md)** \u2014 Written step-by-step instructions.\n\n---\n\n### What to Do Once ",
+        "topics": [
+          "remote",
+          "vault",
+          "krithika",
+          "users"
+        ]
+      }
+    },
+    {
+      "id": "topic:remove",
+      "type": "topic_entity",
+      "name": "remove",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'remove' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "remove"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S194",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S194 (user)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[USER S194] connect to remove what to do next",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 194,
+        "role": "user",
+        "created_at": "2026-11-16T01:21:22Z",
+        "content_excerpt": "connect to remove what to do next",
+        "topics": [
+          "connect",
+          "next",
+          "remove"
+        ]
+      }
+    },
+    {
+      "id": "topic:connected",
+      "type": "topic_entity",
+      "name": "connected",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'connected' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "connected"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S195",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S195 (user)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[USER S195] connected to remote what to do next",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 195,
+        "role": "user",
+        "created_at": "2026-11-16T01:21:41Z",
+        "content_excerpt": "connected to remote what to do next",
+        "topics": [
+          "connected",
+          "next",
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "topic:chats",
+      "type": "topic_entity",
+      "name": "chats",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'chats' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "chats"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S196",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S196 (assistant)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[ASSISTANT S196] Look at the two green folders in your Zed sidebar (`192.168.1.163 Vault-Study-Session`): **`chats`** and **`documents`**! Here are the **3 easy steps** to do right now in Zed: --- ### Step 1: Put Your Study Files into **",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 196,
+        "role": "assistant",
+        "created_at": "2026-11-16T01:21:42Z",
+        "content_excerpt": "Look at the two green folders in your Zed sidebar (`192.168.1.163 Vault-Study-Session`): **`chats`** and **`documents`**!\n\nHere are the **3 easy steps** to do right now in Zed:\n\n---\n\n### Step 1: Put Your Study Files into **`documents`**\n1. Open File Explorer on your PC to **`C:\\Users\\krithika\\Documents\\Vault Study Session`**.\n2. Copy **`VAULT_STUDY_HANDOFF.md`** and **`app.ts`** into the **`documents`** folder in Zed (or in Zed, right-click **`documents`** $\\rightarrow$ **New File** $\\rightarrow$ type `VAULT_STUDY_HANDOFF.md`, paste the contents of [VAULT_STUDY_HANDOFF.md](file:///C:/Users/krithika/Documents/Vault%20Study%20Session/VAULT_STUDY_HANDOFF.md), and press **`Ctrl + S`**).\n\n---\n\n### Step 2: (Optional) Put Your Chat History into **`chats`**\nIf your `ONBOARDING.md` setup reads past",
+        "topics": [
+          "documents",
+          "vault_study_handoff",
+          "chats",
+          "krithika"
+        ]
+      }
+    },
+    {
+      "id": "topic:place",
+      "type": "topic_entity",
+      "name": "place",
+      "file_path": "chats/transcript.jsonl",
+      "description": "Shared domain topic 'place' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "place"
+      }
+    },
+    {
+      "id": "chat_turn:transcri:S197",
+      "type": "chat_turn",
+      "name": "Chat transcri Turn S197 (user)",
+      "file_path": "chats/transcript.jsonl",
+      "description": "[USER S197] can you place all the file in the folder C:\\Users\\krithika\\Documents\\Vault Study Session",
+      "metadata": {
+        "conversation_id": "transcri",
+        "step_index": 197,
+        "role": "user",
+        "created_at": "2026-11-16T01:23:20Z",
+        "content_excerpt": "can you place all the file in the folder C:\\Users\\krithika\\Documents\\Vault Study Session",
+        "topics": [
+          "documents",
+          "folder",
+          "krithika",
+          "place"
+        ]
+      }
+    },
+    {
+      "id": "topic:workspace",
+      "type": "topic_entity",
+      "name": "workspace",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'workspace' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "workspace"
+      }
+    },
+    {
+      "id": "topic:home",
+      "type": "topic_entity",
+      "name": "home",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'home' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "home"
+      }
+    },
+    {
+      "id": "topic:accrual",
+      "type": "topic_entity",
+      "name": "accrual",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'accrual' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "accrual"
+      }
+    },
+    {
+      "id": "topic:power-automate",
+      "type": "topic_entity",
+      "name": "power-automate",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'power-automate' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "power-automate"
+      }
+    },
+    {
+      "id": "topic:jsonl",
+      "type": "topic_entity",
+      "name": "jsonl",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'jsonl' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "jsonl"
+      }
+    },
+    {
+      "id": "topic:phase",
+      "type": "topic_entity",
+      "name": "phase",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'phase' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "phase"
+      }
+    },
+    {
+      "id": "chat_session:6e8422d1",
+      "type": "chat_session",
+      "name": "Chat Session 6e8422d1",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Chat Session 6e8422d1 (9 turns): do you have Erin's & Becky's files as samples? Do you recall Archive and send? <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Ge",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "short_id": "6e8422d1",
+        "turn_count": 9,
+        "first_question": "do you have Erin's & Becky's files as samples? Do you recall Archive and send? <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Ge",
+        "source": "antigravity_transcript",
+        "topics": [
+          "workspace",
+          "home",
+          "krithika",
+          "accrual",
+          "power-automate",
+          "jsonl",
+          "chats",
+          "phase"
+        ]
+      }
+    },
+    {
+      "id": "topic:model",
+      "type": "topic_entity",
+      "name": "model",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'model' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "model"
+      }
+    },
+    {
+      "id": "topic:user_settings_change",
+      "type": "topic_entity",
+      "name": "user_settings_change",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'user_settings_change' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "user_settings_change"
+      }
+    },
+    {
+      "id": "topic:archive",
+      "type": "topic_entity",
+      "name": "archive",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'archive' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "archive"
+      }
+    },
+    {
+      "id": "topic:becky",
+      "type": "topic_entity",
+      "name": "becky",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'becky' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "becky"
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S0",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S0 (user)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[USER S0] do you have Erin's & Becky's files as samples? Do you recall Archive and send? <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 0,
+        "role": "user",
+        "created_at": "2026-11-16T02:24:00Z",
+        "content_excerpt": "do you have Erin's & Becky's files as samples? Do you recall Archive and send?\n\n<USER_SETTINGS_CHANGE>\nThe user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.\n</USER_SETTINGS_CHANGE>",
+        "topics": [
+          "model",
+          "user_settings_change",
+          "archive",
+          "becky"
+        ]
+      }
+    },
+    {
+      "id": "topic:accrual_automation_guide",
+      "type": "topic_entity",
+      "name": "accrual_automation_guide",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'accrual_automation_guide' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "accrual_automation_guide"
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S9",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S9 (user)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[USER S9] Please read @ONBOARDING.md, @ACCRUAL_AUTOMATION_GUIDE.md, @Becky_Erin_Excel_Office_Scripts.md, and @Power_Automate_Complete_Script.md, and ingest the conversation transcripts in the `chats/` folder (`transcript.jsonl`, `",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 9,
+        "role": "user",
+        "created_at": "2026-11-16T02:33:47Z",
+        "content_excerpt": "Please read @ONBOARDING.md, @ACCRUAL_AUTOMATION_GUIDE.md, @Becky_Erin_Excel_Office_Scripts.md, and @Power_Automate_Complete_Script.md, and ingest the conversation transcripts in the `chats/` folder (`transcript.jsonl`, `transcript_Becky_Erin_Accrual_OfficeScripts.jsonl`, and `transcript_Phase3_Carrier_Replies_Foodliner_Venezia_Bulkmatic.jsonl`) into the knowledge graph so you have 100% context on our SharePoint `/Truck/Accrual/Send` Power Automate flow, our Phase 2 Excel Office Script for Becky's US and Erin's CAD raw files, and our Phase 3 `Re: Accrual Open` carrier reply automation. Confirm once ingested!",
+        "topics": [
+          "jsonl",
+          "accrual",
+          "phase",
+          "accrual_automation_guide"
+        ]
+      }
+    },
+    {
+      "id": "topic:automate",
+      "type": "topic_entity",
+      "name": "automate",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'automate' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "automate"
+      }
+    },
+    {
+      "id": "topic:becky_erin_excel_office_scripts",
+      "type": "topic_entity",
+      "name": "becky_erin_excel_office_scripts",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'becky_erin_excel_office_scripts' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "becky_erin_excel_office_scripts"
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S48",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S48 (assistant)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[ASSISTANT S48] I have read all four files (`ONBOARDING.md`, `ACCRUAL_AUTOMATION_GUIDE.md`, `Becky_Erin_Excel_Office_Scripts.md`, and `Power_Automate_Complete_Script.md`), synced the uploaded files and `chats/` transcripts from `Power A",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 48,
+        "role": "assistant",
+        "created_at": "2026-11-16T02:53:56Z",
+        "content_excerpt": "I have read all four files (`ONBOARDING.md`, `ACCRUAL_AUTOMATION_GUIDE.md`, `Becky_Erin_Excel_Office_Scripts.md`, and `Power_Automate_Complete_Script.md`), synced the uploaded files and `chats/` transcripts from `Power Automate` into `Power-Automate`, and launched the Knowledge Graph + `pgvector` ingestion and Git commit/push\u2014waiting a moment for that final sync step to finish so I can confirm 100% completion.",
+        "topics": [
+          "accrual_automation_guide",
+          "automate",
+          "becky_erin_excel_office_scripts",
+          "chats"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S50",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S50 (assistant)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[ASSISTANT S50] **100% Confirmed & Ingested, Cathy!** \ud83c\udf89\u2705 *(Quick catch on why those files looked missing a moment ago: the uploader had placed them in `/home/krithika/workspace/Power Automate` with a space, while this workspace is `/hom",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 50,
+        "role": "assistant",
+        "created_at": "2026-11-16T02:54:41Z",
+        "content_excerpt": "**100% Confirmed & Ingested, Cathy!** \ud83c\udf89\u2705\n\n*(Quick catch on why those files looked missing a moment ago: the uploader had placed them in `/home/krithika/workspace/Power Automate` with a space, while this workspace is `/home/krithika/workspace/Power-Automate` with a hyphen. I synced everything into `/home/krithika/workspace/Power-Automate`, rebuilt the Knowledge Graph, upserted all **350 nodes / 601 edges** into PostgreSQL `pgvector` (`kg_vectors_power_automate`), and pushed commit `0d66878` to GitHub!)*\n\n---\n\n### \ud83d\udcc2 Files Read & Indexed into Knowledge Graph (`350` Nodes, `29` Files)\n- **Guides & Scripts:**\n  - [ONBOARDING.md](file:///home/krithika/workspace/Power-Automate/ONBOARDING.md) & [rules.md](file:///home/krithika/workspace/Power-Automate/rules.md)\n  - [ACCRUAL_AUTOMATION_GUIDE.md](fi",
+        "topics": [
+          "workspace",
+          "home",
+          "krithika",
+          "power-automate"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S51",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S51 (user)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[USER S51] Please read @ONBOARDING.md, @ACCRUAL_AUTOMATION_GUIDE.md, @Becky_Erin_Excel_Office_Scripts.md, and @Power_Automate_Complete_Script.md, and ingest the conversation transcripts in the `chats/` folder (`transcript.jsonl`, `",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 51,
+        "role": "user",
+        "created_at": "2026-11-16T02:56:15Z",
+        "content_excerpt": "Please read @ONBOARDING.md, @ACCRUAL_AUTOMATION_GUIDE.md, @Becky_Erin_Excel_Office_Scripts.md, and @Power_Automate_Complete_Script.md, and ingest the conversation transcripts in the `chats/` folder (`transcript.jsonl`, `transcript_Becky_Erin_Accrual_OfficeScripts.jsonl`, and `transcript_Phase3_Carrier_Replies_Foodliner_Venezia_Bulkmatic.jsonl`) into the knowledge graph so you have 100% context on our SharePoint `/Truck/Accrual/Send` Power Automate flow, our Phase 2 Excel Office Script for Becky's US and Erin's CAD raw files, and our Phase 3 `Re: Accrual Open` carrier reply automation. Confirm once ingested!",
+        "topics": [
+          "jsonl",
+          "accrual",
+          "phase",
+          "accrual_automation_guide"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S56",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S56 (assistant)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[ASSISTANT S56] **100% Confirmed & Ingested!** \u2705 All four documentation files and all conversation transcripts in `chats/` have been read and indexed into both the local Knowledge Graph (`knowledge_graph.db` / `knowledge_graph.json`) an",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 56,
+        "role": "assistant",
+        "created_at": "2026-11-16T02:56:40Z",
+        "content_excerpt": "**100% Confirmed & Ingested!** \u2705\n\nAll four documentation files and all conversation transcripts in `chats/` have been read and indexed into both the local Knowledge Graph (`knowledge_graph.db` / `knowledge_graph.json`) and PostgreSQL `pgvector` (`kg_vectors_power_automate` \u2014 **29 files, 221 nodes, 378 edges, 221 vectors**):\n\n### 1. Read & Verified Files\n- [ONBOARDING.md](file:///home/krithika/workspace/Power-Automate/ONBOARDING.md) & [rules.md](file:///home/krithika/workspace/Power-Automate/rules.md)\n- [ACCRUAL_AUTOMATION_GUIDE.md](file:///home/krithika/workspace/Power-Automate/ACCRUAL_AUTOMATION_GUIDE.md)\n- [Becky_Erin_Excel_Office_Scripts.md](file:///home/krithika/workspace/Power-Automate/Becky_Erin_Excel_Office_Scripts.md)\n- [Power_Automate_Complete_Script.md](file:///home/krithika/work",
+        "topics": [
+          "accrual",
+          "home",
+          "krithika",
+          "power-automate"
+        ]
+      }
+    },
+    {
+      "id": "topic:ardent",
+      "type": "topic_entity",
+      "name": "ardent",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'ardent' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "ardent"
+      }
+    },
+    {
+      "id": "topic:continue",
+      "type": "topic_entity",
+      "name": "continue",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'continue' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "continue"
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S57",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S57 (user)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[USER S57] Please read @ONBOARDING.md, @VAULT_STUDY_HANDOFF.md, and @app.ts, and ingest `chats/transcript.jsonl` into the knowledge graph. Then continue teaching me the Ardent Mills Vault program starting at our exact bookmark (Lin",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 57,
+        "role": "user",
+        "created_at": "2026-11-16T02:56:57Z",
+        "content_excerpt": "Please read @ONBOARDING.md, @VAULT_STUDY_HANDOFF.md, and @app.ts, and ingest `chats/transcript.jsonl` into the knowledge graph. Then continue teaching me the Ardent Mills Vault program starting at our exact bookmark (Line 60: <mat-sidenav-content>), strictly 1-2 lines at a time, slow, without rushing me!",
+        "topics": [
+          "ardent",
+          "bookmark",
+          "chats",
+          "continue"
+        ]
+      }
+    },
+    {
+      "id": "topic:vault-study-session",
+      "type": "topic_entity",
+      "name": "vault-study-session",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'vault-study-session' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "vault-study-session"
+      }
+    },
+    {
+      "id": "topic:mat-sidenav-content",
+      "type": "topic_entity",
+      "name": "mat-sidenav-content",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'mat-sidenav-content' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "mat-sidenav-content"
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S68",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S68 (assistant)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[ASSISTANT S68] \u2705 **Confirmed & Ingested!** I read [ONBOARDING.md](file:///home/krithika/workspace/Vault-Study-Session/ONBOARDING.md), [VAULT_STUDY_HANDOFF.md](file:///home/krithika/workspace/Vault-Study-Session/VAULT_STUDY_HANDOFF.md),",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 68,
+        "role": "assistant",
+        "created_at": "2026-11-16T02:57:48Z",
+        "content_excerpt": "\u2705 **Confirmed & Ingested!** I read [ONBOARDING.md](file:///home/krithika/workspace/Vault-Study-Session/ONBOARDING.md), [VAULT_STUDY_HANDOFF.md](file:///home/krithika/workspace/Vault-Study-Session/VAULT_STUDY_HANDOFF.md), and [app.ts](file:///home/krithika/workspace/Vault-Study-Session/app.ts), and synced [chats/transcript.jsonl](file:///home/krithika/workspace/Vault-Study-Session/chats/transcript.jsonl) into your `Vault-Study-Session` Knowledge Graph & `pgvector` (`195` nodes). *(Note: this Zed tab is attached to `Power-Automate`, so if you ever switch over to your `Vault-Study-Session` Zed window, everything is already waiting in its Knowledge Graph too\u2014and we can continue right here seamlessly!)*\n\n---\n\n### \ud83d\udccd Bookmark: Lines 60\u201361 of [app.ts](file:///home/krithika/workspace/Vault-Study-Se",
+        "topics": [
+          "vault-study-session",
+          "mat-sidenav-content",
+          "activemenu",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "topic:update",
+      "type": "topic_entity",
+      "name": "update",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'update' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "update"
+      }
+    },
+    {
+      "id": "topic:commit",
+      "type": "topic_entity",
+      "name": "commit",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'commit' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "commit"
+      }
+    },
+    {
+      "id": "topic:everything",
+      "type": "topic_entity",
+      "name": "everything",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'everything' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "everything"
+      }
+    },
+    {
+      "id": "topic:please",
+      "type": "topic_entity",
+      "name": "please",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "Shared domain topic 'please' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "please"
+      }
+    },
+    {
+      "id": "chat_turn:6e8422d1:S69",
+      "type": "chat_turn",
+      "name": "Chat 6e8422d1 Turn S69 (user)",
+      "file_path": "chats/transcript_6e8422d1.jsonl",
+      "description": "[USER S69] please commit everything, update KG, update qwen too",
+      "metadata": {
+        "conversation_id": "6e8422d1-502b-4ee9-80ee-11047f405f35",
+        "step_index": 69,
+        "role": "user",
+        "created_at": "2026-11-16T02:58:26Z",
+        "content_excerpt": "please commit everything, update KG, update qwen too",
+        "topics": [
+          "update",
+          "commit",
+          "everything",
+          "please"
+        ]
+      }
+    },
+    {
+      "id": "topic:fuel",
+      "type": "topic_entity",
+      "name": "fuel",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Shared domain topic 'fuel' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "fuel"
+      }
+    },
+    {
+      "id": "topic:november",
+      "type": "topic_entity",
+      "name": "november",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'november' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "november"
+      }
+    },
+    {
+      "id": "topic:intermodal",
+      "type": "topic_entity",
+      "name": "intermodal",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'intermodal' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "intermodal"
+      }
+    },
+    {
+      "id": "topic:monday",
+      "type": "topic_entity",
+      "name": "monday",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'monday' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "monday"
+      }
+    },
+    {
+      "id": "topic:fuel_surcharge_report",
+      "type": "topic_entity",
+      "name": "fuel_surcharge_report",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'fuel_surcharge_report' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "fuel_surcharge_report"
+      }
+    },
+    {
+      "id": "chat_session:6e787d05",
+      "type": "chat_session",
+      "name": "Chat Session 6e787d05",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Chat Session 6e787d05 (5 turns): monday fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the us",
+      "metadata": {
+        "conversation_id": "6e787d05-7427-4ef5-a4aa-d34b8c1b5192",
+        "short_id": "6e787d05",
+        "turn_count": 5,
+        "first_question": "monday fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the us",
+        "source": "antigravity_transcript",
+        "topics": [
+          "fuel",
+          "november",
+          "home",
+          "krithika",
+          "workspace",
+          "intermodal",
+          "monday",
+          "fuel_surcharge_report"
+        ]
+      }
+    },
+    {
+      "id": "topic:carbon",
+      "type": "topic_entity",
+      "name": "carbon",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'carbon' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "carbon"
+      }
+    },
+    {
+      "id": "topic:change",
+      "type": "topic_entity",
+      "name": "change",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'change' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "change"
+      }
+    },
+    {
+      "id": "chat_turn:6e787d05:S0",
+      "type": "chat_turn",
+      "name": "Chat 6e787d05 Turn S0 (user)",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "[USER S0] monday fuel <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, pl",
+      "metadata": {
+        "conversation_id": "6e787d05-7427-4ef5-a4aa-d34b8c1b5192",
+        "step_index": 0,
+        "role": "user",
+        "created_at": "2026-11-16T02:04:45Z",
+        "content_excerpt": "monday fuel\n\n<USER_SETTINGS_CHANGE>\nThe user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.\n</USER_SETTINGS_CHANGE>",
+        "topics": [
+          "model",
+          "user_settings_change",
+          "carbon",
+          "change"
+        ]
+      }
+    },
+    {
+      "id": "topic:status",
+      "type": "topic_entity",
+      "name": "status",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'status' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "status"
+      }
+    },
+    {
+      "id": "chat_turn:6e787d05:S29",
+      "type": "chat_turn",
+      "name": "Chat 6e787d05 Turn S29 (user)",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "[USER S29] status?",
+      "metadata": {
+        "conversation_id": "6e787d05-7427-4ef5-a4aa-d34b8c1b5192",
+        "step_index": 29,
+        "role": "user",
+        "created_at": "2026-11-16T02:10:09Z",
+        "content_excerpt": "status?",
+        "topics": [
+          "status"
+        ]
+      }
+    },
+    {
+      "id": "topic:finishes",
+      "type": "topic_entity",
+      "name": "finishes",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'finishes' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "finishes"
+      }
+    },
+    {
+      "id": "topic:graph",
+      "type": "topic_entity",
+      "name": "graph",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'graph' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "graph"
+      }
+    },
+    {
+      "id": "topic:knowledge",
+      "type": "topic_entity",
+      "name": "knowledge",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'knowledge' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "knowledge"
+      }
+    },
+    {
+      "id": "chat_turn:6e787d05:S35",
+      "type": "chat_turn",
+      "name": "Chat 6e787d05 Turn S35 (assistant)",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "[ASSISTANT S35] Pulling and syncing your **Monday, November 16, 2026** Fuel Surcharge report and Knowledge Graph \u2014 one moment while the Git sync finishes!",
+      "metadata": {
+        "conversation_id": "6e787d05-7427-4ef5-a4aa-d34b8c1b5192",
+        "step_index": 35,
+        "role": "assistant",
+        "created_at": "2026-11-16T02:11:38Z",
+        "content_excerpt": "Pulling and syncing your **Monday, November 16, 2026** Fuel Surcharge report and Knowledge Graph \u2014 one moment while the Git sync finishes!",
+        "topics": [
+          "finishes",
+          "fuel",
+          "graph",
+          "knowledge"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:6e787d05:S36",
+      "type": "chat_turn",
+      "name": "Chat 6e787d05 Turn S36 (assistant)",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "[ASSISTANT S36] All 3 **Monday Fuel** sources are pulled and saved to [Fuel_Surcharge_Report.html](file:///home/krithika/workspace/Fuel/Fuel_Surcharge_Report.html) *(the server restarted briefly right as I was wrapping up \u2014 the Knowledg",
+      "metadata": {
+        "conversation_id": "6e787d05-7427-4ef5-a4aa-d34b8c1b5192",
+        "step_index": 36,
+        "role": "assistant",
+        "created_at": "2026-11-16T02:11:36Z",
+        "content_excerpt": "All 3 **Monday Fuel** sources are pulled and saved to [Fuel_Surcharge_Report.html](file:///home/krithika/workspace/Fuel/Fuel_Surcharge_Report.html) *(the server restarted briefly right as I was wrapping up \u2014 the Knowledge Graph sync & Git push is finishing in the background right now)*.\n\n### Monday Fuel Surcharge Summary \u2014 **Monday, November 16, 2026**\n\n| Carrier / Source | Category | Effective Date | Avg. OHD Price | Rate / Price | Prior Week (Nov 9) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Oceanex** | **Full Load TL2 (10,000 \u2013 54,999 lbs)** | **November 16, 2026** | \u2014 | **`118.1%`** | `121.8%` *(-3.7%)* |\n| **CN 7404** | **Intra-Canada (Weekly Intermodal)** | **November 16, 2026** | **`$6.127`** | **`39.26%`** | `40.64%` / `$6.292` *(-1.38%)* |\n| **CN 7405** | **Intra-Canada (Mo",
+        "topics": [
+          "fuel",
+          "home",
+          "intermodal",
+          "krithika"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:6e787d05:S38",
+      "type": "chat_turn",
+      "name": "Chat 6e787d05 Turn S38 (assistant)",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "[ASSISTANT S38] Here is your **Monday Fuel Surcharge Summary** for **Monday, November 16, 2026** (also updated in [Fuel_Surcharge_Report.html](file:///home/krithika/workspace/Fuel/Fuel_Surcharge_Report.html) and [Bison_FSC_Latest.pdf](f",
+      "metadata": {
+        "conversation_id": "6e787d05-7427-4ef5-a4aa-d34b8c1b5192",
+        "step_index": 38,
+        "role": "assistant",
+        "created_at": "2026-11-16T02:11:58Z",
+        "content_excerpt": "Here is your **Monday Fuel Surcharge Summary** for **Monday, November 16, 2026** (also updated in [Fuel_Surcharge_Report.html](file:///home/krithika/workspace/Fuel/Fuel_Surcharge_Report.html) and [Bison_FSC_Latest.pdf](file:///home/krithika/workspace/Fuel/Bison_FSC_Latest.pdf)):\n\n| Carrier / Source | Category | Effective Date | Avg. OHD Price | Rate / Price | Prior Week (Nov 9) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Oceanex** | **Full Load TL2 (10,000 \u2013 54,999 lbs)** | **November 16, 2026** | \u2014 | **`118.1%`** | `121.8%` *(-3.7%)* |\n| **CN 7404** | **Intra-Canada (Weekly Intermodal)** | **November 16, 2026** | **`$6.127`** | **`39.26%`** | `40.64%` / `$6.292` *(-1.38%)* |\n| **CN 7405** | **Intra-Canada (Monthly Intermodal)** | **November 2026** | **`$6.291`** | **`40.64%`** | `40",
+        "topics": [
+          "fuel",
+          "home",
+          "krithika",
+          "november"
+        ]
+      }
+    },
+    {
+      "id": "topic:oceanex",
+      "type": "topic_entity",
+      "name": "oceanex",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Shared domain topic 'oceanex' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "oceanex"
+      }
+    },
+    {
+      "id": "topic:run-oceanexfuel",
+      "type": "topic_entity",
+      "name": "run-oceanexfuel",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Shared domain topic 'run-oceanexfuel' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "run-oceanexfuel"
+      }
+    },
+    {
+      "id": "topic:linux",
+      "type": "topic_entity",
+      "name": "linux",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Shared domain topic 'linux' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "linux"
+      }
+    },
+    {
+      "id": "topic:command",
+      "type": "topic_entity",
+      "name": "command",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Shared domain topic 'command' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "command"
+      }
+    },
+    {
+      "id": "topic:bash",
+      "type": "topic_entity",
+      "name": "bash",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Shared domain topic 'bash' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "bash"
+      }
+    },
+    {
+      "id": "chat_session:2b8bc1fe",
+      "type": "chat_session",
+      "name": "Chat Session 2b8bc1fe",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "Chat Session 2b8bc1fe (3 turns): krithika@krithika:~/workspace/Oceanex$ run-oceanexfuel.bat run-oceanexfuel.bat: command not found krithika@krithika:~/workspace/Oceanex$ Run-OceanexFuel.bat Run",
+      "metadata": {
+        "conversation_id": "2b8bc1fe-2431-441c-9c19-8e547155738b",
+        "short_id": "2b8bc1fe",
+        "turn_count": 3,
+        "first_question": "krithika@krithika:~/workspace/Oceanex$ run-oceanexfuel.bat run-oceanexfuel.bat: command not found krithika@krithika:~/workspace/Oceanex$ Run-OceanexFuel.bat Run",
+        "source": "antigravity_transcript",
+        "topics": [
+          "krithika",
+          "oceanex",
+          "run-oceanexfuel",
+          "workspace",
+          "home",
+          "linux",
+          "command",
+          "bash"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:2b8bc1fe:S0",
+      "type": "chat_turn",
+      "name": "Chat 2b8bc1fe Turn S0 (user)",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "[USER S0] krithika@krithika:~/workspace/Oceanex$ run-oceanexfuel.bat run-oceanexfuel.bat: command not found krithika@krithika:~/workspace/Oceanex$ Run-OceanexFuel.bat Run-OceanexFuel.bat: command not found krithika@krithika:~/work",
+      "metadata": {
+        "conversation_id": "2b8bc1fe-2431-441c-9c19-8e547155738b",
+        "step_index": 0,
+        "role": "user",
+        "created_at": "2026-11-16T01:48:13Z",
+        "content_excerpt": "krithika@krithika:~/workspace/Oceanex$ run-oceanexfuel.bat\nrun-oceanexfuel.bat: command not found\nkrithika@krithika:~/workspace/Oceanex$ Run-OceanexFuel.bat\nRun-OceanexFuel.bat: command not found\nkrithika@krithika:~/workspace/Oceanex$ .\\Run-OceanexFuel.bat\n.Run-OceanexFuel.bat: command not found\nkrithika@krithika:~/workspace/Oceanex$\n\n<USER_SETTINGS_CHANGE>\nThe user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.\n</USER_SETTINGS_CHANGE>",
+        "topics": [
+          "krithika",
+          "run-oceanexfuel",
+          "oceanex",
+          "workspace"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:2b8bc1fe:S33",
+      "type": "chat_turn",
+      "name": "Chat 2b8bc1fe Turn S33 (assistant)",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "[ASSISTANT S33] That failed because [Run-OceanexFuel.bat](file:///home/krithika/workspace/Oceanex/Run-OceanexFuel.bat) and [Get-OceanexFuel.ps1](file:///home/krithika/workspace/Oceanex/Get-OceanexFuel.ps1) are **Windows** Batch/PowerShe",
+      "metadata": {
+        "conversation_id": "2b8bc1fe-2431-441c-9c19-8e547155738b",
+        "step_index": 33,
+        "role": "assistant",
+        "created_at": "2026-11-16T01:52:36Z",
+        "content_excerpt": "That failed because [Run-OceanexFuel.bat](file:///home/krithika/workspace/Oceanex/Run-OceanexFuel.bat) and [Get-OceanexFuel.ps1](file:///home/krithika/workspace/Oceanex/Get-OceanexFuel.ps1) are **Windows** Batch/PowerShell scripts from your previous machine \u2014 and in Linux `bash`:\n1. `.bat` / `powershell.exe` don't run natively on Linux.\n2. Linux uses a **forward slash** (`./`) instead of a backslash (`.\\`) to run scripts in the current folder (`\\R` in bash escaped the `R`, turning `.\\Run-OceanexFuel.bat` into `.Run-OceanexFuel.bat`).\n\n---\n\n### \u2705 Fixed \u2014 Native Linux Launcher Ready!\n\nI added native Linux equivalents right alongside your Windows scripts so it works on both machines:\n- **[run-oceanexfuel.sh](file:///home/krithika/workspace/Oceanex/run-oceanexfuel.sh)** \u2014 1-command Linux launc",
+        "topics": [
+          "oceanex",
+          "home",
+          "krithika",
+          "run-oceanexfuel"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:2b8bc1fe:S34",
+      "type": "chat_turn",
+      "name": "Chat 2b8bc1fe Turn S34 (user)",
+      "file_path": "chats/transcript_2b8bc1fe.jsonl",
+      "description": "[USER S34] oceanex fuel",
+      "metadata": {
+        "conversation_id": "2b8bc1fe-2431-441c-9c19-8e547155738b",
+        "step_index": 34,
+        "role": "user",
+        "created_at": "2026-11-16T01:54:10Z",
+        "content_excerpt": "oceanex fuel",
+        "topics": [
+          "fuel",
+          "oceanex"
+        ]
+      }
+    },
+    {
+      "id": "topic:left",
+      "type": "topic_entity",
+      "name": "left",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Shared domain topic 'left' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "left"
+      }
+    },
+    {
+      "id": "chat_session:89d702a1",
+      "type": "chat_session",
+      "name": "Chat Session 89d702a1",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "Chat Session 89d702a1 (2 turns): Read @ONBOARDING.md and @VAULT_STUDY_HANDOFF.md and continue teaching me the Ardent Mills Vault program starting at our exact bookmark (Line 60: <mat-sidenav-co",
+      "metadata": {
+        "conversation_id": "89d702a1-7af4-4714-ad96-1cd68b6248fe",
+        "short_id": "89d702a1",
+        "turn_count": 2,
+        "first_question": "Read @ONBOARDING.md and @VAULT_STUDY_HANDOFF.md and continue teaching me the Ardent Mills Vault program starting at our exact bookmark (Line 60: <mat-sidenav-co",
+        "source": "antigravity_transcript",
+        "topics": [
+          "workspace",
+          "vault-study-session",
+          "activemenu",
+          "home",
+          "krithika",
+          "left",
+          "exact",
+          "reports"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:89d702a1:S0",
+      "type": "chat_turn",
+      "name": "Chat 89d702a1 Turn S0 (user)",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "[USER S0] Read @ONBOARDING.md and @VAULT_STUDY_HANDOFF.md and continue teaching me the Ardent Mills Vault program starting at our exact bookmark (Line 60: <mat-sidenav-content>), strictly 1-2 lines at a time, slow, without rushing",
+      "metadata": {
+        "conversation_id": "89d702a1-7af4-4714-ad96-1cd68b6248fe",
+        "step_index": 0,
+        "role": "user",
+        "created_at": "2026-11-16T01:27:30Z",
+        "content_excerpt": "Read @ONBOARDING.md and @VAULT_STUDY_HANDOFF.md and continue teaching me the Ardent Mills Vault program starting at our exact bookmark (Line 60: <mat-sidenav-content>), strictly 1-2 lines at a time, slow, without rushing me!\n\n<USER_SETTINGS_CHANGE>\nThe user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.\n</USER_SETTINGS_CHANGE>",
+        "topics": [
+          "exact",
+          "model",
+          "user_settings_change",
+          "ardent"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:89d702a1:S24",
+      "type": "chat_turn",
+      "name": "Chat 89d702a1 Turn S24 (assistant)",
+      "file_path": "chats/transcript_89d702a1.jsonl",
+      "description": "[ASSISTANT S24] Welcome to your unified workspace, Cathy! I read [ONBOARDING.md](file:///home/krithika/workspace/Vault-Study-Session/ONBOARDING.md), [VAULT_STUDY_HANDOFF.md](file:///home/krithika/workspace/Vault-Study-Session/VAULT_STUD",
+      "metadata": {
+        "conversation_id": "89d702a1-7af4-4714-ad96-1cd68b6248fe",
+        "step_index": 24,
+        "role": "assistant",
+        "created_at": "2026-11-16T01:29:22Z",
+        "content_excerpt": "Welcome to your unified workspace, Cathy! I read [ONBOARDING.md](file:///home/krithika/workspace/Vault-Study-Session/ONBOARDING.md), [VAULT_STUDY_HANDOFF.md](file:///home/krithika/workspace/Vault-Study-Session/VAULT_STUDY_HANDOFF.md), and [app.ts](file:///home/krithika/workspace/Vault-Study-Session/app.ts) *(and copied your handoff files from the space-named `Vault Study Session` folder right into [Vault-Study-Session](file:///home/krithika/workspace/Vault-Study-Session) so everything sits cleanly in one place).*\n\nZero rush \u2014 let's pick up at your exact bookmark, strictly **2 lines** ([app.ts](file:///home/krithika/workspace/Vault-Study-Session/app.ts#L60-L61)):\n\n---\n\n### Lines 60\u201361 of [app.ts](file:///home/krithika/workspace/Vault-Study-Session/app.ts#L60-L61)\n\n```html\n60:       <mat-sid",
+        "topics": [
+          "workspace",
+          "vault-study-session",
+          "activemenu",
+          "home"
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "script:server/utils/install-watch-agent-cli.sh",
+      "target": "cluster_node:mac_vm",
+      "relation": "CONFIGURES_NODE",
+      "metadata": {}
+    },
+    {
+      "source": "script:server/utils/watch-subagents.sh",
+      "target": "cluster_node:mac_vm",
+      "relation": "CONFIGURES_NODE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:cathy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:class",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:qwen",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:next",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:signal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:strong",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:button",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "topic:reports",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "doc:QWEN.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S1",
+      "target": "topic:antigravity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S1",
+      "target": "topic:live",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S1",
+      "target": "topic:qwen",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S1",
+      "target": "topic:shared",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "chat_turn:SHAREDSE:S1",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S2",
+      "target": "topic:qwen",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S2",
+      "target": "topic:agents",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S2",
+      "target": "topic:antigravity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S2",
+      "target": "topic:bookmark",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "chat_turn:SHAREDSE:S2",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S2",
+      "target": "doc:QWEN.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S2",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S3",
+      "target": "topic:cathy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S3",
+      "target": "topic:developer",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S3",
+      "target": "topic:english",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S3",
+      "target": "topic:exact",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "chat_turn:SHAREDSE:S3",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S3",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "chat_turn:SHAREDSE:S4",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S5",
+      "target": "topic:class",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S5",
+      "target": "topic:signal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S5",
+      "target": "topic:button",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S5",
+      "target": "topic:component",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "chat_turn:SHAREDSE:S5",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S5",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "chat_turn:SHAREDSE:S6",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S7",
+      "target": "topic:cathy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S7",
+      "target": "topic:strong",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S7",
+      "target": "topic:next",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:SHAREDSE:S7",
+      "target": "topic:activemenu",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:SHAREDSE",
+      "target": "chat_turn:SHAREDSE:S7",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 20
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "topic:folder",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 19
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "topic:vault",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 18
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "topic:documents",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 17
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 17
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "topic:users",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 17
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "topic:vault_study_handoff",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 16
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "topic:study",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 14
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "doc:README_HOW_TO_START_IN_ZED.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S180",
+      "target": "topic:folder",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S180",
+      "target": "topic:project",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S180",
+      "target": "topic:related",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S180",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S181",
+      "target": "topic:vault",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S181",
+      "target": "topic:afternoon",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S181",
+      "target": "topic:angular",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S181",
+      "target": "topic:antigravity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S181",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S182",
+      "target": "topic:folder",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S182",
+      "target": "topic:study",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S182",
+      "target": "topic:vault",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S182",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S183",
+      "target": "topic:d64f8-e2b6-4833-b3b1-e048de1cf64a",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S183",
+      "target": "topic:folder",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S183",
+      "target": "topic:screenshot",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S183",
+      "target": "topic:study",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S183",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S184",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S184",
+      "target": "topic:creating",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S184",
+      "target": "topic:antigravity",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S184",
+      "target": "topic:folder",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S184",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S187",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S187",
+      "target": "topic:vault_study_handoff",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S187",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S187",
+      "target": "topic:users",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S187",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S187",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S187",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S187",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S188",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S188",
+      "target": "topic:connect",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S188",
+      "target": "topic:documents",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S188",
+      "target": "topic:folder",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S188",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S193",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S193",
+      "target": "topic:vault",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S193",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S193",
+      "target": "topic:users",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S193",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S193",
+      "target": "doc:README_HOW_TO_START_IN_ZED.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S193",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S193",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S193",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S194",
+      "target": "topic:connect",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S194",
+      "target": "topic:next",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S194",
+      "target": "topic:remove",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S194",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S195",
+      "target": "topic:connected",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S195",
+      "target": "topic:next",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S195",
+      "target": "topic:remote",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S195",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S196",
+      "target": "topic:documents",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S196",
+      "target": "topic:vault_study_handoff",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S196",
+      "target": "topic:chats",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S196",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S196",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S196",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S196",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S196",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:transcri:S197",
+      "target": "topic:documents",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S197",
+      "target": "topic:folder",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S197",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:transcri:S197",
+      "target": "topic:place",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:transcri",
+      "target": "chat_turn:transcri:S197",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "topic:workspace",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 29
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 28
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 28
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "topic:accrual",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 26
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "topic:power-automate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 23
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "topic:jsonl",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 21
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "topic:chats",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 17
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "topic:phase",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 14
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S0",
+      "target": "topic:model",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S0",
+      "target": "topic:user_settings_change",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S0",
+      "target": "topic:archive",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S0",
+      "target": "topic:becky",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S0",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S9",
+      "target": "topic:jsonl",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S9",
+      "target": "topic:accrual",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S9",
+      "target": "topic:phase",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S9",
+      "target": "topic:accrual_automation_guide",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S9",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S9",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S48",
+      "target": "topic:accrual_automation_guide",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S48",
+      "target": "topic:automate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S48",
+      "target": "topic:becky_erin_excel_office_scripts",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S48",
+      "target": "topic:chats",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S48",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S50",
+      "target": "topic:workspace",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 15
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S50",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 14
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S50",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 14
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S50",
+      "target": "topic:power-automate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 13
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S50",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S50",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S51",
+      "target": "topic:jsonl",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S51",
+      "target": "topic:accrual",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S51",
+      "target": "topic:phase",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S51",
+      "target": "topic:accrual_automation_guide",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S51",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S51",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S56",
+      "target": "topic:accrual",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S56",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S56",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S56",
+      "target": "topic:power-automate",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S56",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S56",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S57",
+      "target": "topic:ardent",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S57",
+      "target": "topic:bookmark",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S57",
+      "target": "topic:chats",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S57",
+      "target": "topic:continue",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S57",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S57",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S57",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S57",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S68",
+      "target": "topic:vault-study-session",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S68",
+      "target": "topic:mat-sidenav-content",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S68",
+      "target": "topic:activemenu",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S68",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S68",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S68",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S68",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S68",
+      "target": "file:transcript.jsonl",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e8422d1:S69",
+      "target": "topic:update",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S69",
+      "target": "topic:commit",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S69",
+      "target": "topic:everything",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e8422d1:S69",
+      "target": "topic:please",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e8422d1",
+      "target": "chat_turn:6e8422d1:S69",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "topic:fuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 17
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "topic:november",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "topic:workspace",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "topic:intermodal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "topic:monday",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "topic:fuel_surcharge_report",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S0",
+      "target": "topic:model",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S0",
+      "target": "topic:user_settings_change",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S0",
+      "target": "topic:carbon",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S0",
+      "target": "topic:change",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "chat_turn:6e787d05:S0",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e787d05:S29",
+      "target": "topic:status",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "chat_turn:6e787d05:S29",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e787d05:S35",
+      "target": "topic:finishes",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S35",
+      "target": "topic:fuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S35",
+      "target": "topic:graph",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S35",
+      "target": "topic:knowledge",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "chat_turn:6e787d05:S35",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e787d05:S36",
+      "target": "topic:fuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S36",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S36",
+      "target": "topic:intermodal",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S36",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "chat_turn:6e787d05:S36",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:6e787d05:S38",
+      "target": "topic:fuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S38",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S38",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:6e787d05:S38",
+      "target": "topic:november",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:6e787d05",
+      "target": "chat_turn:6e787d05:S38",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 16
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "topic:oceanex",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 15
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "topic:run-oceanexfuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 14
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "topic:workspace",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 12
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "topic:linux",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "topic:command",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "topic:bash",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S0",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S0",
+      "target": "topic:run-oceanexfuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S0",
+      "target": "topic:oceanex",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S0",
+      "target": "topic:workspace",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "chat_turn:2b8bc1fe:S0",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S33",
+      "target": "topic:oceanex",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S33",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S33",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S33",
+      "target": "topic:run-oceanexfuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "chat_turn:2b8bc1fe:S33",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S34",
+      "target": "topic:fuel",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:2b8bc1fe:S34",
+      "target": "topic:oceanex",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:2b8bc1fe",
+      "target": "chat_turn:2b8bc1fe:S34",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "topic:workspace",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "topic:vault-study-session",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "topic:activemenu",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "topic:left",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "topic:exact",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "topic:reports",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:89d702a1:S0",
+      "target": "topic:exact",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:89d702a1:S0",
+      "target": "topic:model",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:89d702a1:S0",
+      "target": "topic:user_settings_change",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:89d702a1:S0",
+      "target": "topic:ardent",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "chat_turn:89d702a1:S0",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:89d702a1:S0",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:89d702a1:S24",
+      "target": "topic:workspace",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 9
+      }
+    },
+    {
+      "source": "chat_turn:89d702a1:S24",
+      "target": "topic:vault-study-session",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 8
+      }
+    },
+    {
+      "source": "chat_turn:89d702a1:S24",
+      "target": "topic:activemenu",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_turn:89d702a1:S24",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 7
+      }
+    },
+    {
+      "source": "chat_session:89d702a1",
+      "target": "chat_turn:89d702a1:S24",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:89d702a1:S24",
+      "target": "doc:VAULT_STUDY_HANDOFF.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:89d702a1:S24",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "script:server/utils/install-watch-agent-cli.sh",
+      "target": "script:server/utils/watch-subagents.sh",
+      "relation": "CALLS_SCRIPT",
+      "metadata": {}
+    }
+  ],
+  "file_hashes": {
+    "DAILY_WALKTHROUGH_BOOKMARK.md": "648a9a9da18c7c3aeb56290666e287dab6a78189af5c0d36e61a13e15aea9ecb",
+    "QWEN.md": "a5113fac2f21c09ac874481201f0600ab28f2d30e0d6b5f42cf23b1b7712b08c",
+    "README_HOW_TO_START_IN_ZED.md": "a4166a1082470aee34078e9094537739bbd146ae237e32dea4723a1862caad0d",
+    "VAULT_STUDY_HANDOFF.md": "5e25e0a5c52b40b2d01436e56d96d06e2352f70eec083ba7429a52b8b306e992",
+    "app.ts": "8e7b53f39938ad2040dd39d835e4a5c54b5ad5f78553f2437f3cb1089cbf57eb",
+    "transcript.jsonl": "1f2dc994673afb7b611b827c53a32339bd25928ec0f3289939f89b4a4660b494",
+    "chats/SHARED_SESSION_STATE.md": "e5edd497ce3b5c8db0b96986448a7bdc9035df6ca92bb9be1e5905e385d0a0a6",
+    "chats/transcript.jsonl": "1f2dc994673afb7b611b827c53a32339bd25928ec0f3289939f89b4a4660b494",
+    "server/utils/install-watch-agent-cli.sh": "aba3d385a40bf2db30e939a0947025f8075cb01589cc923c1e32a38f5dbd35c3",
+    "server/utils/watch-subagents.sh": "92190317c55b2730fe941acb7f25f4f0434a1732c39f75ebd015d000245dc544",
+    "repo.md": "b8e72ae805b15c44156c52326c699d5fb960073c915790f7f675e79284bed660"
+  }
+}

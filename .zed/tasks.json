@@ -1,0 +1,57 @@
+[
+  {
+    "label": "watch-agent (Unified Agent & Subagent Monitor)",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "exec \"$HOME/.local/bin/watch-agent\""
+    ],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "watch-subagents (Delegated Subagents Only)",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "exec \"$HOME/.local/bin/watch-subagents\""
+    ],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "\ud83d\udd0d Query Project Knowledge Graph (query_kg.py --stats)",
+    "command": "python3",
+    "args": [
+      "/home/krithika/workspace/Vault-Study-Session/knowledge_graph/query_kg.py",
+      "--stats"
+    ],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "\ud83d\udd04 Rebuild & Sync Project Knowledge Graph (--pre-commit-hook)",
+    "command": "python3",
+    "args": [
+      "/home/krithika/workspace/Vault-Study-Session/knowledge_graph/query_kg.py",
+      "--pre-commit-hook"
+    ],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "zedCheck",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "exec \"$HOME/.local/bin/watch-agent\""
+    ],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  }
+]

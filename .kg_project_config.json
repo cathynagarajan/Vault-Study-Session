@@ -1,0 +1,19 @@
+{
+  "project_name": "Vault-Study-Session",
+  "project_slug": "vault_study_session",
+  "project_path": "/home/krithika/workspace/Vault-Study-Session",
+  "target_host": "192.168.1.163",
+  "ssh_user": "krithika",
+  "developer_name": "Krithika",
+  "git_remote_url": "https://github.com/cathynagarajan/Vault-Study-Session.git",
+  "git_branch": "main",
+  "git_author_name": "Krithika",
+  "git_author_email": "cathynagarajan@gmail.com",
+  "single_repo_mode": true,
+  "cluster_5node_sync": false,
+  "pgvector_host": "192.168.1.155",
+  "pgvector_port": 30432,
+  "pgvector_table": "kg_vectors_vault_study_session",
+  "mcp_gateway": "http://192.168.1.181:8000/mcp",
+  "updated_at": "2026-11-16T01:24:56.465407+00:00"
+}
