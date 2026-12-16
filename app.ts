@@ -47,7 +47,7 @@ import { VaultService } from './vault.service';
     <!-- MAIN FRAME BELOW CEILING: Left Menu (<mat-sidenav>) + Right Workspace (<mat-sidenav-content>) -->
     <mat-sidenav-container>
 
-      <!-- LEFT MENU: Every click calls selectMenu(item) -> router.navigate([item.route])! -->
+      <!-- LEFT MENU: Every click routes to real Vault URLs + ?companyCode=us01&shipTo=CUST... -->
       <mat-sidenav #sidenav mode="side" opened class="drawer">
         @for (item of menuItems; track item.name) {
           <button class="nav-item" [class.active]="vault.activeMenu == item.name" (click)="selectMenu(item)">
@@ -70,7 +70,7 @@ import { VaultService } from './vault.service';
         <!-- ROUTER OUTLET: Angular plugs whichever of the 7 screen components matches the URL right here! -->
         <router-outlet />
 
-        <!-- POPUP 1: ONE REUSABLE DYNAMIC SEARCH POPUP MODAL (Shared by Templates, Flat Pricing, Contracts & Agreements!) -->
+        <!-- POPUP 1: ONE REUSABLE DYNAMIC SEARCH POPUP MODAL -->
         @if (vault.showSearchModal) {
           <div class="backdrop" (click)="vault.showSearchModal = false">
             <div class="modal-box" (click)="$event.stopPropagation()">
@@ -128,42 +128,61 @@ export class App {
   shipToHeader      = 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ';
   territoryList     = ['Northeast - NE01', 'Midwest - MW02', 'West - WE03'];
 
-  // Each Left Menu item now has its own clean URL route!
+  // Real Ardent Mills Vault URL structure!
   menuItems = [
-    { icon: '&#128196;', name: 'Templates',    route: '/templates' },
-    { icon: '&#128181;', name: 'Flat Pricing', route: '/flat-pricing' },
-    { icon: '&#128221;', name: 'Contracts',    route: '/contracts' },
-    { icon: '&#127991;', name: 'Agreements',   route: '/agreements' },
-    { icon: '&#128202;', name: 'Reports',      route: '/reports' },
-    { icon: '&#128666;', name: 'Freight',      route: '/freight' },
-    { icon: '&#9881;',   name: 'Settings',     route: '/settings' }
+    { icon: '&#128196;', name: 'Templates',    route: '/templates/templates-main' },
+    { icon: '&#128181;', name: 'Flat Pricing', route: '/flat-pricing/flat-pricing-main' },
+    { icon: '&#128221;', name: 'Contracts',    route: '/contracts/contracts-main' },
+    { icon: '&#127991;', name: 'Agreements',   route: '/agreements/agreements-main' },
+    { icon: '&#128202;', name: 'Reports',      route: '/reports/reports-main' },
+    { icon: '&#128666;', name: 'Freight',      route: '/freight-rate/freight-rate-main' },
+    { icon: '&#9881;',   name: 'Settings',     route: '/settings/cache-panel' }
   ];
 
-  // Keeps Left Menu highlight synced if you type any URL directly or press Browser Back/Forward!
+  // Builds ?companyCode=us01&shipTo=CUST020734 (just like real Vault!)
+  getQueryParams(menuName: string) {
+    if (menuName === 'Reports' || menuName === 'Settings') return {};
+    const code = (this.vault.location.split(' ')[0] || 'US01').toLowerCase();
+    const cust = (this.vault.selectedCustomer || this.shipToHeader).split(' ')[0];
+    return { companyCode: code, shipTo: cust };
+  }
+
+  // Syncs Left Menu & Ship-To header even if you paste a real Vault URL with ?companyCode=us01&shipTo=CUST000551!
   constructor() {
     this.router.events.subscribe(ev => {
       if (ev instanceof NavigationEnd) {
-        const found = this.menuItems.find(m => m.route === ev.urlAfterRedirects);
+        const [cleanPath, query] = ev.urlAfterRedirects.split('?');
+        const found = this.menuItems.find(m => m.route === cleanPath);
         if (found && this.vault.activeMenu !== found.name) {
           this.vault.activeMenu = found.name;
           this.vault.showSearchModal = ['Templates', 'Flat Pricing', 'Contracts', 'Agreements'].includes(found.name);
+        }
+        const params = new URLSearchParams(query || '');
+        const urlShipTo = params.get('shipTo');
+        if (urlShipTo) {
+          const matchCust = this.vault.customerList.find(c => c.startsWith(urlShipTo));
+          this.vault.selectedCustomer = matchCust || urlShipTo;
         }
       }
     });
   }
 
-  // Runs when you click any of the 7 Left Menu items -> navigates to its URL route!
+  // Navigates to e.g. /freight-rate/freight-rate-main?companyCode=us01&shipTo=CUST020734
   selectMenu(item: any) {
     this.vault.activeMenu = item.name;
     this.vault.showSearchModal = ['Templates', 'Flat Pricing', 'Contracts', 'Agreements'].includes(item.name);
-    this.router.navigate([item.route]);
+    this.router.navigate([item.route], { queryParams: this.getQueryParams(item.name) });
   }
 
-  // Runs when you click "Search" inside the Search Popup Modal
+  // Runs Search & updates ?companyCode=us01&shipTo=CUST... in Chrome's URL bar!
   runUnifiedSearch() {
     this.vault.displayedTemplates = [{ id: '48210', export: 'No', lastDate: '11/13/2026', shipTo: this.vault.selectedCustomer, shipFrom: '1001 - ALBANY NY' }];
     this.vault.displayedContracts = [{ id: 'CTR-90042', date: '11/13/2026', po: 'PO-77412', soldTo: this.vault.selectedCustomer, shipTo: 'CLIFTON, NJ', site: '1001 - ALBANY NY', price: '24.50', availBal: '2,200 CWT' }];
     this.vault.searchResultBanner = 'Loaded Flat Pricing for ' + this.vault.selectedCustomer + ' (' + this.marketDate + ')';
     this.vault.showSearchModal = false;
+    const current = this.menuItems.find(m => m.name === this.vault.activeMenu);
+    if (current) {
+      this.router.navigate([current.route], { queryParams: this.getQueryParams(current.name) });
+    }
   }
 }

@@ -2,28 +2,22 @@
   "metadata": {
     "kg_version": "4.4.1",
     "repository": "/home/krithika/workspace/Vault-Study-Session",
-    "generated_at": "2026-12-16T03:48:06.025637+00:00",
+    "generated_at": "2026-12-16T03:52:40.039180+00:00",
     "total_files_indexed": 22,
-    "total_nodes": 386,
-    "total_edges": 651,
+    "total_nodes": 387,
+    "total_edges": 655,
     "node_type_counts": {
       "chat_session": 10,
       "chat_turn": 108,
       "config_file": 13,
       "document": 5,
       "shell_script": 2,
-      "topic_entity": 248
+      "topic_entity": 249
     }
   },
   "last_change_check": {
     "changed": true,
-    "added": [
-      "agreements.ts",
-      "flat-pricing.ts",
-      "reports.ts",
-      "settings.ts",
-      "templates.ts"
-    ],
+    "added": [],
     "modified": [
       "Install-Phase2-Vault-Routing.ps1",
       "app.routes.ts",
@@ -31,21 +25,21 @@
       "vault.service.ts"
     ],
     "removed": [],
-    "files_parsed": 9,
-    "files_cached_reused": 11,
+    "files_parsed": 4,
+    "files_cached_reused": 16,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/Vault-Study-Session/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 13,
-      "nodes_deleted": 6,
-      "edges_upserted": 28,
-      "edges_deleted": 12,
+      "nodes_upserted": 7,
+      "nodes_deleted": 4,
+      "edges_upserted": 30,
+      "edges_deleted": 20,
       "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 10,
+      "files_upserted": 5,
       "files_deleted": 0,
-      "total_nodes_in_db": 386,
-      "total_edges_in_db": 651,
+      "total_nodes_in_db": 387,
+      "total_edges_in_db": 655,
       "total_files_tracked": 23
     }
   },
@@ -910,7 +904,7 @@
       "id": "topic:vault",
       "type": "topic_entity",
       "name": "vault",
-      "file_path": "chats/transcript.jsonl",
+      "file_path": "chats/transcript_223497e1.jsonl",
       "description": "Shared domain topic 'vault' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "vault"
@@ -1347,16 +1341,6 @@
       }
     },
     {
-      "id": "topic:freight",
-      "type": "topic_entity",
-      "name": "freight",
-      "file_path": "chats/transcript_24edda6e.jsonl",
-      "description": "Shared domain topic 'freight' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "freight"
-      }
-    },
-    {
       "id": "topic:contracts",
       "type": "topic_entity",
       "name": "contracts",
@@ -1387,6 +1371,26 @@
       }
     },
     {
+      "id": "topic:workspace",
+      "type": "topic_entity",
+      "name": "workspace",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'workspace' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "workspace"
+      }
+    },
+    {
+      "id": "topic:freight",
+      "type": "topic_entity",
+      "name": "freight",
+      "file_path": "chats/transcript_24edda6e.jsonl",
+      "description": "Shared domain topic 'freight' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "freight"
+      }
+    },
+    {
       "id": "topic:click",
       "type": "topic_entity",
       "name": "click",
@@ -1397,47 +1401,37 @@
       }
     },
     {
-      "id": "topic:github",
-      "type": "topic_entity",
-      "name": "github",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'github' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "github"
-      }
-    },
-    {
-      "id": "topic:office",
-      "type": "topic_entity",
-      "name": "office",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'office' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "office"
-      }
-    },
-    {
       "id": "chat_session:223497e1",
       "type": "chat_session",
       "name": "Chat Session 223497e1",
       "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Chat Session 223497e1 (20 turns): let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
+      "description": "Chat Session 223497e1 (22 turns): let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
       "metadata": {
         "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
         "short_id": "223497e1",
-        "turn_count": 20,
+        "turn_count": 22,
         "first_question": "let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
         "source": "antigravity_transcript",
         "topics": [
-          "freight",
           "contracts",
           "vault-study-session",
           "home",
-          "click",
-          "github",
           "krithika",
-          "office"
+          "workspace",
+          "freight",
+          "click",
+          "vault"
         ]
+      }
+    },
+    {
+      "id": "topic:install",
+      "type": "topic_entity",
+      "name": "install",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'install' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "install"
       }
     },
     {
@@ -1451,73 +1445,13 @@
       }
     },
     {
-      "id": "topic:download",
+      "id": "topic:office",
       "type": "topic_entity",
-      "name": "download",
+      "name": "office",
       "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'download' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'office' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "download"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S74",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S74 (user)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[USER S74] you are running on my home machine, not on office machine - should i not download routing in office laptop",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 74,
-        "role": "user",
-        "created_at": "2026-12-16T03:33:09Z",
-        "content_excerpt": "you are running on my home machine, not on office machine - should i not download routing in office laptop",
-        "topics": [
-          "machine",
-          "office",
-          "download",
-          "home"
-        ]
-      }
-    },
-    {
-      "id": "topic:laptop",
-      "type": "topic_entity",
-      "name": "laptop",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'laptop' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "laptop"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S77",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S77 (assistant)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[ASSISTANT S77] **Zero download / zero `npm install` needed on your office laptop!** \ud83c\udf89 1. **Routing is ALREADY installed inside `hello-cathy`:** When `hello-cathy` was first created, Angular automatically put `@angular/router` inside `C",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 77,
-        "role": "assistant",
-        "created_at": "2026-12-16T03:33:24Z",
-        "content_excerpt": "**Zero download / zero `npm install` needed on your office laptop!** \ud83c\udf89\n\n1. **Routing is ALREADY installed inside `hello-cathy`:**\n   When `hello-cathy` was first created, Angular automatically put `@angular/router` inside `C:\\Users\\e103446\\Documents\\hello-cathy\\node_modules\\@angular\\router`. We just import it in TypeScript\u2014**nothing to download from the internet** on your office laptop!\n\n2. **Super easy way to get the files from your home machine to your office laptop:**\n   I can push [Install-Phase2-Vault-Routing.ps1](file:///home/krithika/workspace/Vault-Study-Session/Install-Phase2-Vault-Routing.ps1) (and the `.ts` files) straight to your GitHub (`github.com/cathynagarajan/Vault-Study-Session`). Then on your **office laptop**, you just open that GitHub page in Chrome, click the **1-clic",
-        "topics": [
-          "github",
-          "laptop",
-          "office",
-          "angular"
-        ]
-      }
-    },
-    {
-      "id": "topic:install",
-      "type": "topic_entity",
-      "name": "install",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'install' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "install"
+        "keyword": "office"
       }
     },
     {
@@ -1551,16 +1485,6 @@
       }
     },
     {
-      "id": "topic:workspace",
-      "type": "topic_entity",
-      "name": "workspace",
-      "file_path": "chats/transcript_6e787d05.jsonl",
-      "description": "Shared domain topic 'workspace' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "workspace"
-      }
-    },
-    {
       "id": "chat_turn:223497e1:S85",
       "type": "chat_turn",
       "name": "Chat 223497e1 Turn S85 (assistant)",
@@ -1578,6 +1502,16 @@
           "vault-study-session",
           "workspace"
         ]
+      }
+    },
+    {
+      "id": "topic:github",
+      "type": "topic_entity",
+      "name": "github",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'github' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "github"
       }
     },
     {
@@ -1916,6 +1850,76 @@
           "copy",
           "explain",
           "flow"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S114",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S114 (assistant)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[ASSISTANT S114] All **7 screens** are now split into their own clean files and pushed to GitHub (`64d28b8`)! Just refresh (`F5`) your GitHub `Install-Phase2-Vault-Routing.ps1` tab, click **Copy** (next to `Raw`), and paste into **PowerS",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 114,
+        "role": "assistant",
+        "created_at": "2026-12-16T03:48:11Z",
+        "content_excerpt": "All **7 screens** are now split into their own clean files and pushed to GitHub (`64d28b8`)! Just refresh (`F5`) your GitHub `Install-Phase2-Vault-Routing.ps1` tab, click **Copy** (next to `Raw`), and paste into **PowerShell Tab 2**.\n\nHere is the exact plain-English flow of what everything does:\n\n---\n\n### 1. What Did PowerShell Actually Do?\nPowerShell does **not** run Angular at all\u2014`Set-Content` is just a **1-second \"Save-As\" robot**!\nInstead of you opening Notepad 10 separate times to save 10 `.ts` files into `hello-cathy\\src\\app\\`, that paste wrote all 10 `.ts` files onto your laptop's hard drive at once. **Tab 1 (`ng serve`)** watches `src\\app\\`, sees the new `.ts` files, and rebuilds `http://localhost:4200` automatically.\n\n---\n\n### 2. What Lives Inside Your `hello-cathy\\src\\app\\` Fold",
+        "topics": [
+          "contracts",
+          "home",
+          "krithika",
+          "vault-study-session"
+        ]
+      }
+    },
+    {
+      "id": "topic:ardentmills",
+      "type": "topic_entity",
+      "name": "ardentmills",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'ardentmills' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "ardentmills"
+      }
+    },
+    {
+      "id": "topic:comes",
+      "type": "topic_entity",
+      "name": "comes",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'comes' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "comes"
+      }
+    },
+    {
+      "id": "topic:companycode",
+      "type": "topic_entity",
+      "name": "companycode",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'companycode' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "companycode"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S115",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S115 (user)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[USER S115] in vault, it comes as https://vault.ardentmills.com/freight-rate/freight-rate-main?companyCode=us01&shipTo=CUST000551 - can we do something like that? my app.ts is still 324 lines - i am unable to understand what is hape",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 115,
+        "role": "user",
+        "created_at": "2026-12-16T03:51:06Z",
+        "content_excerpt": "in vault, it comes as https://vault.ardentmills.com/freight-rate/freight-rate-main?companyCode=us01&shipTo=CUST000551 - can we do something like that? my app.ts is still 324 lines - i am unable to understand what is hapenieng",
+        "topics": [
+          "vault",
+          "ardentmills",
+          "comes",
+          "companycode"
         ]
       }
     },
@@ -6261,18 +6265,10 @@
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:freight",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 13
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
       "target": "topic:contracts",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 12
+        "count": 21
       }
     },
     {
@@ -6280,7 +6276,7 @@
       "target": "topic:vault-study-session",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 12
+        "count": 20
       }
     },
     {
@@ -6288,23 +6284,7 @@
       "target": "topic:home",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 11
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "topic:click",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "topic:github",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
+        "count": 18
       }
     },
     {
@@ -6312,15 +6292,39 @@
       "target": "topic:krithika",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 9
+        "count": 18
       }
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:office",
+      "target": "topic:workspace",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 9
+        "count": 18
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "topic:freight",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 15
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "topic:click",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "topic:vault",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
       }
     },
     {
@@ -6386,130 +6390,6 @@
     {
       "source": "chat_session:223497e1",
       "target": "file:vault.service.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S74",
-      "target": "topic:machine",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S74",
-      "target": "topic:office",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S74",
-      "target": "topic:download",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S74",
-      "target": "topic:home",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S74",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "topic:github",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "topic:laptop",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "topic:office",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "topic:angular",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S77",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "file:Install-Phase2-Vault-Routing.ps1",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "file:agreements.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "file:contracts.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "file:flat-pricing.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "file:freight.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "file:reports.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "file:settings.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S77",
-      "target": "file:templates.ts",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
@@ -6943,6 +6823,154 @@
       "source": "chat_session:223497e1",
       "target": "chat_turn:223497e1:S102",
       "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "topic:contracts",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 11
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "topic:vault-study-session",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 10
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S114",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:Install-Phase2-Vault-Routing.ps1",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:agreements.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:app.routes.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:contracts.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:flat-pricing.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:freight.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:reports.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:settings.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:templates.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S114",
+      "target": "file:vault.service.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S115",
+      "target": "topic:vault",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S115",
+      "target": "topic:ardentmills",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S115",
+      "target": "topic:comes",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S115",
+      "target": "topic:companycode",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S115",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S115",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
@@ -10199,13 +10227,13 @@
   "file_hashes": {
     "CARL_DEMO_PLAYBOOK.md": "e67fbb217556930d7adc2a3ba01b75e8ac6a9e38b51a99ae0ab65933f8451475",
     "DAILY_WALKTHROUGH_BOOKMARK.md": "402284302e6cdd7955b3db00c13cbc34a032284b0945a03fa03955b119a2c65f",
-    "Install-Phase2-Vault-Routing.ps1": "5fcf29fab618221ae3e3489c733acf33dadbd822e8a965773ad1f1414ee493be",
+    "Install-Phase2-Vault-Routing.ps1": "c691c0ecbc305bc090c50b6370073367557350947050769faad4d8b59fccde6e",
     "QWEN.md": "a5113fac2f21c09ac874481201f0600ab28f2d30e0d6b5f42cf23b1b7712b08c",
     "README_HOW_TO_START_IN_ZED.md": "a4166a1082470aee34078e9094537739bbd146ae237e32dea4723a1862caad0d",
     "VAULT_STUDY_HANDOFF.md": "5e25e0a5c52b40b2d01436e56d96d06e2352f70eec083ba7429a52b8b306e992",
     "agreements.ts": "cdf1cce3deec6774a99c546c5d898b14adc91c5274e4432b5c7d054d3b24ef56",
-    "app.routes.ts": "c1f32a9fb35edb4be421bc5c2468cfed26e9dca01ba3a8b793ea0dc9dde359c7",
-    "app.ts": "5a4245ad9e65ad99a8bc104a250e48d6d460cd65b388a50c65495ad1a5cbdbe3",
+    "app.routes.ts": "5a1de2fcc7812df0a22cb0b13251b0725b670fa6783a14b1fc2c591dcd1b9fda",
+    "app.ts": "a3f045d73f1e0bcec1141934fb31bc4893b7ced0bd6283bf5dc80a7cf770aa24",
     "contracts.ts": "73508cdeb3dcbf7ac3acb3301faa3ef0973d74bf9d79ee25e0335ebac5019042",
     "flat-pricing.ts": "4902fdb7480d3da5bb73e3cd9da929db7d346494a46c96bb6f339edcf22c179e",
     "freight.ts": "13681e20b0cd29fe7f3a8d97cc5d86f85c755d45a3d0122e5d3068a31d382c1c",
@@ -10213,12 +10241,12 @@
     "settings.ts": "0f07afdc67344bce1de7430ee1f494fa8a338d4640a29890d4234904d0ed8b59",
     "templates.ts": "7ac4f310352611634c92a81b004cc010c31f663cabc8e9b097496deab74d7c69",
     "transcript.jsonl": "1f2dc994673afb7b611b827c53a32339bd25928ec0f3289939f89b4a4660b494",
-    "vault.service.ts": "6e4b2e17953bbeb417ec5e0b2cef5cf83dc97989c4c8b5c296a01a345c1a42c4",
+    "vault.service.ts": "4b9cfb9bae0d20ce9956b4b0448a4fe15f0d6d93072a632c31a6e8d33ed216fd",
     "chats/SHARED_SESSION_STATE.md": "e5edd497ce3b5c8db0b96986448a7bdc9035df6ca92bb9be1e5905e385d0a0a6",
     "chats/transcript.jsonl": "1f2dc994673afb7b611b827c53a32339bd25928ec0f3289939f89b4a4660b494",
     "documents/app_phase1_monolith_backup.ts": "48ef797700f278d96cf73e8c537e30b099e9859ab9749613b52a2511cb1b4a5b",
     "server/utils/install-watch-agent-cli.sh": "aba3d385a40bf2db30e939a0947025f8075cb01589cc923c1e32a38f5dbd35c3",
     "server/utils/watch-subagents.sh": "92190317c55b2730fe941acb7f25f4f0434a1732c39f75ebd015d000245dc544",
-    "repo.md": "192375dd7c218ed65175cb850c31d5cc4cba24ca6909f4b3241688ce4ebcec93"
+    "repo.md": "5b58ff23b4024f9f6f1f6a3c344e426b7dd6d86bef5f8704f9ed8881e63a9283"
   }
 }

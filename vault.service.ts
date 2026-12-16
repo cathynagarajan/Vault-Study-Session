@@ -24,7 +24,8 @@ export class VaultService {
   selectedCustomer   = '';
   customerList       = [
     'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ',
-    'CUST019200 - SYSCO CINCINNATI (Knight)'
+    'CUST019200 - SYSCO CINCINNATI (Knight)',
+    'CUST000551 - CONTINENTAL MILLS BAKERY'
   ];
 
   // Populated by Search Modal in app.ts -> displayed by templates.ts, flat-pricing.ts & contracts.ts!
