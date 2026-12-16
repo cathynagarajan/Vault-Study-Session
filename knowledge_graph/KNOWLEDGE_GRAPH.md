@@ -1,10 +1,10 @@
 # Kubernetes Repository Knowledge Graph
 
 - **Repository Root**: `/home/krithika/workspace/Vault-Study-Session`
-- **Last Updated**: `2026-12-16T03:42:44.413922+00:00`
-- **Indexed Files**: `17`
-- **Total Graph Nodes**: `381`
-- **Total Graph Edges**: `639`
+- **Last Updated**: `2026-12-16T03:48:06.025637+00:00`
+- **Indexed Files**: `22`
+- **Total Graph Nodes**: `386`
+- **Total Graph Edges**: `651`
 
 ## Entity Counts by Type
 
@@ -12,7 +12,7 @@
 | :--- | :---: |
 | `chat_session` | 10 |
 | `chat_turn` | 108 |
-| `config_file` | 8 |
+| `config_file` | 13 |
 | `document` | 5 |
 | `shell_script` | 2 |
 | `topic_entity` | 248 |

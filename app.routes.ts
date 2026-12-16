@@ -1,13 +1,23 @@
 // ============================================================================
-// APP.ROUTES.TS -- URL ROUTING MAP FOR /contracts AND /freight
+// APP.ROUTES.TS -- COMPLETE 7-SCREEN URL ROUTING MAP FOR VAULT PORTAL
 // ============================================================================
 import { Routes } from '@angular/router';
+import { Templates } from './templates';
+import { FlatPricing } from './flat-pricing';
 import { Contracts } from './contracts';
+import { Agreements } from './agreements';
+import { Reports } from './reports';
 import { Freight } from './freight';
+import { Settings } from './settings';
 
 export const routes: Routes = [
-  { path: 'contracts', component: Contracts }, // http://localhost:4200/contracts -> loads Contracts
-  { path: 'freight',   component: Freight },   // http://localhost:4200/freight   -> loads Freight
-  { path: '',          children: [] },         // http://localhost:4200/          -> shell screens in app.ts
-  { path: '**',        redirectTo: '' }        // Safety net: unknown URLs return cleanly to /
+  { path: '',             redirectTo: 'templates', pathMatch: 'full' },
+  { path: 'templates',    component: Templates },
+  { path: 'flat-pricing', component: FlatPricing },
+  { path: 'contracts',    component: Contracts },
+  { path: 'agreements',   component: Agreements },
+  { path: 'reports',      component: Reports },
+  { path: 'freight',      component: Freight },
+  { path: 'settings',     component: Settings },
+  { path: '**',           redirectTo: 'templates' }
 ];

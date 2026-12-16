@@ -1,9 +1,9 @@
 // ============================================================================
-// VAULT.SERVICE.TS -- SHARED PANTRY FOR ROUTED SCREENS (app.ts + contracts.ts + freight.ts)
+// VAULT.SERVICE.TS -- SHARED DATA & SIGNALS ACROSS SHELL + ROUTED SCREENS
 // ============================================================================
 import { Injectable, signal, computed } from '@angular/core';
 
-@Injectable({ providedIn: 'root' }) // providedIn: 'root' = ONE shared copy across the whole app!
+@Injectable({ providedIn: 'root' }) // providedIn: 'root' = ONE shared pantry across the whole app!
 export class VaultService {
   // Clifton Bakery 5-Row Freight List stored as a reactive Angular Signal!
   freightList = signal<any[]>([
@@ -14,19 +14,21 @@ export class VaultService {
     { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1023 - MOUNT POCONO PA, POCONO SUMMIT, PA', stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.20', c2: '2.20', c3: '2.14' }
   ]);
 
-  // 5S computed() Signal: Top toolbar {{ vault.freightCount() }} auto-updates when freight.ts adds/deletes rows!
+  // 5S computed() Signal: Top ceiling {{ vault.freightCount() }} auto-updates when freight.ts adds/deletes rows!
   freightCount = computed(() => this.freightList().length);
 
-  // Shared Navigation, Search Modal & Customer Header State
-  activeMenu      = 'Templates';
-  showSearchModal = true;
-  location        = 'US01 - Ardent Mills, LLC';
-  selectedCustomer = '';
-  customerList    = [
+  // Shared Navigation, Customer Header & Search Modal State
+  activeMenu         = 'Templates';
+  showSearchModal    = true;
+  location           = 'US01 - Ardent Mills, LLC';
+  selectedCustomer   = '';
+  customerList       = [
     'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ',
     'CUST019200 - SYSCO CINCINNATI (Knight)'
   ];
 
-  // Populated by Search Modal in app.ts -> displayed by contracts.ts table!
+  // Populated by Search Modal in app.ts -> displayed by templates.ts, flat-pricing.ts & contracts.ts!
+  displayedTemplates: any[] = [];
   displayedContracts: any[] = [];
+  searchResultBanner = '';
 }

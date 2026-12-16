@@ -4,8 +4,8 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 - **Repository Root**: `/home/krithika/workspace/Vault-Study-Session`
 - **Top-Level Parent Folders Processed**: `3` (plus repository root `.` files)
-- **Total Indexed Files**: `17`
-- **Total Knowledge Graph Nodes**: `381`
+- **Total Indexed Files**: `22`
+- **Total Knowledge Graph Nodes**: `386`
 
 ---
 
@@ -21,7 +21,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | Location | Absolute Path | Indexed Root Files | Extracted KG Nodes | Description |
 | :--- | :--- | :---: | :---: | :--- |
-| `.` (Root Files) | `/home/krithika/workspace/Vault-Study-Session/` | `12` | `12` | Repository root configuration, rules, and entrypoints (`network_config.json`, `rules.md`, `resources.md`, `repo.md`, `global.md`, `CLAUDE.md`, `README.md`, `query_kg.py`) |
+| `.` (Root Files) | `/home/krithika/workspace/Vault-Study-Session/` | `17` | `17` | Repository root configuration, rules, and entrypoints (`network_config.json`, `rules.md`, `resources.md`, `repo.md`, `global.md`, `CLAUDE.md`, `README.md`, `query_kg.py`) |
 
 ---
 
@@ -32,7 +32,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 | `chats/` | `chat_session`: 10, `chat_turn`: 108, `topic_entity`: 248 |
 | `documents/` | `config_file`: 1 |
 | `server/` | `shell_script`: 2 |
-| `.` (Root Files) | `config_file`: 7, `document`: 5 |
+| `.` (Root Files) | `config_file`: 12, `document`: 5 |
 
 ---
 
