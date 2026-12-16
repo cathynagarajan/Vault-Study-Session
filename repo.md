@@ -3,9 +3,9 @@
 This file maintains the authoritative inventory of all **top-level parent folders** in `/home/krithika/workspace/Vault-Study-Session` that are scanned, parsed, and indexed by [`knowledge_graph/query_kg.py`](knowledge_graph/query_kg.py).
 
 - **Repository Root**: `/home/krithika/workspace/Vault-Study-Session`
-- **Top-Level Parent Folders Processed**: `2` (plus repository root `.` files)
-- **Total Indexed Files**: `10`
-- **Total Knowledge Graph Nodes**: `128`
+- **Top-Level Parent Folders Processed**: `3` (plus repository root `.` files)
+- **Total Indexed Files**: `17`
+- **Total Knowledge Graph Nodes**: `376`
 
 ---
 
@@ -13,14 +13,15 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | # | Top-Level Parent Folder | Absolute Path | Indexed Files | Extracted KG Nodes | Key Subfolders | Description & Scope |
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
-| 1 | [`chats/`](chats) | `/home/krithika/workspace/Vault-Study-Session/chats/` | `2` | `120` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
-| 2 | [`server/`](server) | `/home/krithika/workspace/Vault-Study-Session/server/` | `2` | `2` | `utils/` | K3s control plane setup (`k3s-images.sh`, `k3s-server.sh`), Lima VM config, Kaniko builders, PostgreSQL/pgvector, pgAdmin, Registry, and Unifi manifests |
+| 1 | [`chats/`](chats) | `/home/krithika/workspace/Vault-Study-Session/chats/` | `2` | `361` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
+| 2 | [`documents/`](documents) | `/home/krithika/workspace/Vault-Study-Session/documents/` | `1` | `1` | — | Multi-modal documents, PDFs, Office files (`.docx`, `.pptx`, `.xlsx`), CSV/TSV datasets, OCR images, and audio recordings indexed into the Knowledge Graph |
+| 3 | [`server/`](server) | `/home/krithika/workspace/Vault-Study-Session/server/` | `2` | `2` | `utils/` | K3s control plane setup (`k3s-images.sh`, `k3s-server.sh`), Lima VM config, Kaniko builders, PostgreSQL/pgvector, pgAdmin, Registry, and Unifi manifests |
 
 ### Repository Root (`.` Top-Level Files)
 
 | Location | Absolute Path | Indexed Root Files | Extracted KG Nodes | Description |
 | :--- | :--- | :---: | :---: | :--- |
-| `.` (Root Files) | `/home/krithika/workspace/Vault-Study-Session/` | `6` | `6` | Repository root configuration, rules, and entrypoints (`network_config.json`, `rules.md`, `resources.md`, `repo.md`, `global.md`, `CLAUDE.md`, `README.md`, `query_kg.py`) |
+| `.` (Root Files) | `/home/krithika/workspace/Vault-Study-Session/` | `12` | `12` | Repository root configuration, rules, and entrypoints (`network_config.json`, `rules.md`, `resources.md`, `repo.md`, `global.md`, `CLAUDE.md`, `README.md`, `query_kg.py`) |
 
 ---
 
@@ -28,9 +29,10 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | Top-Level Parent Folder | Extracted Entity Types (`type: count`) |
 | :--- | :--- |
-| `chats/` | `chat_session`: 6, `chat_turn`: 38, `topic_entity`: 76 |
+| `chats/` | `chat_session`: 10, `chat_turn`: 107, `topic_entity`: 244 |
+| `documents/` | `config_file`: 1 |
 | `server/` | `shell_script`: 2 |
-| `.` (Root Files) | `config_file`: 2, `document`: 4 |
+| `.` (Root Files) | `config_file`: 7, `document`: 5 |
 
 ---
 
