@@ -6,39 +6,53 @@ if ((Test-Path "$portDir\Class9_Vault_Final_Backup.txt") -and -not (Test-Path "$
 
 Set-Content -Path "$appDir\vault.service.ts" -Encoding UTF8 -Value @'
 // ============================================================================
-// VAULT.SERVICE.TS -- SHARED DATA & SIGNALS ACROSS SHELL + ROUTED SCREENS
+// VAULT.SERVICE.TS -- SHARED DATA & COMPUTED CUSTOMER-FILTERED SIGNALS
 // ============================================================================
 import { Injectable, signal, computed } from '@angular/core';
 
 @Injectable({ providedIn: 'root' }) // providedIn: 'root' = ONE shared pantry across the whole app!
 export class VaultService {
-  // Clifton Bakery 5-Row Freight List stored as a reactive Angular Signal!
+  // Active Ship-To Customer Signal (drives customer filtering + top sub-bar + URL ?shipTo=...)
+  activeCustomer = signal<string>('CUST020734 - CLIFTON BAKERY, CLIFTON, NJ');
+
+  // Master Freight List across Customers (Clifton Bakery + Sysco Cincinnati + Continental Mills)
   freightList = signal<any[]>([
     { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1001 - ALBANY NY, ALBANY, NY',              stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '3.29', c2: '3.29', c3: '3.23' },
     { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1001 - ALBANY NY, ALBANY, NY',              stcc: '2041111', mode: 'Truck', pack: 'Sack', c1: '2.66', c2: '2.66', c3: '2.61' },
     { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1022 - MARTINS CREEK PA, EASTON, PA',       stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.45', c2: '2.45', c3: '2.40' },
     { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1022 - MARTINS CREEK PA, EASTON, PA',       stcc: '2041111', mode: 'Truck', pack: 'Sack', c1: '2.02', c2: '2.02', c3: '2.02' },
-    { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1023 - MOUNT POCONO PA, POCONO SUMMIT, PA', stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.20', c2: '2.20', c3: '2.14' }
+    { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1023 - MOUNT POCONO PA, POCONO SUMMIT, PA', stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.20', c2: '2.20', c3: '2.14' },
+    { selected: false, shipTo: 'CUST019200 - SYSCO CINCINNATI (Knight)',   shipFrom: '1002 - ALTON IL, ALTON, IL',                stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.85', c2: '2.85', c3: '2.80' },
+    { selected: false, shipTo: 'CUST019200 - SYSCO CINCINNATI (Knight)',   shipFrom: '1002 - ALTON IL, ALTON, IL',                stcc: '2041111', mode: 'Rail',  pack: 'Sack', c1: '2.40', c2: '2.40', c3: '2.35' },
+    { selected: false, shipTo: 'CUST000551 - CONTINENTAL MILLS BAKERY',    shipFrom: '1002 - ALTON IL, ALTON, IL',                stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '3.10', c2: '3.10', c3: '3.05' }
   ]);
 
-  // 5S computed() Signal: Top ceiling {{ vault.freightCount() }} auto-updates when freight.ts adds/deletes rows!
-  freightCount = computed(() => this.freightList().length);
+  // 5S Chained computed() Signals: Shows ONLY the active customer's freight records & lane count!
+  filteredFreightList = computed(() => this.freightList().filter(r => r.shipTo === this.activeCustomer()));
+  freightCount        = computed(() => this.filteredFreightList().length);
 
-  // Shared Navigation, Customer Header & Search Modal State
-  activeMenu         = 'Templates';
-  showSearchModal    = true;
-  location           = 'US01 - Ardent Mills, LLC';
-  selectedCustomer   = '';
-  customerList       = [
+  // Shared Navigation, Search Modal & Dropdown State
+  activeMenu       = 'Templates';
+  showSearchModal  = true;
+  location         = 'US01 - Ardent Mills, LLC';
+  selectedCustomer = '';
+  customerList     = [
     'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ',
     'CUST019200 - SYSCO CINCINNATI (Knight)',
     'CUST000551 - CONTINENTAL MILLS BAKERY'
   ];
 
-  // Populated by Search Modal in app.ts -> displayed by templates.ts, flat-pricing.ts & contracts.ts!
   displayedTemplates: any[] = [];
   displayedContracts: any[] = [];
   searchResultBanner = '';
+
+  // Switches active customer cleanly & clears any leftover row checkmarks from previous customer
+  setCustomer(cust: string) {
+    if (!cust) return;
+    this.selectedCustomer = cust;
+    this.activeCustomer.set(cust);
+    this.freightList.update(rows => rows.map(r => ({ ...r, selected: false })));
+  }
 }
 '@
 
@@ -220,7 +234,7 @@ import { VaultService } from './vault.service';
   template: `
     <div class="main">
       <div class="act-bar" style="border:1px solid #e2e8f0; padding:12px; background:#f8fafc;">
-        <span>Parent Account: <strong>{{ vault.selectedCustomer || '&ndash;' }}</strong></span>
+        <span>Parent Account: <strong>{{ vault.activeCustomer() }}</strong></span>
         <div>
           <label><input type="checkbox"> Show Pricing</label>
           <button mat-stroked-button class="btn-out">&#128196; Copy Agreement</button>
@@ -281,6 +295,7 @@ Set-Content -Path "$appDir\freight.ts" -Encoding UTF8 -Value @'
 // FREIGHT.TS -- STANDALONE ROUTED COMPONENT FOR /freight (+ ADD FREIGHT RATE MODAL)
 // ============================================================================
 import { Component, inject } from '@angular/core';
+import { Router } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
 import { VaultService } from './vault.service';
@@ -314,7 +329,7 @@ import { VaultService } from './vault.service';
           <button mat-stroked-button class="btn-out" [disabled]="!hasSelectedRows()" (click)="deleteSelected()">Delete Freight</button>
           <button mat-stroked-button class="btn-out">Export to Excel</button>
           <button mat-stroked-button class="btn-out">Upload Freight Excel</button>
-          <button mat-flat-button class="btn-new" (click)="showAddFreightModal = true">+ New Freight Rate</button>
+          <button mat-flat-button class="btn-new" (click)="openAddFreightModal()">+ New Freight Rate</button>
         </div>
       </div>
       <table>
@@ -322,7 +337,7 @@ import { VaultService } from './vault.service';
           <th>Select</th><th>Edit</th><th>Ship To</th><th>Ship From</th><th>STCC Code</th>
           <th>Mode</th><th>Pack Type</th><th>Cost 01</th><th>Cost 02</th><th>Cost 03</th><th>Cost 04</th><th>Cost 05</th>
         </tr>
-        @for (row of vault.freightList(); track row) {
+        @for (row of vault.filteredFreightList(); track row) {
           <tr>
             <td><input type="checkbox" [(ngModel)]="row.selected"></td><td>&#9998;</td>
             <td>{{ row.shipTo }}</td><td>{{ row.shipFrom }}</td><td>{{ row.stcc }}</td><td>{{ row.mode }}</td><td>{{ row.pack }}</td>
@@ -387,7 +402,8 @@ import { VaultService } from './vault.service';
   `
 })
 export class Freight {
-  vault = inject(VaultService);
+  vault  = inject(VaultService);
+  router = inject(Router);
 
   showAddFreightModal = false;
   newFreight   = { shipFrom: '', shipTo: '', stcc: '', mode: '', pack: '' };
@@ -402,24 +418,36 @@ export class Freight {
   ];
   monthRates: string[] = Array(24).fill('');
 
+  // Pre-fills the active Ship-To customer when opening "+ New Freight Rate"
+  openAddFreightModal() {
+    this.newFreight.shipTo = this.vault.activeCustomer();
+    this.showAddFreightModal = true;
+  }
+
   // Copies the Nov 26 rate across all 24 monthly boxes when you click the teal down-arrow button!
   copyFirstRateToAll() { this.monthRates = this.monthRates.map(() => this.monthRates[0]); }
 
-  // Saves the new Freight Rate into vault.freightList() Signal -> Top ceiling Vault Lanes auto-updates!
+  // Saves the new Freight Rate, switches to that customer & updates ?shipTo= in URL!
   saveNewFreightRate() {
+    const addedCustomer = this.newFreight.shipTo;
     this.vault.freightList.update(rows => [...rows, {
-      selected: false, shipTo: this.newFreight.shipTo, shipFrom: this.newFreight.shipFrom,
+      selected: false, shipTo: addedCustomer, shipFrom: this.newFreight.shipFrom,
       stcc: this.newFreight.stcc, mode: this.newFreight.mode, pack: this.newFreight.pack,
       c1: this.monthRates[0], c2: this.monthRates[1] || this.monthRates[0], c3: this.monthRates[2] || this.monthRates[0],
       c4: this.monthRates[3] || this.monthRates[0], c5: this.monthRates[4] || this.monthRates[0]
     }]);
+    this.vault.setCustomer(addedCustomer);
+    const code = (this.vault.location.split(' ')[0] || 'US01').toLowerCase();
+    this.router.navigate(['/freight-rate/freight-rate-main'], {
+      queryParams: { companyCode: code, shipTo: addedCustomer.split(' ')[0] }
+    });
     this.newFreight = { shipFrom: '', shipTo: '', stcc: '', mode: '', pack: '' };
     this.monthRates = Array(24).fill('');
     this.showAddFreightModal = false;
   }
 
-  // Checks if at least 1 checkbox is ticked in vault.freightList() (wakes up Delete Freight button)
-  hasSelectedRows(): boolean { return this.vault.freightList().some((r: any) => r.selected); }
+  // Checks if at least 1 checkbox is ticked in the active customer's filtered rows
+  hasSelectedRows(): boolean { return this.vault.filteredFreightList().some((r: any) => r.selected); }
 
   // Deletes checked rows via .update() -> Top ceiling Vault Lanes auto-updates!
   deleteSelected() {
@@ -568,7 +596,7 @@ import { VaultService } from './vault.service';
         <!-- STRIP 2 (CUSTOMER SUB-BAR): Shows on every screen EXCEPT Reports and Settings -->
         @if (vault.activeMenu != 'Reports' && vault.activeMenu != 'Settings') {
           <div class="sub-bar">
-            <span><strong>&#127760; {{ vault.location }}</strong> &nbsp;&nbsp; <strong>&#128506; Ship To:</strong> {{ vault.selectedCustomer || shipToHeader }}</span>
+            <span><strong>&#127760; {{ vault.location }}</strong> &nbsp;&nbsp; <strong>&#128506; Ship To:</strong> {{ vault.activeCustomer() }}</span>
             <button class="icon-cir" (click)="vault.showSearchModal = true">&#128269;</button>
           </div>
         }
@@ -645,15 +673,15 @@ export class App {
     { icon: '&#9881;',   name: 'Settings',     route: '/settings/cache-panel' }
   ];
 
-  // Builds ?companyCode=us01&shipTo=CUST020734 (just like real Vault!)
+  // Builds ?companyCode=us01&shipTo=CUST020734 from the active customer Signal!
   getQueryParams(menuName: string) {
     if (menuName === 'Reports' || menuName === 'Settings') return {};
     const code = (this.vault.location.split(' ')[0] || 'US01').toLowerCase();
-    const cust = (this.vault.selectedCustomer || this.shipToHeader).split(' ')[0];
+    const cust = this.vault.activeCustomer().split(' ')[0];
     return { companyCode: code, shipTo: cust };
   }
 
-  // Syncs Left Menu & Ship-To header even if you paste a real Vault URL with ?companyCode=us01&shipTo=CUST000551!
+  // Syncs Left Menu & Ship-To customer filter even if you paste a URL with ?companyCode=us01&shipTo=CUST019200!
   constructor() {
     this.router.events.subscribe(ev => {
       if (ev instanceof NavigationEnd) {
@@ -667,7 +695,9 @@ export class App {
         const urlShipTo = params.get('shipTo');
         if (urlShipTo) {
           const matchCust = this.vault.customerList.find(c => c.startsWith(urlShipTo));
-          this.vault.selectedCustomer = matchCust || urlShipTo;
+          if (matchCust && matchCust !== this.vault.activeCustomer()) {
+            this.vault.setCustomer(matchCust);
+          }
         }
       }
     });
@@ -680,10 +710,12 @@ export class App {
     this.router.navigate([item.route], { queryParams: this.getQueryParams(item.name) });
   }
 
-  // Runs Search & updates ?companyCode=us01&shipTo=CUST... in Chrome's URL bar!
+  // Runs Search -> filters records to ONLY the chosen customer & updates ?shipTo=CUST... in URL!
   runUnifiedSearch() {
+    this.vault.setCustomer(this.vault.selectedCustomer);
+    const custLabel = this.vault.selectedCustomer.split(' - ')[1] || this.vault.selectedCustomer;
     this.vault.displayedTemplates = [{ id: '48210', export: 'No', lastDate: '11/13/2026', shipTo: this.vault.selectedCustomer, shipFrom: '1001 - ALBANY NY' }];
-    this.vault.displayedContracts = [{ id: 'CTR-90042', date: '11/13/2026', po: 'PO-77412', soldTo: this.vault.selectedCustomer, shipTo: 'CLIFTON, NJ', site: '1001 - ALBANY NY', price: '24.50', availBal: '2,200 CWT' }];
+    this.vault.displayedContracts = [{ id: 'CTR-90042', date: '11/13/2026', po: 'PO-77412', soldTo: this.vault.selectedCustomer, shipTo: custLabel, site: '1001 - ALBANY NY', price: '24.50', availBal: '2,200 CWT' }];
     this.vault.searchResultBanner = 'Loaded Flat Pricing for ' + this.vault.selectedCustomer + ' (' + this.marketDate + ')';
     this.vault.showSearchModal = false;
     const current = this.menuItems.find(m => m.name === this.vault.activeMenu);
@@ -705,4 +737,4 @@ if ($cfg -notmatch "provideRouter") {
 if (Test-Path $portDir) {
   Copy-Item "$appDir\app.ts" "$portDir\Class9_Vault_Final_Backup.txt" -Force
 }
-Write-Host "`nREAL VAULT URLs + ALL 7 SCREENS INSTALLED! Check http://localhost:4200" -ForegroundColor Green
+Write-Host "`nCUSTOMER-FILTERED VAULT SIGNALS + ROUTING INSTALLED! Check http://localhost:4200" -ForegroundColor Green

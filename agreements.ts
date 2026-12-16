@@ -17,7 +17,7 @@ import { VaultService } from './vault.service';
   template: `
     <div class="main">
       <div class="act-bar" style="border:1px solid #e2e8f0; padding:12px; background:#f8fafc;">
-        <span>Parent Account: <strong>{{ vault.selectedCustomer || '&ndash;' }}</strong></span>
+        <span>Parent Account: <strong>{{ vault.activeCustomer() }}</strong></span>
         <div>
           <label><input type="checkbox"> Show Pricing</label>
           <button mat-stroked-button class="btn-out">&#128196; Copy Agreement</button>

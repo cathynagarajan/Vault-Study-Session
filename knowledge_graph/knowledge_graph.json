@@ -2,41 +2,46 @@
   "metadata": {
     "kg_version": "4.4.1",
     "repository": "/home/krithika/workspace/Vault-Study-Session",
-    "generated_at": "2026-12-16T04:02:16.906252+00:00",
+    "generated_at": "2026-12-16T04:09:05.709634+00:00",
     "total_files_indexed": 22,
-    "total_nodes": 386,
-    "total_edges": 658,
+    "total_nodes": 388,
+    "total_edges": 630,
     "node_type_counts": {
       "chat_session": 10,
       "chat_turn": 108,
       "config_file": 13,
       "document": 5,
       "shell_script": 2,
-      "topic_entity": 248
+      "topic_entity": 250
     }
   },
   "last_change_check": {
     "changed": true,
     "added": [],
     "modified": [
-      "DAILY_WALKTHROUGH_BOOKMARK.md"
+      "DAILY_WALKTHROUGH_BOOKMARK.md",
+      "Install-Phase2-Vault-Routing.ps1",
+      "agreements.ts",
+      "app.ts",
+      "freight.ts",
+      "vault.service.ts"
     ],
     "removed": [],
-    "files_parsed": 1,
-    "files_cached_reused": 19,
+    "files_parsed": 6,
+    "files_cached_reused": 14,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/Vault-Study-Session/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 22,
-      "nodes_deleted": 21,
-      "edges_upserted": 57,
-      "edges_deleted": 47,
+      "nodes_upserted": 35,
+      "nodes_deleted": 29,
+      "edges_upserted": 64,
+      "edges_deleted": 87,
       "wiki_pages_upserted": 1,
       "wiki_pages_deleted": 0,
-      "files_upserted": 2,
+      "files_upserted": 7,
       "files_deleted": 0,
-      "total_nodes_in_db": 386,
-      "total_edges_in_db": 658,
+      "total_nodes_in_db": 388,
+      "total_edges_in_db": 630,
       "total_files_tracked": 23
     }
   },
@@ -211,9 +216,11 @@
           "10 clean `.ts` files",
           "7 standalone screen components",
           "Real Ardent Mills Vault URLs + Dynamic `queryParams` Live:",
-          "TOMORROW'S EXACT BOOKMARK:",
-          "what we built in Phase 2",
+          "TOMORROW'S EXACT BOOKMARK & NEXT ROADMAP:",
+          "what we built in Vault Phase 2",
           "strictly 1-2 lines at a time",
+          "Next Milestone After Walkthrough:",
+          "SBX Cafe (`[1] SBX`)",
           "Vault-Study-Session",
           "419 / 419",
           "documents/app_phase1_monolith_backup.ts",
@@ -237,7 +244,10 @@
           "Vault Lanes: 5 -> 6",
           "VaultService",
           "<router-outlet />",
-          "@Injectable"
+          "@Injectable",
+          "[1] SBX",
+          "SBX",
+          "Vault"
         ],
         "format": "md"
       }
@@ -586,7 +596,7 @@
       "id": "topic:next",
       "type": "topic_entity",
       "name": "next",
-      "file_path": "chats/transcript.jsonl",
+      "file_path": "chats/transcript_223497e1.jsonl",
       "description": "Shared domain topic 'next' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "next"
@@ -616,7 +626,7 @@
       "id": "topic:button",
       "type": "topic_entity",
       "name": "button",
-      "file_path": "chats/transcript_223497e1.jsonl",
+      "file_path": "chats/SHARED_SESSION_STATE.md",
       "description": "Shared domain topic 'button' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "button"
@@ -1347,33 +1357,23 @@
       }
     },
     {
-      "id": "topic:click",
+      "id": "topic:routing",
       "type": "topic_entity",
-      "name": "click",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'click' connecting multi-modal documents and workspace chats",
+      "name": "routing",
+      "file_path": "chats/transcript_24edda6e.jsonl",
+      "description": "Shared domain topic 'routing' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "click"
+        "keyword": "routing"
       }
     },
     {
-      "id": "topic:contracts",
+      "id": "topic:right",
       "type": "topic_entity",
-      "name": "contracts",
-      "file_path": "chats/transcript_24edda6e.jsonl",
-      "description": "Shared domain topic 'contracts' connecting multi-modal documents and workspace chats",
+      "name": "right",
+      "file_path": "chats/transcript_2f6cbae8.jsonl",
+      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "contracts"
-      }
-    },
-    {
-      "id": "topic:freight",
-      "type": "topic_entity",
-      "name": "freight",
-      "file_path": "chats/transcript_24edda6e.jsonl",
-      "description": "Shared domain topic 'freight' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "freight"
+        "keyword": "right"
       }
     },
     {
@@ -1407,13 +1407,13 @@
       }
     },
     {
-      "id": "topic:chrome",
+      "id": "topic:click",
       "type": "topic_entity",
-      "name": "chrome",
+      "name": "click",
       "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'chrome' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'click' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "chrome"
+        "keyword": "click"
       }
     },
     {
@@ -1421,431 +1421,33 @@
       "type": "chat_session",
       "name": "Chat Session 223497e1",
       "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Chat Session 223497e1 (30 turns): let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
+      "description": "Chat Session 223497e1 (40 turns): let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
       "metadata": {
         "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
         "short_id": "223497e1",
-        "turn_count": 30,
+        "turn_count": 40,
         "first_question": "let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
         "source": "antigravity_transcript",
         "topics": [
-          "click",
-          "contracts",
-          "freight",
+          "vault",
+          "routing",
+          "right",
           "home",
           "krithika",
           "vault-study-session",
           "workspace",
-          "chrome"
+          "click"
         ]
       }
     },
     {
-      "id": "chat_turn:223497e1:S101",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S101 (assistant)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[ASSISTANT S101] **What a Six Sigma Black Belt eye, Cathy!!** \ud83c\udfaf\ud83d\udd0d You caught a classic Angular CSS root cause: `ViewEncapsulation.None` lowered our `.top-bar` (`48px`) and `.drawer` (`200px`) priority below Angular Material's defaults (`6",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 101,
-        "role": "assistant",
-        "created_at": "2026-12-16T03:42:49Z",
-        "content_excerpt": "**What a Six Sigma Black Belt eye, Cathy!!** \ud83c\udfaf\ud83d\udd0d\n\nYou caught a classic Angular CSS root cause: `ViewEncapsulation.None` lowered our `.top-bar` (`48px`) and `.drawer` (`200px`) priority below Angular Material's defaults (`64px` toolbar + wider rounded drawer), which created that `16px` grey gap at the top and pushed `Manage Contract` slightly off the right edge!\n\nI removed `ViewEncapsulation.None` (putting the compact styles directly in [contracts.ts](file:///home/krithika/workspace/Vault-Study-Session/contracts.ts) and [freight.ts](file:///home/krithika/workspace/Vault-Study-Session/freight.ts)) and pushed the fix (`8053430`) to GitHub:\n1. Refresh (`F5`) your GitHub `Install-Phase2-Vault-Routing.ps1` tab in Chrome.\n2. Click the **two-squares Copy icon** (next to `Raw`), paste into **PowerSh",
-        "topics": [
-          "contracts",
-          "freight",
-          "angular",
-          "button"
-        ]
-      }
-    },
-    {
-      "id": "topic:code",
+      "id": "topic:freight",
       "type": "topic_entity",
-      "name": "code",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'code' connecting multi-modal documents and workspace chats",
+      "name": "freight",
+      "file_path": "chats/transcript_24edda6e.jsonl",
+      "description": "Shared domain topic 'freight' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "code"
-      }
-    },
-    {
-      "id": "topic:copy",
-      "type": "topic_entity",
-      "name": "copy",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'copy' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "copy"
-      }
-    },
-    {
-      "id": "topic:explain",
-      "type": "topic_entity",
-      "name": "explain",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'explain' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "explain"
-      }
-    },
-    {
-      "id": "topic:flow",
-      "type": "topic_entity",
-      "name": "flow",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'flow' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "flow"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S102",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S102 (user)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[USER S102] ok, now you want to push the rest? so what will be in ts, routing.ts, all you did is copy the code in powershell can you explain me the flow",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 102,
-        "role": "user",
-        "created_at": "2026-12-16T03:45:59Z",
-        "content_excerpt": "ok, now you want to push the rest? so what will be in ts, routing.ts, all you did is copy the code in powershell can you explain me the flow",
-        "topics": [
-          "code",
-          "copy",
-          "explain",
-          "flow"
-        ]
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S114",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S114 (assistant)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[ASSISTANT S114] All **7 screens** are now split into their own clean files and pushed to GitHub (`64d28b8`)! Just refresh (`F5`) your GitHub `Install-Phase2-Vault-Routing.ps1` tab, click **Copy** (next to `Raw`), and paste into **PowerS",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 114,
-        "role": "assistant",
-        "created_at": "2026-12-16T03:48:11Z",
-        "content_excerpt": "All **7 screens** are now split into their own clean files and pushed to GitHub (`64d28b8`)! Just refresh (`F5`) your GitHub `Install-Phase2-Vault-Routing.ps1` tab, click **Copy** (next to `Raw`), and paste into **PowerShell Tab 2**.\n\nHere is the exact plain-English flow of what everything does:\n\n---\n\n### 1. What Did PowerShell Actually Do?\nPowerShell does **not** run Angular at all\u2014`Set-Content` is just a **1-second \"Save-As\" robot**!\nInstead of you opening Notepad 10 separate times to save 10 `.ts` files into `hello-cathy\\src\\app\\`, that paste wrote all 10 `.ts` files onto your laptop's hard drive at once. **Tab 1 (`ng serve`)** watches `src\\app\\`, sees the new `.ts` files, and rebuilds `http://localhost:4200` automatically.\n\n---\n\n### 2. What Lives Inside Your `hello-cathy\\src\\app\\` Fold",
-        "topics": [
-          "contracts",
-          "home",
-          "krithika",
-          "vault-study-session"
-        ]
-      }
-    },
-    {
-      "id": "topic:ardentmills",
-      "type": "topic_entity",
-      "name": "ardentmills",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'ardentmills' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "ardentmills"
-      }
-    },
-    {
-      "id": "topic:comes",
-      "type": "topic_entity",
-      "name": "comes",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'comes' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "comes"
-      }
-    },
-    {
-      "id": "topic:companycode",
-      "type": "topic_entity",
-      "name": "companycode",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'companycode' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "companycode"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S115",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S115 (user)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[USER S115] in vault, it comes as https://vault.ardentmills.com/freight-rate/freight-rate-main?companyCode=us01&shipTo=CUST000551 - can we do something like that? my app.ts is still 324 lines - i am unable to understand what is hape",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 115,
-        "role": "user",
-        "created_at": "2026-12-16T03:51:06Z",
-        "content_excerpt": "in vault, it comes as https://vault.ardentmills.com/freight-rate/freight-rate-main?companyCode=us01&shipTo=CUST000551 - can we do something like that? my app.ts is still 324 lines - i am unable to understand what is hapenieng",
-        "topics": [
-          "vault",
-          "ardentmills",
-          "comes",
-          "companycode"
-        ]
-      }
-    },
-    {
-      "id": "topic:notepad",
-      "type": "topic_entity",
-      "name": "notepad",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'notepad' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "notepad"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S122",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S122 (assistant)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[ASSISTANT S122] **YES!! Done and pushed (`40fe0b3`)!** Mentor Carl is going to love that detail! ### 1. Why Your `app.ts` Still Showed ~324 Lines Two simple reasons: 1. Your first PowerShell paste earlier was the **2-screen version** (w",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 122,
-        "role": "assistant",
-        "created_at": "2026-12-16T03:52:44Z",
-        "content_excerpt": "**YES!! Done and pushed (`40fe0b3`)!** Mentor Carl is going to love that detail!\n\n### 1. Why Your `app.ts` Still Showed ~324 Lines\nTwo simple reasons:\n1. Your first PowerShell paste earlier was the **2-screen version** (where 5 screens were still inside `app.ts`). You haven't pasted the new **7-screen version** yet\u2014once you paste now, [app.ts](file:///home/krithika/workspace/Vault-Study-Session/app.ts) drops to **`188` lines**!\n2. **Windows Notepad quirk:** If you already have `app.ts` open in Notepad, Notepad does **not** auto-reload on screen when PowerShell updates the file\u2014just **close & reopen** `app.ts` in Notepad after pasting to see the trim `188`-line file (and all 10 `.ts` files inside `hello-cathy\\src\\app\\`)!\n\n---\n\n### 2. Real Ardent Mills Vault URLs + `?companyCode=us01&shipTo=",
-        "topics": [
-          "chrome",
-          "click",
-          "companycode",
-          "notepad"
-        ]
-      }
-    },
-    {
-      "id": "topic:copied",
-      "type": "topic_entity",
-      "name": "copied",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'copied' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "copied"
-      }
-    },
-    {
-      "id": "topic:mentioning",
-      "type": "topic_entity",
-      "name": "mentioning",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'mentioning' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "mentioning"
-      }
-    },
-    {
-      "id": "topic:powersheel",
-      "type": "topic_entity",
-      "name": "powersheel",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'powersheel' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "powersheel"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S123",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S123 (user)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[USER S123] i copied and ran on powersheel now what should i do to see what you r mentioning",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 123,
-        "role": "user",
-        "created_at": "2026-12-16T03:55:47Z",
-        "content_excerpt": "i copied and ran on powersheel now what should i do to see what you r mentioning",
-        "topics": [
-          "copied",
-          "mentioning",
-          "powersheel"
-        ]
-      }
-    },
-    {
-      "id": "topic:open",
-      "type": "topic_entity",
-      "name": "open",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'open' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "open"
-      }
-    },
-    {
-      "id": "topic:check",
-      "type": "topic_entity",
-      "name": "check",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'check' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "check"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S124",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S124 (assistant)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[ASSISTANT S124] Do these **2 quick checks** (takes 15 seconds): ### Check #1 \u2014 See the Real Vault URLs in Chrome 1. Go to **`http://localhost:4200`** in Chrome and press **`F5`** once to refresh. 2. In the **Search** popup, pick any Ter",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 124,
-        "role": "assistant",
-        "created_at": "2026-12-16T03:55:48Z",
-        "content_excerpt": "Do these **2 quick checks** (takes 15 seconds):\n\n### Check #1 \u2014 See the Real Vault URLs in Chrome\n1. Go to **`http://localhost:4200`** in Chrome and press **`F5`** once to refresh.\n2. In the **Search** popup, pick any Territory + pick **`CUST000551 - CONTINENTAL MILLS BAKERY`**, and click **`Search`**.\n3. Click **`Freight`** on the left menu\u2014now **look up at Chrome's top URL address bar**:\n   `http://localhost:4200/freight-rate/freight-rate-main?companyCode=us01&shipTo=CUST000551`\n4. Click **`Contracts`**, **`Flat Pricing`**, **`Reports`**, **`Settings`**\u2014watch the URL bar change on every single click!\n\n---\n\n### Check #2 \u2014 See the New Files & Short `188`-Line `app.ts` on Your Laptop\n1. Open Windows File Explorer and go to: **`Documents` \u2192 `hello-cathy` \u2192 `src` \u2192 `app`**.\n2. You will see al",
-        "topics": [
-          "click",
-          "chrome",
-          "open",
-          "check"
-        ]
-      }
-    },
-    {
-      "id": "topic:actually",
-      "type": "topic_entity",
-      "name": "actually",
-      "file_path": "chats/transcript_b6556366.jsonl",
-      "description": "Shared domain topic 'actually' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "actually"
-      }
-    },
-    {
-      "id": "topic:changed",
-      "type": "topic_entity",
-      "name": "changed",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'changed' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "changed"
-      }
-    },
-    {
-      "id": "topic:nothing",
-      "type": "topic_entity",
-      "name": "nothing",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'nothing' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "nothing"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S125",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S125 (user)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[USER S125] actually nothing has changed",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 125,
-        "role": "user",
-        "created_at": "2026-12-16T03:57:09Z",
-        "content_excerpt": "actually nothing has changed",
-        "topics": [
-          "actually",
-          "changed",
-          "nothing"
-        ]
-      }
-    },
-    {
-      "id": "topic:press",
-      "type": "topic_entity",
-      "name": "press",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'press' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "press"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S128",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S128 (assistant)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[ASSISTANT S128] Look how **crisp and pixel-perfect** your top ceiling, `?` button, and left menu look now\u2014and look at `localhost:4200/freight` working in your URL bar! \ud83c\udf89 It still shows `/freight` (instead of `/freight-rate/freight-rate-",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 128,
-        "role": "assistant",
-        "created_at": "2026-12-16T03:57:26Z",
-        "content_excerpt": "Look how **crisp and pixel-perfect** your top ceiling, `?` button, and left menu look now\u2014and look at `localhost:4200/freight` working in your URL bar! \ud83c\udf89\n\nIt still shows `/freight` (instead of `/freight-rate/freight-rate-main?companyCode=us01&shipTo=...`) only because your **GitHub Chrome tab wasn't refreshed** before clicking Copy, so GitHub copied the earlier version!\n\nDo this quick 3-step refresh:\n1. Click your **GitHub Chrome tab** and press **`Ctrl + R`** (Refresh)\u2014confirm the header right above the code says **`708 lines`** (and **`40fe0b3`** on the right).\n2. Click the **two-squares Copy icon** (next to `Raw`), paste into **PowerShell Tab 2**, and press **Enter** until you see **`REAL VAULT URLs + ALL 7 SCREENS INSTALLED!`**.\n3. Go back to your Vault Chrome tab, press **`Ctrl + R`**",
-        "topics": [
-          "click",
-          "press",
-          "chrome",
-          "freight"
-        ]
-      }
-    },
-    {
-      "id": "topic:change",
-      "type": "topic_entity",
-      "name": "change",
-      "file_path": "chats/transcript_6e787d05.jsonl",
-      "description": "Shared domain topic 'change' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "change"
-      }
-    },
-    {
-      "id": "topic:dynamically",
-      "type": "topic_entity",
-      "name": "dynamically",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'dynamically' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "dynamically"
-      }
-    },
-    {
-      "id": "topic:going",
-      "type": "topic_entity",
-      "name": "going",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'going' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "going"
-      }
-    },
-    {
-      "id": "topic:same",
-      "type": "topic_entity",
-      "name": "same",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'same' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "same"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S129",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S129 (user)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[USER S129] is this going to be the same? it should change dynamically ?",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 129,
-        "role": "user",
-        "created_at": "2026-12-16T04:00:22Z",
-        "content_excerpt": "is this going to be the same? it should change dynamically ?",
-        "topics": [
-          "change",
-          "dynamically",
-          "going",
-          "same"
-        ]
+        "keyword": "freight"
       }
     },
     {
@@ -1889,6 +1491,16 @@
       }
     },
     {
+      "id": "topic:explain",
+      "type": "topic_entity",
+      "name": "explain",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'explain' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "explain"
+      }
+    },
+    {
       "id": "topic:tomorrow",
       "type": "topic_entity",
       "name": "tomorrow",
@@ -1913,6 +1525,486 @@
         "topics": [
           "explain",
           "tomorrow"
+        ]
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S136",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S136 (assistant)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[ASSISTANT S136] **YAY!!** \ud83c\udf89\ud83c\udfc6 Look at what you pulled off tonight: **all 7 Vault screens split into standalone components + real Ardent Mills Vault URLs with dynamic `?companyCode=us01&shipTo=...` query parameters + live shared Signals (",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 136,
+        "role": "assistant",
+        "created_at": "2026-12-16T04:02:23Z",
+        "content_excerpt": "**YAY!!** \ud83c\udf89\ud83c\udfc6 Look at what you pulled off tonight: **all 7 Vault screens split into standalone components + real Ardent Mills Vault URLs with dynamic `?companyCode=us01&shipTo=...` query parameters + live shared Signals (`Vault Lanes: 5 \u2192 6`)**!\n\nI saved your exact bookmark in [DAILY_WALKTHROUGH_BOOKMARK.md](file:///home/krithika/workspace/Vault-Study-Session/DAILY_WALKTHROUGH_BOOKMARK.md) (`d84e7f1`) so tomorrow we will walk through [app.routes.ts](file:///home/krithika/workspace/Vault-Study-Session/app.routes.ts), [vault.service.ts](file:///home/krithika/workspace/Vault-Study-Session/vault.service.ts), [app.ts](file:///home/krithika/workspace/Vault-Study-Session/app.ts), and your screen files **calmly, 1\u20132 lines at a time** until every single line clicks 100%.\n\nGet some great rest tonight",
+        "topics": [
+          "vault",
+          "home",
+          "krithika",
+          "vault-study-session"
+        ]
+      }
+    },
+    {
+      "id": "topic:carl",
+      "type": "topic_entity",
+      "name": "carl",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'carl' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "carl"
+      }
+    },
+    {
+      "id": "topic:demo",
+      "type": "topic_entity",
+      "name": "demo",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'demo' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "demo"
+      }
+    },
+    {
+      "id": "topic:plan",
+      "type": "topic_entity",
+      "name": "plan",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'plan' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "plan"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S137",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S137 (user)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[USER S137] next plan will be we will replicate this one for sbx so that in oyr next demo with Carl, we are all set with routing",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 137,
+        "role": "user",
+        "created_at": "2026-12-16T04:03:39Z",
+        "content_excerpt": "next plan will be we will replicate this one for sbx so that in oyr next demo with Carl, we are all set with routing",
+        "topics": [
+          "next",
+          "carl",
+          "demo",
+          "plan"
+        ]
+      }
+    },
+    {
+      "id": "topic:cafe",
+      "type": "topic_entity",
+      "name": "cafe",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'cafe' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "cafe"
+      }
+    },
+    {
+      "id": "topic:daily_walkthrough_bookmark",
+      "type": "topic_entity",
+      "name": "daily_walkthrough_bookmark",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'daily_walkthrough_bookmark' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "daily_walkthrough_bookmark"
+      }
+    },
+    {
+      "id": "topic:step",
+      "type": "topic_entity",
+      "name": "step",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'step' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "step"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S140",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S140 (assistant)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[ASSISTANT S140] **LOVE that plan!!** \ud83c\udf1f Doing the exact same routing + standalone components + shared Signal service on **SBX Cafe** next will lock the pattern into muscle memory AND let you show Mentor Carl **both** flagship apps (`SBX`",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 140,
+        "role": "assistant",
+        "created_at": "2026-12-16T04:03:52Z",
+        "content_excerpt": "**LOVE that plan!!** \ud83c\udf1f Doing the exact same routing + standalone components + shared Signal service on **SBX Cafe** next will lock the pattern into muscle memory AND let you show Mentor Carl **both** flagship apps (`SBX` + `Vault`) with real URL routing!\n\nI added that right into [DAILY_WALKTHROUGH_BOOKMARK.md](file:///home/krithika/workspace/Vault-Study-Session/DAILY_WALKTHROUGH_BOOKMARK.md) (`Step 1: Calm 1\u20132 line Vault routing walkthrough` \u2192 `Step 2: Replicate routing on SBX Cafe`). Sleep well, Cathy! \ud83c\udf19\u2728",
+        "topics": [
+          "routing",
+          "cafe",
+          "daily_walkthrough_bookmark",
+          "step"
+        ]
+      }
+    },
+    {
+      "id": "topic:week",
+      "type": "topic_entity",
+      "name": "week",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'week' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "week"
+      }
+    },
+    {
+      "id": "topic:following",
+      "type": "topic_entity",
+      "name": "following",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'following' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "following"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S141",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S141 (user)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[USER S141] i don't have demo set yet but may be next week or the following week?",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 141,
+        "role": "user",
+        "created_at": "2026-12-16T04:04:05Z",
+        "content_excerpt": "i don't have demo set yet but may be next week or the following week?",
+        "topics": [
+          "week",
+          "demo",
+          "following",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "topic:better",
+      "type": "topic_entity",
+      "name": "better",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'better' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "better"
+      }
+    },
+    {
+      "id": "topic:booking",
+      "type": "topic_entity",
+      "name": "booking",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'booking' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "booking"
+      }
+    },
+    {
+      "id": "topic:call",
+      "type": "topic_entity",
+      "name": "call",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'call' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "call"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S142",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S142 (assistant)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[ASSISTANT S142] Even better\u2014zero rush! \ud83d\ude0a Since your SoCal holiday trip starts Sunday Dec 20, scheduling Carl for **the following week (or right after New Year's)** gives you plenty of relaxed 10\u201315 minute sessions to walk through every ",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 142,
+        "role": "assistant",
+        "created_at": "2026-12-16T04:04:05Z",
+        "content_excerpt": "Even better\u2014zero rush! \ud83d\ude0a Since your SoCal holiday trip starts Sunday Dec 20, scheduling Carl for **the following week (or right after New Year's)** gives you plenty of relaxed 10\u201315 minute sessions to walk through every line of **Vault routing** AND **SBX routing** until you know both inside-out before booking the call.\n\nHave a peaceful, restful sleep tonight! \ud83c\udf19\u2728",
+        "topics": [
+          "routing",
+          "better",
+          "booking",
+          "call"
+        ]
+      }
+    },
+    {
+      "id": "topic:brain",
+      "type": "topic_entity",
+      "name": "brain",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'brain' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "brain"
+      }
+    },
+    {
+      "id": "topic:heated",
+      "type": "topic_entity",
+      "name": "heated",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'heated' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "heated"
+      }
+    },
+    {
+      "id": "topic:mych",
+      "type": "topic_entity",
+      "name": "mych",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'mych' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "mych"
+      }
+    },
+    {
+      "id": "topic:odie",
+      "type": "topic_entity",
+      "name": "odie",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'odie' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "odie"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S143",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S143 (user)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[USER S143] pooh worked too mych and odie brain is heated",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 143,
+        "role": "user",
+        "created_at": "2026-12-16T04:04:41Z",
+        "content_excerpt": "pooh worked too mych and odie brain is heated",
+        "topics": [
+          "brain",
+          "heated",
+          "mych",
+          "odie"
+        ]
+      }
+    },
+    {
+      "id": "topic:brilliant",
+      "type": "topic_entity",
+      "name": "brilliant",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'brilliant' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "brilliant"
+      }
+    },
+    {
+      "id": "topic:close",
+      "type": "topic_entity",
+      "name": "close",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'close' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "close"
+      }
+    },
+    {
+      "id": "topic:give",
+      "type": "topic_entity",
+      "name": "give",
+      "file_path": "chats/transcript_14d1131a.jsonl",
+      "description": "Shared domain topic 'give' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "give"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S144",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S144 (assistant)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[ASSISTANT S144] Haha\u2014time for a big jar of honey and lights out! \ud83c\udf6f\ud83d\udc3b\ud83d\udc36 Close the laptop and give that brilliant brain a well-earned rest\u2014see you tomorrow! \ud83c\udf19\ud83d\udca4",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 144,
+        "role": "assistant",
+        "created_at": "2026-12-16T04:04:41Z",
+        "content_excerpt": "Haha\u2014time for a big jar of honey and lights out! \ud83c\udf6f\ud83d\udc3b\ud83d\udc36 Close the laptop and give that brilliant brain a well-earned rest\u2014see you tomorrow! \ud83c\udf19\ud83d\udca4",
+        "topics": [
+          "brain",
+          "brilliant",
+          "close",
+          "give"
+        ]
+      }
+    },
+    {
+      "id": "topic:able",
+      "type": "topic_entity",
+      "name": "able",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'able' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "able"
+      }
+    },
+    {
+      "id": "topic:adding",
+      "type": "topic_entity",
+      "name": "adding",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'adding' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "adding"
+      }
+    },
+    {
+      "id": "topic:advance",
+      "type": "topic_entity",
+      "name": "advance",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'advance' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "advance"
+      }
+    },
+    {
+      "id": "topic:applications",
+      "type": "topic_entity",
+      "name": "applications",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'applications' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "applications"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S145",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S145 (user)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[USER S145] yeah, somehow even tho we had non stop meetings, were able to do a bit more questions, finish applications, prayers in advance and closing eyes soon - now to my rava kesari receipe - mouth will drool but ok, i am not add",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 145,
+        "role": "user",
+        "created_at": "2026-12-16T04:05:49Z",
+        "content_excerpt": "yeah, somehow even tho we had non stop meetings, were able to do a bit more questions, finish applications, prayers in advance and closing eyes soon - now to my rava kesari receipe - mouth will drool but ok, i am not adding calories just watching",
+        "topics": [
+          "able",
+          "adding",
+          "advance",
+          "applications"
+        ]
+      }
+    },
+    {
+      "id": "topic:belt",
+      "type": "topic_entity",
+      "name": "belt",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'belt' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "belt"
+      }
+    },
+    {
+      "id": "topic:black",
+      "type": "topic_entity",
+      "name": "black",
+      "file_path": "chats/transcript_4dda7faa.jsonl",
+      "description": "Shared domain topic 'black' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "black"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S146",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S146 (assistant)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[ASSISTANT S146] Haha\u2014zero-calorie visual Rava Kesari is the ultimate guilt-free dessert after crushing nonstop meetings, 10 applications, 130 Black Belt questions, AND full Angular routing in one day! \ud83c\udf6e\u2728 Enjoy the recipe video and drift",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 146,
+        "role": "assistant",
+        "created_at": "2026-12-16T04:05:49Z",
+        "content_excerpt": "Haha\u2014zero-calorie visual Rava Kesari is the ultimate guilt-free dessert after crushing nonstop meetings, 10 applications, 130 Black Belt questions, AND full Angular routing in one day! \ud83c\udf6e\u2728 Enjoy the recipe video and drift right off to a sweet, peaceful sleep\u2014goodnight, Cathy! \ud83c\udf19\ud83d\ude4f",
+        "topics": [
+          "angular",
+          "applications",
+          "belt",
+          "black"
+        ]
+      }
+    },
+    {
+      "id": "topic:chose",
+      "type": "topic_entity",
+      "name": "chose",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'chose' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "chose"
+      }
+    },
+    {
+      "id": "topic:cincy",
+      "type": "topic_entity",
+      "name": "cincy",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'cincy' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "cincy"
+      }
+    },
+    {
+      "id": "topic:display",
+      "type": "topic_entity",
+      "name": "display",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'display' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "display"
+      }
+    },
+    {
+      "id": "topic:displayed",
+      "type": "topic_entity",
+      "name": "displayed",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'displayed' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "displayed"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S147",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S147 (user)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[USER S147] now one thing is if we chose sysco cincy, we should only display that record, all are displayed",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 147,
+        "role": "user",
+        "created_at": "2026-12-16T04:07:11Z",
+        "content_excerpt": "now one thing is if we chose sysco cincy, we should only display that record, all are displayed",
+        "topics": [
+          "chose",
+          "cincy",
+          "display",
+          "displayed"
         ]
       }
     },
@@ -1974,6 +2066,16 @@
       "description": "Shared domain topic 'residuals' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "residuals"
+      }
+    },
+    {
+      "id": "topic:contracts",
+      "type": "topic_entity",
+      "name": "contracts",
+      "file_path": "chats/transcript_24edda6e.jsonl",
+      "description": "Shared domain topic 'contracts' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "contracts"
       }
     },
     {
@@ -2316,16 +2418,6 @@
       }
     },
     {
-      "id": "topic:routing",
-      "type": "topic_entity",
-      "name": "routing",
-      "file_path": "chats/transcript_24edda6e.jsonl",
-      "description": "Shared domain topic 'routing' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "routing"
-      }
-    },
-    {
       "id": "chat_turn:24edda6e:S389",
       "type": "chat_turn",
       "name": "Chat 24edda6e Turn S389 (user)",
@@ -2393,16 +2485,6 @@
       "description": "Shared domain topic 'hypergeometric' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "hypergeometric"
-      }
-    },
-    {
-      "id": "topic:right",
-      "type": "topic_entity",
-      "name": "right",
-      "file_path": "chats/transcript_2f6cbae8.jsonl",
-      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "right"
       }
     },
     {
@@ -3027,16 +3109,6 @@
       }
     },
     {
-      "id": "topic:give",
-      "type": "topic_entity",
-      "name": "give",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'give' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "give"
-      }
-    },
-    {
       "id": "topic:improve",
       "type": "topic_entity",
       "name": "improve",
@@ -3238,16 +3310,6 @@
           "failing",
           "hard"
         ]
-      }
-    },
-    {
-      "id": "topic:brain",
-      "type": "topic_entity",
-      "name": "brain",
-      "file_path": "chats/transcript_14d1131a.jsonl",
-      "description": "Shared domain topic 'brain' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "brain"
       }
     },
     {
@@ -3755,16 +3817,6 @@
       }
     },
     {
-      "id": "topic:carl",
-      "type": "topic_entity",
-      "name": "carl",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'carl' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "carl"
-      }
-    },
-    {
       "id": "chat_turn:b6556366:S9660",
       "type": "chat_turn",
       "name": "Chat b6556366 Turn S9660 (assistant)",
@@ -3902,6 +3954,16 @@
           "inch",
           "lumch"
         ]
+      }
+    },
+    {
+      "id": "topic:actually",
+      "type": "topic_entity",
+      "name": "actually",
+      "file_path": "chats/transcript_b6556366.jsonl",
+      "description": "Shared domain topic 'actually' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "actually"
       }
     },
     {
@@ -4186,16 +4248,6 @@
       }
     },
     {
-      "id": "topic:belt",
-      "type": "topic_entity",
-      "name": "belt",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'belt' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "belt"
-      }
-    },
-    {
       "id": "topic:pl-600",
       "type": "topic_entity",
       "name": "pl-600",
@@ -4265,16 +4317,6 @@
           "tell",
           "yellow"
         ]
-      }
-    },
-    {
-      "id": "topic:black",
-      "type": "topic_entity",
-      "name": "black",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'black' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "black"
       }
     },
     {
@@ -4574,16 +4616,6 @@
       }
     },
     {
-      "id": "topic:demo",
-      "type": "topic_entity",
-      "name": "demo",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'demo' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "demo"
-      }
-    },
-    {
       "id": "chat_turn:4dda7faa:S269",
       "type": "chat_turn",
       "name": "Chat 4dda7faa Turn S269 (user)",
@@ -4661,16 +4693,6 @@
       "description": "Shared domain topic 'everything' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "everything"
-      }
-    },
-    {
-      "id": "topic:applications",
-      "type": "topic_entity",
-      "name": "applications",
-      "file_path": "chats/transcript_4dda7faa.jsonl",
-      "description": "Shared domain topic 'applications' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "applications"
       }
     },
     {
@@ -5229,6 +5251,16 @@
           "monday",
           "fuel_surcharge_report"
         ]
+      }
+    },
+    {
+      "id": "topic:change",
+      "type": "topic_entity",
+      "name": "change",
+      "file_path": "chats/transcript_6e787d05.jsonl",
+      "description": "Shared domain topic 'change' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "change"
       }
     },
     {
@@ -6258,26 +6290,26 @@
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:click",
+      "target": "topic:vault",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 20
+        "count": 9
       }
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:contracts",
+      "target": "topic:routing",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 19
+        "count": 8
       }
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:freight",
+      "target": "topic:right",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 19
+        "count": 6
       }
     },
     {
@@ -6285,7 +6317,7 @@
       "target": "topic:home",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 15
+        "count": 5
       }
     },
     {
@@ -6293,7 +6325,7 @@
       "target": "topic:krithika",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 15
+        "count": 5
       }
     },
     {
@@ -6301,7 +6333,7 @@
       "target": "topic:vault-study-session",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 15
+        "count": 5
       }
     },
     {
@@ -6309,335 +6341,11 @@
       "target": "topic:workspace",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 15
+        "count": 5
       }
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:chrome",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 13
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:Install-Phase2-Vault-Routing.ps1",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:agreements.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:app.routes.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:app.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:contracts.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:flat-pricing.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:freight.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:reports.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:settings.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:templates.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "file:vault.service.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S101",
-      "target": "topic:contracts",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S101",
-      "target": "topic:freight",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S101",
-      "target": "topic:angular",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S101",
-      "target": "topic:button",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S101",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S101",
-      "target": "file:Install-Phase2-Vault-Routing.ps1",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S101",
-      "target": "file:contracts.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S101",
-      "target": "file:freight.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S102",
-      "target": "topic:code",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S102",
-      "target": "topic:copy",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S102",
-      "target": "topic:explain",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S102",
-      "target": "topic:flow",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S102",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "topic:contracts",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 11
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "topic:home",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "topic:krithika",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "topic:vault-study-session",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 10
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S114",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:Install-Phase2-Vault-Routing.ps1",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:agreements.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:app.routes.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:app.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:contracts.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:flat-pricing.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:freight.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:reports.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:settings.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:templates.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S114",
-      "target": "file:vault.service.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S115",
-      "target": "topic:vault",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S115",
-      "target": "topic:ardentmills",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S115",
-      "target": "topic:comes",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S115",
-      "target": "topic:companycode",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S115",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S115",
-      "target": "file:app.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S122",
-      "target": "topic:chrome",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S122",
       "target": "topic:click",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
@@ -6645,277 +6353,27 @@
       }
     },
     {
-      "source": "chat_turn:223497e1:S122",
-      "target": "topic:companycode",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S122",
-      "target": "topic:notepad",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
       "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S122",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S122",
-      "target": "file:Install-Phase2-Vault-Routing.ps1",
+      "target": "doc:DAILY_WALKTHROUGH_BOOKMARK.md",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
-      "source": "chat_turn:223497e1:S122",
+      "source": "chat_session:223497e1",
       "target": "file:app.routes.ts",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
-      "source": "chat_turn:223497e1:S122",
+      "source": "chat_session:223497e1",
       "target": "file:app.ts",
       "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
-      "source": "chat_turn:223497e1:S123",
-      "target": "topic:copied",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S123",
-      "target": "topic:mentioning",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S123",
-      "target": "topic:powersheel",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
       "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S123",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "topic:click",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "topic:chrome",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "topic:open",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "topic:check",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 2
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S124",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:agreements.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:app.routes.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:app.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:contracts.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:flat-pricing.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:freight.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:reports.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:settings.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
-      "target": "file:templates.ts",
-      "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S124",
       "target": "file:vault.service.ts",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S125",
-      "target": "topic:actually",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S125",
-      "target": "topic:changed",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S125",
-      "target": "topic:nothing",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S125",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S128",
-      "target": "topic:click",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S128",
-      "target": "topic:press",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S128",
-      "target": "topic:chrome",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S128",
-      "target": "topic:freight",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S128",
-      "relation": "HAS_CHAT_TURN",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S129",
-      "target": "topic:change",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S129",
-      "target": "topic:dynamically",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S129",
-      "target": "topic:going",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S129",
-      "target": "topic:same",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 1
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S129",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -6975,6 +6433,416 @@
     {
       "source": "chat_session:223497e1",
       "target": "chat_turn:223497e1:S131",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S136",
+      "target": "topic:vault",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 5
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S136",
+      "target": "topic:home",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S136",
+      "target": "topic:krithika",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S136",
+      "target": "topic:vault-study-session",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S136",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S136",
+      "target": "doc:DAILY_WALKTHROUGH_BOOKMARK.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S136",
+      "target": "file:app.routes.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S136",
+      "target": "file:app.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S136",
+      "target": "file:vault.service.ts",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S137",
+      "target": "topic:next",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S137",
+      "target": "topic:carl",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S137",
+      "target": "topic:demo",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S137",
+      "target": "topic:plan",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S137",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S140",
+      "target": "topic:routing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S140",
+      "target": "topic:cafe",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S140",
+      "target": "topic:daily_walkthrough_bookmark",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S140",
+      "target": "topic:step",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S140",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S140",
+      "target": "doc:DAILY_WALKTHROUGH_BOOKMARK.md",
+      "relation": "DISCUSSED_FILE",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S141",
+      "target": "topic:week",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S141",
+      "target": "topic:demo",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S141",
+      "target": "topic:following",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S141",
+      "target": "topic:next",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S141",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S142",
+      "target": "topic:routing",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 2
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S142",
+      "target": "topic:better",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S142",
+      "target": "topic:booking",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S142",
+      "target": "topic:call",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S142",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S143",
+      "target": "topic:brain",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S143",
+      "target": "topic:heated",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S143",
+      "target": "topic:mych",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S143",
+      "target": "topic:odie",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S143",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S144",
+      "target": "topic:brain",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S144",
+      "target": "topic:brilliant",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S144",
+      "target": "topic:close",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S144",
+      "target": "topic:give",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S144",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S145",
+      "target": "topic:able",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S145",
+      "target": "topic:adding",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S145",
+      "target": "topic:advance",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S145",
+      "target": "topic:applications",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S145",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S146",
+      "target": "topic:angular",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S146",
+      "target": "topic:applications",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S146",
+      "target": "topic:belt",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S146",
+      "target": "topic:black",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S146",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S147",
+      "target": "topic:chose",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S147",
+      "target": "topic:cincy",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S147",
+      "target": "topic:display",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S147",
+      "target": "topic:displayed",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 1
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S147",
       "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
@@ -10231,27 +10099,27 @@
   ],
   "file_hashes": {
     "CARL_DEMO_PLAYBOOK.md": "e67fbb217556930d7adc2a3ba01b75e8ac6a9e38b51a99ae0ab65933f8451475",
-    "DAILY_WALKTHROUGH_BOOKMARK.md": "7d47b3fa70dc219595c07f199026fde9750d1a196444935b8c714dbdc35c30aa",
-    "Install-Phase2-Vault-Routing.ps1": "c691c0ecbc305bc090c50b6370073367557350947050769faad4d8b59fccde6e",
+    "DAILY_WALKTHROUGH_BOOKMARK.md": "3bc222adaa43ebb84e5bad9531643b5c4a3e95d82793488fede20169498b9da5",
+    "Install-Phase2-Vault-Routing.ps1": "a4163f2fd5b0cf0cd7a08cff6b7f5e152df2b28ab11661d83125cb4ce8e372ce",
     "QWEN.md": "a5113fac2f21c09ac874481201f0600ab28f2d30e0d6b5f42cf23b1b7712b08c",
     "README_HOW_TO_START_IN_ZED.md": "a4166a1082470aee34078e9094537739bbd146ae237e32dea4723a1862caad0d",
     "VAULT_STUDY_HANDOFF.md": "5e25e0a5c52b40b2d01436e56d96d06e2352f70eec083ba7429a52b8b306e992",
-    "agreements.ts": "cdf1cce3deec6774a99c546c5d898b14adc91c5274e4432b5c7d054d3b24ef56",
+    "agreements.ts": "ef7c399ecc63bc7fedd0f2eb5453acb3ceaa1c69e0992cbe4d58ce2552bdf973",
     "app.routes.ts": "5a1de2fcc7812df0a22cb0b13251b0725b670fa6783a14b1fc2c591dcd1b9fda",
-    "app.ts": "a3f045d73f1e0bcec1141934fb31bc4893b7ced0bd6283bf5dc80a7cf770aa24",
+    "app.ts": "599f519fc608fc7a3e8df4c1850bd3e4bc16582dbb05cc1938d11fa13467125b",
     "contracts.ts": "73508cdeb3dcbf7ac3acb3301faa3ef0973d74bf9d79ee25e0335ebac5019042",
     "flat-pricing.ts": "4902fdb7480d3da5bb73e3cd9da929db7d346494a46c96bb6f339edcf22c179e",
-    "freight.ts": "13681e20b0cd29fe7f3a8d97cc5d86f85c755d45a3d0122e5d3068a31d382c1c",
+    "freight.ts": "c429b60e644d525da7ea1a9605084b16859540211c866030e969efd6536d9be2",
     "reports.ts": "98e01052c3c5de121c17bfe3f2ed98ce40980cb1c1be9831ca256e60c392eb67",
     "settings.ts": "0f07afdc67344bce1de7430ee1f494fa8a338d4640a29890d4234904d0ed8b59",
     "templates.ts": "7ac4f310352611634c92a81b004cc010c31f663cabc8e9b097496deab74d7c69",
     "transcript.jsonl": "1f2dc994673afb7b611b827c53a32339bd25928ec0f3289939f89b4a4660b494",
-    "vault.service.ts": "4b9cfb9bae0d20ce9956b4b0448a4fe15f0d6d93072a632c31a6e8d33ed216fd",
+    "vault.service.ts": "ad540effca6af38ad444ced776fa7ebef649b8d49ab2b96027f12f4b37e3a465",
     "chats/SHARED_SESSION_STATE.md": "e5edd497ce3b5c8db0b96986448a7bdc9035df6ca92bb9be1e5905e385d0a0a6",
     "chats/transcript.jsonl": "1f2dc994673afb7b611b827c53a32339bd25928ec0f3289939f89b4a4660b494",
     "documents/app_phase1_monolith_backup.ts": "48ef797700f278d96cf73e8c537e30b099e9859ab9749613b52a2511cb1b4a5b",
     "server/utils/install-watch-agent-cli.sh": "aba3d385a40bf2db30e939a0947025f8075cb01589cc923c1e32a38f5dbd35c3",
     "server/utils/watch-subagents.sh": "92190317c55b2730fe941acb7f25f4f0434a1732c39f75ebd015d000245dc544",
-    "repo.md": "192375dd7c218ed65175cb850c31d5cc4cba24ca6909f4b3241688ce4ebcec93"
+    "repo.md": "99e6e477215afc7b729c5e657f6800e01a49350b0aba19aef7c356fb3899c756"
   }
 }

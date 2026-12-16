@@ -62,7 +62,7 @@ import { VaultService } from './vault.service';
         <!-- STRIP 2 (CUSTOMER SUB-BAR): Shows on every screen EXCEPT Reports and Settings -->
         @if (vault.activeMenu != 'Reports' && vault.activeMenu != 'Settings') {
           <div class="sub-bar">
-            <span><strong>&#127760; {{ vault.location }}</strong> &nbsp;&nbsp; <strong>&#128506; Ship To:</strong> {{ vault.selectedCustomer || shipToHeader }}</span>
+            <span><strong>&#127760; {{ vault.location }}</strong> &nbsp;&nbsp; <strong>&#128506; Ship To:</strong> {{ vault.activeCustomer() }}</span>
             <button class="icon-cir" (click)="vault.showSearchModal = true">&#128269;</button>
           </div>
         }
@@ -139,15 +139,15 @@ export class App {
     { icon: '&#9881;',   name: 'Settings',     route: '/settings/cache-panel' }
   ];
 
-  // Builds ?companyCode=us01&shipTo=CUST020734 (just like real Vault!)
+  // Builds ?companyCode=us01&shipTo=CUST020734 from the active customer Signal!
   getQueryParams(menuName: string) {
     if (menuName === 'Reports' || menuName === 'Settings') return {};
     const code = (this.vault.location.split(' ')[0] || 'US01').toLowerCase();
-    const cust = (this.vault.selectedCustomer || this.shipToHeader).split(' ')[0];
+    const cust = this.vault.activeCustomer().split(' ')[0];
     return { companyCode: code, shipTo: cust };
   }
 
-  // Syncs Left Menu & Ship-To header even if you paste a real Vault URL with ?companyCode=us01&shipTo=CUST000551!
+  // Syncs Left Menu & Ship-To customer filter even if you paste a URL with ?companyCode=us01&shipTo=CUST019200!
   constructor() {
     this.router.events.subscribe(ev => {
       if (ev instanceof NavigationEnd) {
@@ -161,7 +161,9 @@ export class App {
         const urlShipTo = params.get('shipTo');
         if (urlShipTo) {
           const matchCust = this.vault.customerList.find(c => c.startsWith(urlShipTo));
-          this.vault.selectedCustomer = matchCust || urlShipTo;
+          if (matchCust && matchCust !== this.vault.activeCustomer()) {
+            this.vault.setCustomer(matchCust);
+          }
         }
       }
     });
@@ -174,10 +176,12 @@ export class App {
     this.router.navigate([item.route], { queryParams: this.getQueryParams(item.name) });
   }
 
-  // Runs Search & updates ?companyCode=us01&shipTo=CUST... in Chrome's URL bar!
+  // Runs Search -> filters records to ONLY the chosen customer & updates ?shipTo=CUST... in URL!
   runUnifiedSearch() {
+    this.vault.setCustomer(this.vault.selectedCustomer);
+    const custLabel = this.vault.selectedCustomer.split(' - ')[1] || this.vault.selectedCustomer;
     this.vault.displayedTemplates = [{ id: '48210', export: 'No', lastDate: '11/13/2026', shipTo: this.vault.selectedCustomer, shipFrom: '1001 - ALBANY NY' }];
-    this.vault.displayedContracts = [{ id: 'CTR-90042', date: '11/13/2026', po: 'PO-77412', soldTo: this.vault.selectedCustomer, shipTo: 'CLIFTON, NJ', site: '1001 - ALBANY NY', price: '24.50', availBal: '2,200 CWT' }];
+    this.vault.displayedContracts = [{ id: 'CTR-90042', date: '11/13/2026', po: 'PO-77412', soldTo: this.vault.selectedCustomer, shipTo: custLabel, site: '1001 - ALBANY NY', price: '24.50', availBal: '2,200 CWT' }];
     this.vault.searchResultBanner = 'Loaded Flat Pricing for ' + this.vault.selectedCustomer + ' (' + this.marketDate + ')';
     this.vault.showSearchModal = false;
     const current = this.menuItems.find(m => m.name === this.vault.activeMenu);

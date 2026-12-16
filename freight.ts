@@ -2,6 +2,7 @@
 // FREIGHT.TS -- STANDALONE ROUTED COMPONENT FOR /freight (+ ADD FREIGHT RATE MODAL)
 // ============================================================================
 import { Component, inject } from '@angular/core';
+import { Router } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
 import { VaultService } from './vault.service';
@@ -35,7 +36,7 @@ import { VaultService } from './vault.service';
           <button mat-stroked-button class="btn-out" [disabled]="!hasSelectedRows()" (click)="deleteSelected()">Delete Freight</button>
           <button mat-stroked-button class="btn-out">Export to Excel</button>
           <button mat-stroked-button class="btn-out">Upload Freight Excel</button>
-          <button mat-flat-button class="btn-new" (click)="showAddFreightModal = true">+ New Freight Rate</button>
+          <button mat-flat-button class="btn-new" (click)="openAddFreightModal()">+ New Freight Rate</button>
         </div>
       </div>
       <table>
@@ -43,7 +44,7 @@ import { VaultService } from './vault.service';
           <th>Select</th><th>Edit</th><th>Ship To</th><th>Ship From</th><th>STCC Code</th>
           <th>Mode</th><th>Pack Type</th><th>Cost 01</th><th>Cost 02</th><th>Cost 03</th><th>Cost 04</th><th>Cost 05</th>
         </tr>
-        @for (row of vault.freightList(); track row) {
+        @for (row of vault.filteredFreightList(); track row) {
           <tr>
             <td><input type="checkbox" [(ngModel)]="row.selected"></td><td>&#9998;</td>
             <td>{{ row.shipTo }}</td><td>{{ row.shipFrom }}</td><td>{{ row.stcc }}</td><td>{{ row.mode }}</td><td>{{ row.pack }}</td>
@@ -108,7 +109,8 @@ import { VaultService } from './vault.service';
   `
 })
 export class Freight {
-  vault = inject(VaultService);
+  vault  = inject(VaultService);
+  router = inject(Router);
 
   showAddFreightModal = false;
   newFreight   = { shipFrom: '', shipTo: '', stcc: '', mode: '', pack: '' };
@@ -123,24 +125,36 @@ export class Freight {
   ];
   monthRates: string[] = Array(24).fill('');
 
+  // Pre-fills the active Ship-To customer when opening "+ New Freight Rate"
+  openAddFreightModal() {
+    this.newFreight.shipTo = this.vault.activeCustomer();
+    this.showAddFreightModal = true;
+  }
+
   // Copies the Nov 26 rate across all 24 monthly boxes when you click the teal down-arrow button!
   copyFirstRateToAll() { this.monthRates = this.monthRates.map(() => this.monthRates[0]); }
 
-  // Saves the new Freight Rate into vault.freightList() Signal -> Top ceiling Vault Lanes auto-updates!
+  // Saves the new Freight Rate, switches to that customer & updates ?shipTo= in URL!
   saveNewFreightRate() {
+    const addedCustomer = this.newFreight.shipTo;
     this.vault.freightList.update(rows => [...rows, {
-      selected: false, shipTo: this.newFreight.shipTo, shipFrom: this.newFreight.shipFrom,
+      selected: false, shipTo: addedCustomer, shipFrom: this.newFreight.shipFrom,
       stcc: this.newFreight.stcc, mode: this.newFreight.mode, pack: this.newFreight.pack,
       c1: this.monthRates[0], c2: this.monthRates[1] || this.monthRates[0], c3: this.monthRates[2] || this.monthRates[0],
       c4: this.monthRates[3] || this.monthRates[0], c5: this.monthRates[4] || this.monthRates[0]
     }]);
+    this.vault.setCustomer(addedCustomer);
+    const code = (this.vault.location.split(' ')[0] || 'US01').toLowerCase();
+    this.router.navigate(['/freight-rate/freight-rate-main'], {
+      queryParams: { companyCode: code, shipTo: addedCustomer.split(' ')[0] }
+    });
     this.newFreight = { shipFrom: '', shipTo: '', stcc: '', mode: '', pack: '' };
     this.monthRates = Array(24).fill('');
     this.showAddFreightModal = false;
   }
 
-  // Checks if at least 1 checkbox is ticked in vault.freightList() (wakes up Delete Freight button)
-  hasSelectedRows(): boolean { return this.vault.freightList().some((r: any) => r.selected); }
+  // Checks if at least 1 checkbox is ticked in the active customer's filtered rows
+  hasSelectedRows(): boolean { return this.vault.filteredFreightList().some((r: any) => r.selected); }
 
   // Deletes checked rows via .update() -> Top ceiling Vault Lanes auto-updates!
   deleteSelected() {
