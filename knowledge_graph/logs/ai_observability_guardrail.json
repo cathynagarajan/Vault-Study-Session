@@ -1,15 +1,15 @@
 {
-  "pii_scans_total": 30326,
-  "pii_redactions_total": 4083,
+  "pii_scans_total": 35324,
+  "pii_redactions_total": 4756,
   "pii_by_category": {
     "pem_key": 0,
     "api_key": 0,
     "jwt": 0,
     "secret_assign": 0,
     "ssn": 0,
-    "credit_card": 204,
-    "email": 2609,
-    "phone": 1270
+    "credit_card": 238,
+    "email": 3040,
+    "phone": 1478
   },
   "mcp_tool_calls": {
     "kg_rag_query": 0,
@@ -27,7 +27,7 @@
   },
   "recent_guardrail_events": [
     {
-      "timestamp": "2026-12-16T04:09:05.700195+00:00",
+      "timestamp": "2026-12-16T04:10:10.694483+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -35,7 +35,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.699748+00:00",
+      "timestamp": "2026-12-16T04:10:10.694020+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -43,7 +43,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.698370+00:00",
+      "timestamp": "2026-12-16T04:10:10.692668+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -51,7 +51,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.696880+00:00",
+      "timestamp": "2026-12-16T04:10:10.691134+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -59,7 +59,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.696215+00:00",
+      "timestamp": "2026-12-16T04:10:10.690407+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -67,7 +67,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.658320+00:00",
+      "timestamp": "2026-12-16T04:10:10.651208+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -76,7 +76,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.657662+00:00",
+      "timestamp": "2026-12-16T04:10:10.650556+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -84,7 +84,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.656964+00:00",
+      "timestamp": "2026-12-16T04:10:10.649813+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -93,7 +93,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.655744+00:00",
+      "timestamp": "2026-12-16T04:10:10.648626+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -101,7 +101,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.654719+00:00",
+      "timestamp": "2026-12-16T04:10:10.647612+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -109,7 +109,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.653732+00:00",
+      "timestamp": "2026-12-16T04:10:10.646617+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -118,7 +118,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.652419+00:00",
+      "timestamp": "2026-12-16T04:10:10.645260+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -127,7 +127,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.651337+00:00",
+      "timestamp": "2026-12-16T04:10:10.644162+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -136,7 +136,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.650682+00:00",
+      "timestamp": "2026-12-16T04:10:10.643496+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -145,7 +145,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.649433+00:00",
+      "timestamp": "2026-12-16T04:10:10.642214+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -154,7 +154,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.648765+00:00",
+      "timestamp": "2026-12-16T04:10:10.641536+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -163,7 +163,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.648086+00:00",
+      "timestamp": "2026-12-16T04:10:10.640859+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -172,7 +172,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.645669+00:00",
+      "timestamp": "2026-12-16T04:10:10.638454+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -181,7 +181,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.644950+00:00",
+      "timestamp": "2026-12-16T04:10:10.637728+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -190,7 +190,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.644304+00:00",
+      "timestamp": "2026-12-16T04:10:10.637059+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -199,7 +199,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.641422+00:00",
+      "timestamp": "2026-12-16T04:10:10.634117+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -207,7 +207,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.621665+00:00",
+      "timestamp": "2026-12-16T04:10:10.614544+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -215,7 +215,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.621097+00:00",
+      "timestamp": "2026-12-16T04:10:10.614010+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -224,7 +224,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.620473+00:00",
+      "timestamp": "2026-12-16T04:10:10.613356+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -232,7 +232,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.620017+00:00",
+      "timestamp": "2026-12-16T04:10:10.612625+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -240,7 +240,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.619797+00:00",
+      "timestamp": "2026-12-16T04:10:10.612402+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -248,7 +248,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.619154+00:00",
+      "timestamp": "2026-12-16T04:10:10.611734+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -256,7 +256,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.618546+00:00",
+      "timestamp": "2026-12-16T04:10:10.611115+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -264,7 +264,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.618195+00:00",
+      "timestamp": "2026-12-16T04:10:10.610778+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -273,7 +273,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.617560+00:00",
+      "timestamp": "2026-12-16T04:10:10.610159+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -281,7 +281,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.617109+00:00",
+      "timestamp": "2026-12-16T04:10:10.609553+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -289,7 +289,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.616882+00:00",
+      "timestamp": "2026-12-16T04:10:10.609329+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -298,7 +298,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.616059+00:00",
+      "timestamp": "2026-12-16T04:10:10.608551+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -307,7 +307,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.614781+00:00",
+      "timestamp": "2026-12-16T04:10:10.607283+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -316,24 +316,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.614131+00:00",
-      "source": "mcp_guardrail",
-      "total_redacted": 1,
-      "categories": {
-        "email": 1
-      }
-    },
-    {
-      "timestamp": "2026-12-16T04:09:05.613415+00:00",
-      "source": "mcp_guardrail",
-      "total_redacted": 2,
-      "categories": {
-        "email": 1,
-        "phone": 1
-      }
-    },
-    {
-      "timestamp": "2026-12-16T04:09:05.612759+00:00",
+      "timestamp": "2026-12-16T04:10:10.606649+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -341,7 +324,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.612471+00:00",
+      "timestamp": "2026-12-16T04:10:10.605983+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -350,7 +333,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.611821+00:00",
+      "timestamp": "2026-12-16T04:10:10.605305+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 1,
       "categories": {
@@ -358,7 +341,24 @@
       }
     },
     {
-      "timestamp": "2026-12-16T04:09:05.611501+00:00",
+      "timestamp": "2026-12-16T04:10:10.605013+00:00",
+      "source": "mcp_guardrail",
+      "total_redacted": 2,
+      "categories": {
+        "email": 1,
+        "phone": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-16T04:10:10.604193+00:00",
+      "source": "mcp_guardrail",
+      "total_redacted": 1,
+      "categories": {
+        "email": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-16T04:10:10.603878+00:00",
       "source": "mcp_guardrail",
       "total_redacted": 2,
       "categories": {
@@ -367,5 +367,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T04:09:05.700205+00:00"
+  "updated_at": "2026-12-16T04:10:10.694493+00:00"
 }

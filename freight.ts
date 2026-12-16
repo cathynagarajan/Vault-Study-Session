@@ -52,6 +52,11 @@ import { VaultService } from './vault.service';
           </tr>
         }
       </table>
+      <div style="display:flex; justify-content:flex-end; align-items:center; gap:18px; padding:12px 10px 0 0; font-size:12px; color:#475569;">
+        <span>Items per page: <select style="padding:3px 6px; border:1px solid #cbd5e1; border-radius:4px;"><option>20</option></select></span>
+        <span>1 &ndash; {{ vault.freightCount() }} of {{ vault.freightCount() }}</span>
+        <span style="color:#94a3b8;">&lsaquo; &nbsp;&nbsp; &rsaquo;</span>
+      </div>
     </div>
 
     <!-- POPUP 2: REAL VAULT "ADD FREIGHT RATE" MODAL (Opened by "+ New Freight Rate") -->
@@ -114,7 +119,12 @@ export class Freight {
 
   showAddFreightModal = false;
   newFreight   = { shipFrom: '', shipTo: '', stcc: '', mode: '', pack: '' };
-  shipFromList = ['1002 - ALTON IL, ALTON, IL', '1001 - ALBANY NY, ALBANY, NY'];
+  shipFromList = [
+    '1001 - ALBANY NY, ALBANY, NY',
+    '1002 - ALTON IL, ALTON, IL',
+    '1016 - HASTINGS MN, HASTINGS, MN',
+    '1039 - PORT REDWING FL, GIBSONTON, FL'
+  ];
   stccList     = ['2041110', '2041111', '2041112'];
   modeList     = ['Air', 'Ocean', 'Truck', 'Rail'];
   packList     = ['Bulk', 'Sack'];

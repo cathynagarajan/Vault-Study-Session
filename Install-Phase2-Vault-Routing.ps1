@@ -22,9 +22,10 @@ export class VaultService {
     { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1022 - MARTINS CREEK PA, EASTON, PA',       stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.45', c2: '2.45', c3: '2.40' },
     { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1022 - MARTINS CREEK PA, EASTON, PA',       stcc: '2041111', mode: 'Truck', pack: 'Sack', c1: '2.02', c2: '2.02', c3: '2.02' },
     { selected: false, shipTo: 'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ', shipFrom: '1023 - MOUNT POCONO PA, POCONO SUMMIT, PA', stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.20', c2: '2.20', c3: '2.14' },
-    { selected: false, shipTo: 'CUST019200 - SYSCO CINCINNATI (Knight)',   shipFrom: '1002 - ALTON IL, ALTON, IL',                stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.85', c2: '2.85', c3: '2.80' },
-    { selected: false, shipTo: 'CUST019200 - SYSCO CINCINNATI (Knight)',   shipFrom: '1002 - ALTON IL, ALTON, IL',                stcc: '2041111', mode: 'Rail',  pack: 'Sack', c1: '2.40', c2: '2.40', c3: '2.35' },
-    { selected: false, shipTo: 'CUST000551 - CONTINENTAL MILLS BAKERY',    shipFrom: '1002 - ALTON IL, ALTON, IL',                stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '3.10', c2: '3.10', c3: '3.05' }
+    { selected: false, shipTo: 'CUST019200 - SYSCO CINCINNATI (Knight)',                  shipFrom: '1002 - ALTON IL, ALTON, IL',                stcc: '2041110', mode: 'Truck', pack: 'Bulk', c1: '2.85',  c2: '2.85', c3: '2.80', c4: '2.80', c5: '2.80' },
+    { selected: false, shipTo: 'CUST019200 - SYSCO CINCINNATI (Knight)',                  shipFrom: '1002 - ALTON IL, ALTON, IL',                stcc: '2041111', mode: 'Rail',  pack: 'Sack', c1: '2.40',  c2: '2.40', c3: '2.35', c4: '2.35', c5: '2.35' },
+    { selected: false, shipTo: 'CUST000551 - FLOWERS BAKERIES VILLA RICA GA, VILLA RICA, GA', shipFrom: '1016 - HASTINGS MN, HASTINGS, MN',      stcc: '2041111', mode: 'Truck', pack: 'Sack', c1: '10.23', c2: '9.76', c3: '9.76', c4: '9.76', c5: '9.62' },
+    { selected: false, shipTo: 'CUST000551 - FLOWERS BAKERIES VILLA RICA GA, VILLA RICA, GA', shipFrom: '1039 - PORT REDWING FL, GIBSONTON, FL', stcc: '2041111', mode: 'Truck', pack: 'Sack', c1: '3.08',  c2: '2.83', c3: '2.83', c4: '2.83', c5: '2.76' }
   ]);
 
   // 5S Chained computed() Signals: Shows ONLY the active customer's freight records & lane count!
@@ -39,7 +40,7 @@ export class VaultService {
   customerList     = [
     'CUST020734 - CLIFTON BAKERY, CLIFTON, NJ',
     'CUST019200 - SYSCO CINCINNATI (Knight)',
-    'CUST000551 - CONTINENTAL MILLS BAKERY'
+    'CUST000551 - FLOWERS BAKERIES VILLA RICA GA, VILLA RICA, GA'
   ];
 
   displayedTemplates: any[] = [];
@@ -345,6 +346,11 @@ import { VaultService } from './vault.service';
           </tr>
         }
       </table>
+      <div style="display:flex; justify-content:flex-end; align-items:center; gap:18px; padding:12px 10px 0 0; font-size:12px; color:#475569;">
+        <span>Items per page: <select style="padding:3px 6px; border:1px solid #cbd5e1; border-radius:4px;"><option>20</option></select></span>
+        <span>1 &ndash; {{ vault.freightCount() }} of {{ vault.freightCount() }}</span>
+        <span style="color:#94a3b8;">&lsaquo; &nbsp;&nbsp; &rsaquo;</span>
+      </div>
     </div>
 
     <!-- POPUP 2: REAL VAULT "ADD FREIGHT RATE" MODAL (Opened by "+ New Freight Rate") -->
@@ -407,7 +413,12 @@ export class Freight {
 
   showAddFreightModal = false;
   newFreight   = { shipFrom: '', shipTo: '', stcc: '', mode: '', pack: '' };
-  shipFromList = ['1002 - ALTON IL, ALTON, IL', '1001 - ALBANY NY, ALBANY, NY'];
+  shipFromList = [
+    '1001 - ALBANY NY, ALBANY, NY',
+    '1002 - ALTON IL, ALTON, IL',
+    '1016 - HASTINGS MN, HASTINGS, MN',
+    '1039 - PORT REDWING FL, GIBSONTON, FL'
+  ];
   stccList     = ['2041110', '2041111', '2041112'];
   modeList     = ['Air', 'Ocean', 'Truck', 'Rail'];
   packList     = ['Bulk', 'Sack'];
@@ -737,4 +748,4 @@ if ($cfg -notmatch "provideRouter") {
 if (Test-Path $portDir) {
   Copy-Item "$appDir\app.ts" "$portDir\Class9_Vault_Final_Backup.txt" -Force
 }
-Write-Host "`nCUSTOMER-FILTERED VAULT SIGNALS + ROUTING INSTALLED! Check http://localhost:4200" -ForegroundColor Green
+Write-Host "`nEXACT CUST000551 FLOWERS BAKERIES + PAGINATION FOOTER INSTALLED! Check http://localhost:4200" -ForegroundColor Green

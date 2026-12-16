@@ -2,46 +2,43 @@
   "metadata": {
     "kg_version": "4.4.1",
     "repository": "/home/krithika/workspace/Vault-Study-Session",
-    "generated_at": "2026-12-16T04:09:05.709634+00:00",
+    "generated_at": "2026-12-16T04:10:10.703996+00:00",
     "total_files_indexed": 22,
-    "total_nodes": 388,
-    "total_edges": 630,
+    "total_nodes": 389,
+    "total_edges": 631,
     "node_type_counts": {
       "chat_session": 10,
       "chat_turn": 108,
       "config_file": 13,
       "document": 5,
       "shell_script": 2,
-      "topic_entity": 250
+      "topic_entity": 251
     }
   },
   "last_change_check": {
     "changed": true,
     "added": [],
     "modified": [
-      "DAILY_WALKTHROUGH_BOOKMARK.md",
       "Install-Phase2-Vault-Routing.ps1",
-      "agreements.ts",
-      "app.ts",
       "freight.ts",
       "vault.service.ts"
     ],
     "removed": [],
-    "files_parsed": 6,
-    "files_cached_reused": 14,
+    "files_parsed": 3,
+    "files_cached_reused": 17,
     "sqlite_delta": {
       "mode": "delta_update",
       "db_path": "/home/krithika/workspace/Vault-Study-Session/knowledge_graph/knowledge_graph.db",
-      "nodes_upserted": 35,
-      "nodes_deleted": 29,
-      "edges_upserted": 64,
-      "edges_deleted": 87,
-      "wiki_pages_upserted": 1,
+      "nodes_upserted": 6,
+      "nodes_deleted": 4,
+      "edges_upserted": 13,
+      "edges_deleted": 7,
+      "wiki_pages_upserted": 0,
       "wiki_pages_deleted": 0,
-      "files_upserted": 7,
+      "files_upserted": 4,
       "files_deleted": 0,
-      "total_nodes_in_db": 388,
-      "total_edges_in_db": 630,
+      "total_nodes_in_db": 389,
+      "total_edges_in_db": 631,
       "total_files_tracked": 23
     }
   },
@@ -1367,16 +1364,6 @@
       }
     },
     {
-      "id": "topic:right",
-      "type": "topic_entity",
-      "name": "right",
-      "file_path": "chats/transcript_2f6cbae8.jsonl",
-      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "right"
-      }
-    },
-    {
       "id": "topic:home",
       "type": "topic_entity",
       "name": "home",
@@ -1407,13 +1394,23 @@
       }
     },
     {
-      "id": "topic:click",
+      "id": "topic:service",
       "type": "topic_entity",
-      "name": "click",
+      "name": "service",
       "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'click' connecting multi-modal documents and workspace chats",
+      "description": "Shared domain topic 'service' connecting multi-modal documents and workspace chats",
       "metadata": {
-        "keyword": "click"
+        "keyword": "service"
+      }
+    },
+    {
+      "id": "topic:shipto",
+      "type": "topic_entity",
+      "name": "shipto",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'shipto' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "shipto"
       }
     },
     {
@@ -1421,72 +1418,22 @@
       "type": "chat_session",
       "name": "Chat Session 223497e1",
       "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Chat Session 223497e1 (40 turns): let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
+      "description": "Chat Session 223497e1 (41 turns): let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
       "metadata": {
         "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
         "short_id": "223497e1",
-        "turn_count": 40,
+        "turn_count": 41,
         "first_question": "let us do contracts, freight.ts then add routing please <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Carbon (Medium).",
         "source": "antigravity_transcript",
         "topics": [
           "vault",
           "routing",
-          "right",
           "home",
           "krithika",
           "vault-study-session",
           "workspace",
-          "click"
-        ]
-      }
-    },
-    {
-      "id": "topic:freight",
-      "type": "topic_entity",
-      "name": "freight",
-      "file_path": "chats/transcript_24edda6e.jsonl",
-      "description": "Shared domain topic 'freight' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "freight"
-      }
-    },
-    {
-      "id": "topic:cust000551",
-      "type": "topic_entity",
-      "name": "cust000551",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'cust000551' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "cust000551"
-      }
-    },
-    {
-      "id": "topic:cust020734",
-      "type": "topic_entity",
-      "name": "cust020734",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "Shared domain topic 'cust020734' connecting multi-modal documents and workspace chats",
-      "metadata": {
-        "keyword": "cust020734"
-      }
-    },
-    {
-      "id": "chat_turn:223497e1:S130",
-      "type": "chat_turn",
-      "name": "Chat 223497e1 Turn S130 (assistant)",
-      "file_path": "chats/transcript_223497e1.jsonl",
-      "description": "[ASSISTANT S130] **Look at `Vault Lanes: 6` and `localhost:4200/freight-rate/freight-rate-main?companyCode=us01&shipTo=CUST020734` working live on your screen!!** \ud83c\udf89\ud83d\udd25 And **YES\u2014it ALREADY changes dynamically**! Look why it still said `CUS",
-      "metadata": {
-        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
-        "step_index": 130,
-        "role": "assistant",
-        "created_at": "2026-12-16T04:00:23Z",
-        "content_excerpt": "**Look at `Vault Lanes: 6` and `localhost:4200/freight-rate/freight-rate-main?companyCode=us01&shipTo=CUST020734` working live on your screen!!** \ud83c\udf89\ud83d\udd25\n\nAnd **YES\u2014it ALREADY changes dynamically**! Look why it still said `CUST020734` in your screenshot:\n- You picked `CUST000551` inside the **`+ New Freight Rate`** modal (which added Row 6 to the table), while your top **Customer Sub-Bar (`Ship To:`)** was still set to `CUST020734 - CLIFTON BAKERY`!\n\n### Try This Right Now on Your Screen (2 Seconds, Zero Paste Needed!):\n1. Click the round **`\ud83d\udd0d` magnifying glass** on the right side of the `US01 - Ardent Mills, LLC | Ship To:` bar.\n2. Pick any **Territory** + pick **`CUST000551 - CONTINENTAL MILLS BAKERY`**, and click **`Search`**.\n3. Look at Chrome's URL bar\u2014it immediately updates dynamically to",
-        "topics": [
-          "click",
-          "freight",
-          "cust000551",
-          "cust020734"
+          "service",
+          "shipto"
         ]
       }
     },
@@ -2009,6 +1956,46 @@
       }
     },
     {
+      "id": "topic:customer",
+      "type": "topic_entity",
+      "name": "customer",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'customer' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "customer"
+      }
+    },
+    {
+      "id": "topic:lanes",
+      "type": "topic_entity",
+      "name": "lanes",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "Shared domain topic 'lanes' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "lanes"
+      }
+    },
+    {
+      "id": "chat_turn:223497e1:S165",
+      "type": "chat_turn",
+      "name": "Chat 223497e1 Turn S165 (assistant)",
+      "file_path": "chats/transcript_223497e1.jsonl",
+      "description": "[ASSISTANT S165] **What a Six Sigma catch\u2014done and pushed (`cc98921`, `740` lines on GitHub)!** \ud83c\udfaf\ud83d\udd25 Now [vault.service.ts](file:///home/krithika/workspace/Vault-Study-Session/vault.service.ts) uses **chained `computed()` Signals** (`filte",
+      "metadata": {
+        "conversation_id": "223497e1-86b7-46a0-972e-32fd9f1004bc",
+        "step_index": 165,
+        "role": "assistant",
+        "created_at": "2026-12-16T04:09:12Z",
+        "content_excerpt": "**What a Six Sigma catch\u2014done and pushed (`cc98921`, `740` lines on GitHub)!** \ud83c\udfaf\ud83d\udd25\n\nNow [vault.service.ts](file:///home/krithika/workspace/Vault-Study-Session/vault.service.ts) uses **chained `computed()` Signals** (`filteredFreightList` \u2192 `freightCount`):\n- **Pick `CUST020734 - CLIFTON BAKERY`:** Shows **only Clifton's `5` records** (`Vault Lanes: 5`, `?shipTo=CUST020734`).\n- **Pick `CUST019200 - SYSCO CINCINNATI (Knight)`:** Shows **only Sysco Cincy's `2` records** (`Vault Lanes: 2`, `?shipTo=CUST019200`).\n- **Pick `CUST000551 - CONTINENTAL MILLS BAKERY`:** Shows **only Continental's `1` record** (`Vault Lanes: 1`, `?shipTo=CUST000551`).\n- **Bonus:** Clicking **`+ New Freight Rate`** now pre-fills your current `Ship To` customer automatically (just like real Vault!), and adding a record f",
+        "topics": [
+          "vault",
+          "shipto",
+          "customer",
+          "lanes"
+        ]
+      }
+    },
+    {
       "id": "topic:residual",
       "type": "topic_entity",
       "name": "residual",
@@ -2448,6 +2435,16 @@
       }
     },
     {
+      "id": "topic:freight",
+      "type": "topic_entity",
+      "name": "freight",
+      "file_path": "chats/transcript_24edda6e.jsonl",
+      "description": "Shared domain topic 'freight' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "freight"
+      }
+    },
+    {
       "id": "chat_turn:24edda6e:S396",
       "type": "chat_turn",
       "name": "Chat 24edda6e Turn S396 (assistant)",
@@ -2485,6 +2482,16 @@
       "description": "Shared domain topic 'hypergeometric' connecting multi-modal documents and workspace chats",
       "metadata": {
         "keyword": "hypergeometric"
+      }
+    },
+    {
+      "id": "topic:right",
+      "type": "topic_entity",
+      "name": "right",
+      "file_path": "chats/transcript_2f6cbae8.jsonl",
+      "description": "Shared domain topic 'right' connecting multi-modal documents and workspace chats",
+      "metadata": {
+        "keyword": "right"
       }
     },
     {
@@ -6293,7 +6300,7 @@
       "target": "topic:vault",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 9
+        "count": 14
       }
     },
     {
@@ -6306,7 +6313,7 @@
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:right",
+      "target": "topic:home",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
         "count": 6
@@ -6314,18 +6321,10 @@
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:home",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 5
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
       "target": "topic:krithika",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 5
+        "count": 6
       }
     },
     {
@@ -6333,7 +6332,7 @@
       "target": "topic:vault-study-session",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 5
+        "count": 6
       }
     },
     {
@@ -6341,15 +6340,23 @@
       "target": "topic:workspace",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "topic:service",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
         "count": 5
       }
     },
     {
       "source": "chat_session:223497e1",
-      "target": "topic:click",
+      "target": "topic:shipto",
       "relation": "MENTIONS_TOPIC",
       "metadata": {
-        "count": 4
+        "count": 5
       }
     },
     {
@@ -6374,44 +6381,6 @@
       "source": "chat_session:223497e1",
       "target": "file:vault.service.ts",
       "relation": "DISCUSSED_FILE",
-      "metadata": {}
-    },
-    {
-      "source": "chat_turn:223497e1:S130",
-      "target": "topic:click",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S130",
-      "target": "topic:freight",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 4
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S130",
-      "target": "topic:cust000551",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_turn:223497e1:S130",
-      "target": "topic:cust020734",
-      "relation": "MENTIONS_TOPIC",
-      "metadata": {
-        "count": 3
-      }
-    },
-    {
-      "source": "chat_session:223497e1",
-      "target": "chat_turn:223497e1:S130",
-      "relation": "HAS_CHAT_TURN",
       "metadata": {}
     },
     {
@@ -6844,6 +6813,50 @@
       "source": "chat_session:223497e1",
       "target": "chat_turn:223497e1:S147",
       "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S165",
+      "target": "topic:vault",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 6
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S165",
+      "target": "topic:shipto",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 4
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S165",
+      "target": "topic:customer",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_turn:223497e1:S165",
+      "target": "topic:lanes",
+      "relation": "MENTIONS_TOPIC",
+      "metadata": {
+        "count": 3
+      }
+    },
+    {
+      "source": "chat_session:223497e1",
+      "target": "chat_turn:223497e1:S165",
+      "relation": "HAS_CHAT_TURN",
+      "metadata": {}
+    },
+    {
+      "source": "chat_turn:223497e1:S165",
+      "target": "file:vault.service.ts",
+      "relation": "DISCUSSED_FILE",
       "metadata": {}
     },
     {
@@ -10100,7 +10113,7 @@
   "file_hashes": {
     "CARL_DEMO_PLAYBOOK.md": "e67fbb217556930d7adc2a3ba01b75e8ac6a9e38b51a99ae0ab65933f8451475",
     "DAILY_WALKTHROUGH_BOOKMARK.md": "3bc222adaa43ebb84e5bad9531643b5c4a3e95d82793488fede20169498b9da5",
-    "Install-Phase2-Vault-Routing.ps1": "a4163f2fd5b0cf0cd7a08cff6b7f5e152df2b28ab11661d83125cb4ce8e372ce",
+    "Install-Phase2-Vault-Routing.ps1": "d6179f4eaaf2cb0a2b9dc941bab6338bc9dbc2a6e82a01fdf4d1479a884caa57",
     "QWEN.md": "a5113fac2f21c09ac874481201f0600ab28f2d30e0d6b5f42cf23b1b7712b08c",
     "README_HOW_TO_START_IN_ZED.md": "a4166a1082470aee34078e9094537739bbd146ae237e32dea4723a1862caad0d",
     "VAULT_STUDY_HANDOFF.md": "5e25e0a5c52b40b2d01436e56d96d06e2352f70eec083ba7429a52b8b306e992",
@@ -10109,17 +10122,17 @@
     "app.ts": "599f519fc608fc7a3e8df4c1850bd3e4bc16582dbb05cc1938d11fa13467125b",
     "contracts.ts": "73508cdeb3dcbf7ac3acb3301faa3ef0973d74bf9d79ee25e0335ebac5019042",
     "flat-pricing.ts": "4902fdb7480d3da5bb73e3cd9da929db7d346494a46c96bb6f339edcf22c179e",
-    "freight.ts": "c429b60e644d525da7ea1a9605084b16859540211c866030e969efd6536d9be2",
+    "freight.ts": "b0f16a21127f22dc89e023ec1514bac58db7a8e334e6e6896161f29fa47c8d39",
     "reports.ts": "98e01052c3c5de121c17bfe3f2ed98ce40980cb1c1be9831ca256e60c392eb67",
     "settings.ts": "0f07afdc67344bce1de7430ee1f494fa8a338d4640a29890d4234904d0ed8b59",
     "templates.ts": "7ac4f310352611634c92a81b004cc010c31f663cabc8e9b097496deab74d7c69",
     "transcript.jsonl": "1f2dc994673afb7b611b827c53a32339bd25928ec0f3289939f89b4a4660b494",
-    "vault.service.ts": "ad540effca6af38ad444ced776fa7ebef649b8d49ab2b96027f12f4b37e3a465",
+    "vault.service.ts": "b1de17b944733e620b7b16e2ce26d222f85adb0dbefd4db3ed2606a5d9fe9773",
     "chats/SHARED_SESSION_STATE.md": "e5edd497ce3b5c8db0b96986448a7bdc9035df6ca92bb9be1e5905e385d0a0a6",
     "chats/transcript.jsonl": "1f2dc994673afb7b611b827c53a32339bd25928ec0f3289939f89b4a4660b494",
     "documents/app_phase1_monolith_backup.ts": "48ef797700f278d96cf73e8c537e30b099e9859ab9749613b52a2511cb1b4a5b",
     "server/utils/install-watch-agent-cli.sh": "aba3d385a40bf2db30e939a0947025f8075cb01589cc923c1e32a38f5dbd35c3",
     "server/utils/watch-subagents.sh": "92190317c55b2730fe941acb7f25f4f0434a1732c39f75ebd015d000245dc544",
-    "repo.md": "99e6e477215afc7b729c5e657f6800e01a49350b0aba19aef7c356fb3899c756"
+    "repo.md": "60f533b1453a35b878a7c5c54cd52c2ea1e7b9da7d0cca9866edd2ba4be6196c"
   }
 }
