@@ -5,7 +5,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 - **Repository Root**: `/home/krithika/workspace/Vault-Study-Session`
 - **Top-Level Parent Folders Processed**: `3` (plus repository root `.` files)
 - **Total Indexed Files**: `17`
-- **Total Knowledge Graph Nodes**: `376`
+- **Total Knowledge Graph Nodes**: `381`
 
 ---
 
@@ -13,7 +13,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | # | Top-Level Parent Folder | Absolute Path | Indexed Files | Extracted KG Nodes | Key Subfolders | Description & Scope |
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
-| 1 | [`chats/`](chats) | `/home/krithika/workspace/Vault-Study-Session/chats/` | `2` | `361` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
+| 1 | [`chats/`](chats) | `/home/krithika/workspace/Vault-Study-Session/chats/` | `2` | `366` | — | Exported or synced Zed/Antigravity AI assistant chat transcripts and conversation logs indexed into the Knowledge Graph |
 | 2 | [`documents/`](documents) | `/home/krithika/workspace/Vault-Study-Session/documents/` | `1` | `1` | — | Multi-modal documents, PDFs, Office files (`.docx`, `.pptx`, `.xlsx`), CSV/TSV datasets, OCR images, and audio recordings indexed into the Knowledge Graph |
 | 3 | [`server/`](server) | `/home/krithika/workspace/Vault-Study-Session/server/` | `2` | `2` | `utils/` | K3s control plane setup (`k3s-images.sh`, `k3s-server.sh`), Lima VM config, Kaniko builders, PostgreSQL/pgvector, pgAdmin, Registry, and Unifi manifests |
 
@@ -29,7 +29,7 @@ This file maintains the authoritative inventory of all **top-level parent folder
 
 | Top-Level Parent Folder | Extracted Entity Types (`type: count`) |
 | :--- | :--- |
-| `chats/` | `chat_session`: 10, `chat_turn`: 107, `topic_entity`: 244 |
+| `chats/` | `chat_session`: 10, `chat_turn`: 108, `topic_entity`: 248 |
 | `documents/` | `config_file`: 1 |
 | `server/` | `shell_script`: 2 |
 | `.` (Root Files) | `config_file`: 7, `document`: 5 |

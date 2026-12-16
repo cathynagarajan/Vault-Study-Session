@@ -3,7 +3,7 @@
 // ============================================================================
 
 // 1. IMPORTS: Delivering Angular, Router, Material & our shared VaultService
-import { Component, ViewEncapsulation, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { Router, RouterOutlet, NavigationEnd } from '@angular/router'; // Router = changes URL; RouterOutlet = <router-outlet /> slot!
 import { FormsModule } from '@angular/forms';
 import { MatToolbarModule } from '@angular/material/toolbar';
@@ -12,10 +12,9 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 import { VaultService } from './vault.service';
 
-// 2. @COMPONENT: ViewEncapsulation.None shares our 1 clean CSS block with routed child components (contracts.ts & freight.ts)!
+// 2. @COMPONENT: Default ViewEncapsulation keeps crisp specificity over Angular Material defaults!
 @Component({
   selector: 'app-root',
-  encapsulation: ViewEncapsulation.None,
   imports: [RouterOutlet, FormsModule, MatToolbarModule, MatSidenavModule, MatButtonModule, MatCardModule],
   styles: [`
     /* GROUP 1: SHARED FLEXBOX + OUTER FRAME, STRIPS & LEFT MENU */

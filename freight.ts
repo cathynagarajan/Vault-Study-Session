@@ -9,6 +9,23 @@ import { VaultService } from './vault.service';
 @Component({
   selector: 'app-freight',
   imports: [FormsModule, MatButtonModule],
+  styles: [`
+    .main     { padding: 20px; min-height: 85vh; background: white; }
+    .act-bar  { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .icon-cir { border: 1px solid #cbd5e1; background: white; border-radius: 50%; width: 30px; height: 30px; cursor: pointer; margin-right: 6px; }
+    .btn-out  { background: white !important; color: #1e293b !important; border-color: #334155 !important; border-radius: 4px !important; font-size: 13px; margin-left: 8px; }
+    .btn-new  { background: #e04f16 !important; color: white !important; border-radius: 4px !important; font-weight: bold; font-size: 13px; margin-left: 8px; }
+    .btn-new:disabled { background: #f5b097 !important; color: white !important; cursor: not-allowed; }
+    table     { width: 100%; border-collapse: collapse; font-size: 12px; white-space: nowrap; }
+    th, td    { padding: 9px 8px; border-bottom: 1px solid #e2e8f0; text-align: left; color: #334155; }
+    th        { background: #f8fafc; border-bottom: 1px solid #cbd5e1; }
+    .backdrop { position: fixed; top: 48px; left: 200px; width: calc(100% - 200px); height: calc(100% - 48px); background: rgba(15,23,42,0.35); display: flex; justify-content: center; align-items: center; z-index: 999; }
+    .modal-lg { background: white; width: 92%; max-width: 960px; border-radius: 6px; box-shadow: 0 10px 25px rgba(0,0,0,0.25); padding: 20px 24px; }
+    .grid-2   { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .grid-8   { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; }
+    .fld-box  { width: 100%; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 4px; margin-bottom: 10px; box-sizing: border-box; font-size: 13px; }
+    .fill-btn { background: #99d5cf; color: white; border: none; border-radius: 3px; width: 22px; height: 22px; cursor: pointer; margin: 4px 0 8px 0; font-size: 12px; }
+  `],
   template: `
     <!-- SCREEN 6: FREIGHT (Rendered inside <router-outlet /> when URL is /freight) -->
     <div class="main">
